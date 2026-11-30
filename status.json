@@ -1,31 +1,7 @@
 {
- "generated": "2026-11-29T01:25:28Z",
+ "generated": "2026-11-30T01:59:32Z",
  "user": "undecuple",
  "repos": [
-  {
-   "name": "gitfurl",
-   "full_name": "undecuple/gitfurl",
-   "url": "https://github.com/undecuple/gitfurl",
-   "fork": false,
-   "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-11-29T01:12:43Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 6,
-    "summary": "6 success"
-   },
-   "release": {
-    "tag": "v1.5.0",
-    "date": "2026-11-28T03:49:45Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.5.0"
-   },
-   "open_prs": 5,
-   "open_issues": 0
-  },
   {
    "name": "undecuple",
    "full_name": "undecuple/undecuple",
@@ -34,7 +10,7 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-11-29T00:49:33Z",
+   "pushed_at": "2026-11-30T00:47:00Z",
    "branch": "main",
    "ci": {
     "state": "none",
@@ -58,12 +34,12 @@
    "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
    "stars": 2,
    "forks": 0,
-   "pushed_at": "2026-11-28T22:55:37Z",
+   "pushed_at": "2026-11-29T21:54:21Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 32,
-    "summary": "6 skipped, 26 success"
+    "total": 47,
+    "summary": "9 skipped, 38 success"
    },
    "release": {
     "tag": null,
@@ -75,6 +51,30 @@
    "open_issues": 0
   },
   {
+   "name": "gitfurl",
+   "full_name": "undecuple/gitfurl",
+   "url": "https://github.com/undecuple/gitfurl",
+   "fork": false,
+   "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T16:52:18Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 7,
+    "summary": "7 success"
+   },
+   "release": {
+    "tag": "v1.6.0",
+    "date": "2026-11-29T04:19:29Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.6.0"
+   },
+   "open_prs": 1,
+   "open_issues": 0
+  },
+  {
    "name": "me",
    "full_name": "undecuple/me",
    "url": "https://github.com/undecuple/me",
@@ -82,7 +82,7 @@
    "description": "Status page for the undecuple projects",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-11-28T02:45:58Z",
+   "pushed_at": "2026-11-29T01:25:31Z",
    "branch": "main",
    "ci": {
     "state": "wait",
@@ -104,14 +104,14 @@
    "url": "https://github.com/undecuple/project-pyrrhus",
    "fork": false,
    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 176,
-   "forks": 7,
+   "stars": 178,
+   "forks": 8,
    "pushed_at": "2026-11-27T14:00:12Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 12,
-    "summary": "12 success"
+    "total": 35,
+    "summary": "35 success"
    },
    "release": {
     "tag": "v0.1.13",
@@ -119,8 +119,8 @@
     "pre": true,
     "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.13"
    },
-   "open_prs": 6,
-   "open_issues": 10
+   "open_prs": 7,
+   "open_issues": 20
   },
   {
    "name": "re-psn",
@@ -296,14 +296,14 @@
    "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 185,
-   "forks": 5,
+   "stars": 189,
+   "forks": 6,
    "pushed_at": "2026-11-25T17:53:37Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 26,
-    "summary": "26 success"
+    "total": 42,
+    "summary": "42 success"
    },
    "release": {
     "tag": "v0.1.11",
@@ -311,8 +311,8 @@
     "pre": true,
     "url": "https://github.com/undecuple/project-helghast/releases/tag/v0.1.11"
    },
-   "open_prs": 3,
-   "open_issues": 1
+   "open_prs": 4,
+   "open_issues": 11
   },
   {
    "name": "Resistance3Port",
@@ -437,147 +437,127 @@
  ],
  "events": [
   {
-   "at": "2026-11-29T01:10:02Z",
-   "what": "opened pull request #120 in",
+   "at": "2026-11-29T02:50:42Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-29T01:10:00Z",
-   "what": "opened pull request #119 in",
+   "at": "2026-11-29T01:09:58Z",
+   "what": "pushed 1 commit to docs/brighter-workshop-readme in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-29T01:07:48Z",
-   "what": "opened pull request #118 in",
+   "at": "2026-11-29T01:07:47Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-29T01:07:45Z",
-   "what": "opened pull request #117 in",
+   "at": "2026-11-29T00:38:08Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T23:46:06Z",
-   "what": "closed pull request #115 in",
+   "at": "2026-11-28T23:15:54Z",
+   "what": "pushed 1 commit to fix/manual-ui-consistency in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T23:37:25Z",
-   "what": "closed pull request #114 in",
+   "at": "2026-11-28T23:14:31Z",
+   "what": "pushed 1 commit to fix/manual-ui-consistency in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T23:21:07Z",
-   "what": "closed pull request #113 in",
+   "at": "2026-11-28T23:14:15Z",
+   "what": "pushed 1 commit to fix/manual-ui-consistency in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T23:08:04Z",
-   "what": "closed pull request #112 in",
+   "at": "2026-11-28T23:07:16Z",
+   "what": "pushed 1 commit to feat/manual-layout-validation in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T23:06:10Z",
-   "what": "closed pull request #111 in",
+   "at": "2026-11-28T23:05:46Z",
+   "what": "pushed 1 commit to feat/manual-branding in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T23:03:57Z",
-   "what": "closed pull request #110 in",
+   "at": "2026-11-28T23:05:44Z",
+   "what": "pushed 1 commit to feat/manual-branding in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T23:00:49Z",
-   "what": "closed pull request #109 in",
+   "at": "2026-11-28T23:05:11Z",
+   "what": "pushed 1 commit to feat/manual-branding in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T22:58:31Z",
-   "what": "closed pull request #108 in",
+   "at": "2026-11-28T23:03:30Z",
+   "what": "pushed 1 commit to feat/manual-artwork in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T22:56:45Z",
-   "what": "closed pull request #107 in",
+   "at": "2026-11-28T22:51:01Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T22:55:47Z",
-   "what": "closed pull request #106 in",
+   "at": "2026-11-28T22:50:29Z",
+   "what": "pushed 1 commit to feat/manual-theme in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T22:54:00Z",
-   "what": "closed pull request #105 in",
+   "at": "2026-11-28T22:47:48Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T22:50:48Z",
-   "what": "closed pull request #104 in",
+   "at": "2026-11-28T03:36:54Z",
+   "what": "pushed 1 commit to main in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T22:05:15Z",
-   "what": "closed pull request #103 in",
+   "at": "2026-11-28T01:16:56Z",
+   "what": "pushed 1 commit to main in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T22:05:12Z",
-   "what": "closed pull request #102 in",
+   "at": "2026-11-28T00:54:24Z",
+   "what": "pushed 1 commit to main in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T22:05:08Z",
-   "what": "closed pull request #101 in",
+   "at": "2026-11-28T00:35:27Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T21:53:38Z",
-   "what": "closed pull request #93 in",
+   "at": "2026-11-28T00:27:24Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T21:53:37Z",
-   "what": "closed pull request #92 in",
+   "at": "2026-11-27T22:01:07Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T21:53:35Z",
-   "what": "closed pull request #94 in",
+   "at": "2026-11-27T19:31:57Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T21:53:14Z",
-   "what": "closed pull request #100 in",
+   "at": "2026-11-27T18:37:42Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T21:53:07Z",
-   "what": "closed pull request #99 in",
+   "at": "2026-11-27T18:35:33Z",
+   "what": "pushed 1 commit to main in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-11-28T21:52:59Z",
-   "what": "closed pull request #98 in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-11-28T21:52:51Z",
-   "what": "closed pull request #97 in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-11-28T21:51:42Z",
-   "what": "closed pull request #96 in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-11-28T21:37:08Z",
-   "what": "closed pull request #95 in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-11-27T01:29:27Z",
+   "at": "2026-11-27T13:38:17Z",
    "what": "pushed 1 commit to main in",
    "repo": "undecuple/project-pyrrhus"
   }
