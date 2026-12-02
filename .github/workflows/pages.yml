@@ -5,21 +5,18 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
-permissions:
-  contents: write   # the daily snapshot branch
-  actions: write    # re-enable this workflow (schedule keep-alive)
-  discussions: read # the giscus category id (GraphQL read)
-  pages: write
-  id-token: write
+permissions: {}
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.retry2.outputs.page_url || steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write   # the daily snapshot branch
+      actions: write    # re-enable this workflow (schedule keep-alive)
+      discussions: read # the giscus category id (GraphQL read)
+      pages: write      # configure-pages
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Build status.json
@@ -60,6 +57,17 @@ jobs:
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: _site
+  deploy:
+    # a separate job, so the upload has finished and is visible before the deploy step looks for it
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.retry2.outputs.page_url || steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         # GitHub sometimes answers "No artifacts named github-pages" right after the upload succeeded. The artifact is there,
         # so one more attempt in the same run (no rebuild) is enough; the job fails only if that attempt fails too.
