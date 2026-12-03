@@ -33,25 +33,25 @@ It shows what each project is doing: build state, last push, releases and open i
 
 ## What you get
 
-- **A table of every public repository** of the account: CI state, last push, latest release, stars, forks, open pull requests and issues. Sort it by activity, name, stars, forks, CI, pull requests or release.
-- **Contributions:** the pull requests and issues the account has opened in other people's repositories, 10 per page, newest first.
+- **A table of eligible public repositories** from the first page of up to 100 owned repositories returned by GitHub. The generator skips private, archived and disabled entries. The table shows CI state, last push, latest release, stars, forks, open pull requests and issues. It sorts by last push by default. You can also sort by name, stars, forks, CI, pull requests or release.
+- **Contributions** shows up to 40 public pull requests and issues in other accounts' repositories, ordered by most recent update, with 10 per page.
 - **Recent activity:** a feed of public events, newest first.
 - **Project docs:** pages that explain the projects, with playable step-by-step diagrams. Today: how a re:psn server introduces players, and how a PS3 game becomes a native PC program with ps3recomp.
 - **Comments** through giscus (GitHub Discussions in this repository).
 
-The look is ANSI/NFO: a block-letter banner, double-line frames and 16 colours. The colours follow guts.nvim.
+The site uses an ANSI/NFO style with a block-letter banner, double-line frames and a palette based on guts.nvim.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="660"></p>
 
 ## How it works
 
-- `tools/status.py` reads the GitHub API (GET only, public repositories) and writes `status.json`.
+- `tools/status.py` writes `status.json` using REST GETs and an optional read-only GraphQL POST for giscus.
 - `.github/workflows/pages.yml` is the only automation. It builds `status.json`, copies the site files into the Pages artifact and deploys it. It runs on every push to `main`, by hand, and on a schedule of every hour. GitHub often delays or skips scheduled runs, so the page says when its data was generated.
-- When the page loads it also asks the GitHub API for stars, forks, last push and recent activity, so those stay current even when a scheduled run was skipped. CI, pull requests, releases and contributions are as of the generated time.
-- `app.js` draws the page in the browser. All text goes through `textContent`. Links go only to `https://github.com/`, plus the fixed Ko-fi support link and the Discord invite (a link only; nothing is loaded from Discord). The page contacts `api.github.com` (the live numbers) and, only when comments are enabled, `giscus.app`. It sets no cookies and loads no external fonts.
+- The home page keeps the snapshot if either live GitHub API request fails. When both succeed, it updates stars and forks for repositories in the snapshot and keeps the newer push time. It updates recent activity if the live feed has usable events. CI, issue counts, pull requests, releases and contributions come from the snapshot.
+- The site renders text with DOM methods, including `textContent` and `createTextNode`. It restricts data-driven links to GitHub. Fixed links include the re:psn project site, Ko-fi and Discord. The site fetches local JSON and uses the GitHub API and the optional giscus widget. It sets no cookies and loads no external fonts.
 - [ARCHITECTURE.md](ARCHITECTURE.md) maps the code: layers, entry points, data and control flow, tests.
 - The project docs pages use `play.js`, which plays the scenarios in `re-psn.json` and `ps3recomp.json`.
-- The workflow needs `contents`, `actions`, `discussions` (read), `pages` and `id-token` permissions on the built-in token. It pins its actions by commit.
+- The workflow declares `permissions: {}` at the top level. The `build` job has `contents: write`, `actions: write`, `discussions: read` and `pages: write`. The `deploy` job has `pages: write` and `id-token: write`. Actions are pinned by commit.
 - Comments use giscus: one discussion for the whole site, titled "Site Discussions", in the category Announcements, so only the giscus bot opens threads. `status.py` reads the repository id and the category id with one GraphQL read query and puts them in `status.json`.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="660"></p>
@@ -63,15 +63,15 @@ The look is ANSI/NFO: a block-letter banner, double-line frames and 16 colours. 
 3. For comments: turn Discussions on and install the [giscus app](https://github.com/apps/giscus) for the repository.
 4. For the social preview: Settings, General, Social preview, upload `assets/social-preview.png` (1280x640).
 
-GitHub turns off scheduled workflows in a public repository after 60 days without activity. Each scheduled run enables the workflow again through the API and, once a day, commits `status.json` to a `snapshot` branch. Whether either resets the 60-day timer is not confirmed by GitHub. If the page shows "status.json is N h old", re-enable the workflow under Actions or push to `main`.
+GitHub turns off scheduled workflows in a public repository after 60 days without activity. After the guard passes, a scheduled run attempts to re-enable the workflow and commit `status.json` to `snapshot`. It skips both if the last snapshot commit is less than 20 hours old. Whether either action resets the 60-day timer is unconfirmed. If the page shows "status.json is N h old", re-enable the workflow under Actions or push to `main`.
 
-Private repositories are never listed. The script skips them and uses a token that cannot read them.
+The generator excludes private repositories from the listing in `status.json`. It accepts an optional `GITHUB_TOKEN` for API access.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="660"></p>
 
 ## Corrections, removal requests and bugs
 
-The site also hosts the contact forms for the ps3rc-feed project. [Open an issue](https://github.com/undecuple/me/issues/new/choose) to correct a wrong label, ask for a listing to be removed, or report a bug on the page or feed. Do not put passwords, tokens, game files or private information in an issue.
+This repository's GitHub issue chooser hosts the ps3rc-feed correction, removal and bug report forms. [Open an issue](https://github.com/undecuple/me/issues/new/choose) to correct a wrong label, ask for a listing to be removed, or report a bug on the page or feed. Do not put passwords, tokens, game files or private information in an issue.
 
 Do not report a security problem in a public issue. Write to undecuple@proton.me.
 
