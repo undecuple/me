@@ -1,31 +1,7 @@
 {
- "generated": "2026-12-02T17:33:44Z",
+ "generated": "2026-12-03T19:37:55Z",
  "user": "undecuple",
  "repos": [
-  {
-   "name": "re-psn",
-   "full_name": "undecuple/re-psn",
-   "url": "https://github.com/undecuple/re-psn",
-   "fork": false,
-   "description": "A reimplementation of PSN (rooms, matchmaking, leaderboards) for statically recompiled PS3 games, with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
-   "stars": 5,
-   "forks": 1,
-   "pushed_at": "2026-12-02T17:08:16Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 11,
-    "summary": "11 success"
-   },
-   "release": {
-    "tag": "v0.10.0",
-    "date": "2026-12-01T06:12:56Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/re-psn/releases/tag/v0.10.0"
-   },
-   "open_prs": 2,
-   "open_issues": 0
-  },
   {
    "name": "gitfurl",
    "full_name": "undecuple/gitfurl",
@@ -34,20 +10,68 @@
    "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-02T16:52:45Z",
+   "pushed_at": "2026-12-03T19:07:07Z",
    "branch": "main",
    "ci": {
-    "state": "fail",
+    "state": "ok",
     "total": 12,
-    "summary": "1 failure, 2 skipped, 9 success"
+    "summary": "2 skipped, 10 success"
    },
    "release": {
-    "tag": "v1.6.0",
-    "date": "2026-11-29T04:19:29Z",
+    "tag": "v1.7.0",
+    "date": "2026-12-02T20:10:21Z",
     "pre": false,
-    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.6.0"
+    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.7.0"
    },
-   "open_prs": 1,
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "ps3rc-feed",
+   "full_name": "undecuple/ps3rc-feed",
+   "url": "https://github.com/undecuple/ps3rc-feed",
+   "fork": false,
+   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-03T16:14:00Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 4,
+    "summary": "4 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 2,
+   "open_issues": 0
+  },
+  {
+   "name": "re-psn",
+   "full_name": "undecuple/re-psn",
+   "url": "https://github.com/undecuple/re-psn",
+   "fork": false,
+   "description": "A reimplementation of PSN (rooms, matchmaking, leaderboards) for statically recompiled PS3 games, with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-03T16:13:55Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 11,
+    "summary": "11 success"
+   },
+   "release": {
+    "tag": "v0.12.0",
+    "date": "2026-12-03T15:10:20Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/re-psn/releases/tag/v0.12.0"
+   },
+   "open_prs": 0,
    "open_issues": 0
   },
   {
@@ -56,14 +80,14 @@
    "url": "https://github.com/undecuple/project-pyrrhus",
    "fork": false,
    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 191,
+   "stars": 192,
    "forks": 9,
-   "pushed_at": "2026-12-02T14:21:12Z",
+   "pushed_at": "2026-12-03T14:43:46Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 11,
-    "summary": "11 success"
+    "total": 5,
+    "summary": "5 success"
    },
    "release": {
     "tag": "v0.1.14",
@@ -75,28 +99,28 @@
    "open_issues": 20
   },
   {
-   "name": "qwarks-awakening",
-   "full_name": "undecuple/qwarks-awakening",
-   "url": "https://github.com/undecuple/qwarks-awakening",
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
    "fork": false,
-   "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
-   "stars": 34,
-   "forks": 1,
-   "pushed_at": "2026-12-02T14:16:15Z",
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-03T14:27:07Z",
    "branch": "main",
    "ci": {
-    "state": "ok",
-    "total": 25,
-    "summary": "5 skipped, 20 success"
+    "state": "wait",
+    "total": 13,
+    "summary": "1 in_progress, 12 success"
    },
    "release": {
-    "tag": "launcher-v0.4.2",
-    "date": "2026-12-02T16:04:52Z",
+    "tag": null,
+    "date": null,
     "pre": false,
-    "url": "https://github.com/undecuple/qwarks-awakening/releases/tag/launcher-v0.4.2"
+    "url": null
    },
    "open_prs": 0,
-   "open_issues": 2
+   "open_issues": 0
   },
   {
    "name": "undecuple",
@@ -106,7 +130,7 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-02T11:19:18Z",
+   "pushed_at": "2026-12-03T13:51:42Z",
    "branch": "main",
    "ci": {
     "state": "none",
@@ -123,54 +147,6 @@
    "open_issues": 0
   },
   {
-   "name": "ps3rc-feed",
-   "full_name": "undecuple/ps3rc-feed",
-   "url": "https://github.com/undecuple/ps3rc-feed",
-   "fork": false,
-   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
-   "stars": 2,
-   "forks": 0,
-   "pushed_at": "2026-12-02T04:45:13Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 68,
-    "summary": "13 skipped, 55 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
-   "name": "project-helghast",
-   "full_name": "undecuple/project-helghast",
-   "url": "https://github.com/undecuple/project-helghast",
-   "fork": false,
-   "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 199,
-   "forks": 6,
-   "pushed_at": "2026-12-02T02:07:03Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 12,
-    "summary": "12 success"
-   },
-   "release": {
-    "tag": "v0.1.11",
-    "date": "2026-11-23T21:10:22Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/project-helghast/releases/tag/v0.1.11"
-   },
-   "open_prs": 4,
-   "open_issues": 8
-  },
-  {
    "name": "agentVIEW",
    "full_name": "undecuple/agentVIEW",
    "url": "https://github.com/undecuple/agentVIEW",
@@ -178,12 +154,12 @@
    "description": "Local-first Linux control-desk preview for Claude Code and Codex: embedded project terminals, hierarchy views, persistent records and read-only documents.",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-02T00:18:36Z",
+   "pushed_at": "2026-12-03T04:39:01Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 3,
-    "summary": "3 success"
+    "total": 1,
+    "summary": "1 success"
    },
    "release": {
     "tag": null,
@@ -195,28 +171,52 @@
    "open_issues": 0
   },
   {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
+   "name": "qwarks-awakening",
+   "full_name": "undecuple/qwarks-awakening",
+   "url": "https://github.com/undecuple/qwarks-awakening",
    "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-01T02:28:07Z",
+   "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
+   "stars": 35,
+   "forks": 1,
+   "pushed_at": "2026-12-03T02:54:35Z",
    "branch": "main",
    "ci": {
-    "state": "wait",
-    "total": 100,
-    "summary": "1 in_progress, 99 success"
+    "state": "ok",
+    "total": 15,
+    "summary": "15 success"
    },
    "release": {
-    "tag": null,
-    "date": null,
+    "tag": "launcher-v0.4.2",
+    "date": "2026-12-02T16:04:52Z",
     "pre": false,
-    "url": null
+    "url": "https://github.com/undecuple/qwarks-awakening/releases/tag/launcher-v0.4.2"
    },
-   "open_prs": 0,
-   "open_issues": 0
+   "open_prs": 1,
+   "open_issues": 2
+  },
+  {
+   "name": "project-helghast",
+   "full_name": "undecuple/project-helghast",
+   "url": "https://github.com/undecuple/project-helghast",
+   "fork": false,
+   "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+   "stars": 200,
+   "forks": 6,
+   "pushed_at": "2026-12-03T01:05:54Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 14,
+    "summary": "1 skipped, 13 success"
+   },
+   "release": {
+    "tag": "v0.1.12",
+    "date": "2026-12-03T01:16:33Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/project-helghast/releases/tag/v0.1.12"
+   },
+   "open_prs": 3,
+   "open_issues": 8
   },
   {
    "name": "insaniquarium-remastered",
@@ -230,8 +230,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 9,
-    "summary": "9 success"
+    "total": 12,
+    "summary": "12 success"
    },
    "release": {
     "tag": "v0.4.3",
@@ -296,7 +296,7 @@
    "url": "https://github.com/undecuple/project-vekta",
    "fork": true,
    "description": "Killzone HD // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 1,
+   "stars": 2,
    "forks": 0,
    "pushed_at": "2026-11-25T18:40:44Z",
    "branch": "main",
@@ -437,137 +437,146 @@
  ],
  "events": [
   {
-   "at": "2026-12-02T15:45:37Z",
-   "what": "opened pull request #171 in",
+   "at": "2026-12-03T19:07:04Z",
+   "what": "merged pull request #187 in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-02T15:13:50Z",
-   "what": "opened pull request #170 in",
+   "at": "2026-12-03T18:51:07Z",
+   "what": "opened pull request #187 in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-02T15:12:23Z",
-   "what": "merged pull request #289 in",
+   "at": "2026-12-03T18:06:35Z",
+   "what": "commented on #124 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-03T16:13:58Z",
+   "what": "merged pull request #69 in",
+   "repo": "undecuple/ps3rc-feed"
+  },
+  {
+   "at": "2026-12-03T15:42:52Z",
+   "what": "merged pull request #313 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-02T15:03:17Z",
-   "what": "merged pull request #169 in",
-   "repo": "undecuple/gitfurl"
+   "at": "2026-12-03T15:28:50Z",
+   "what": "opened pull request #313 in",
+   "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-02T14:50:20Z",
-   "what": "opened pull request #169 in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-02T14:34:27Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-02T14:34:26Z",
-   "what": "merged pull request #168 in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-02T14:28:42Z",
-   "what": "commented on #96 in",
+   "at": "2026-12-03T14:49:39Z",
+   "what": "commented on #65 in",
    "repo": "undecuple/project-pyrrhus"
   },
   {
-   "at": "2026-12-02T14:28:40Z",
-   "what": "commented on #93 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-02T14:21:13Z",
-   "what": "merged pull request #134 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-02T14:16:12Z",
-   "what": "merged pull request #55 in",
-   "repo": "undecuple/qwarks-awakening"
-  },
-  {
-   "at": "2026-12-02T14:15:40Z",
+   "at": "2026-12-03T14:49:37Z",
    "what": "commented on #125 in",
    "repo": "undecuple/project-pyrrhus"
   },
   {
-   "at": "2026-12-02T14:13:26Z",
-   "what": "opened pull request #134 in",
+   "at": "2026-12-03T14:49:35Z",
+   "what": "commented on #116 in",
    "repo": "undecuple/project-pyrrhus"
   },
   {
-   "at": "2026-12-02T14:12:56Z",
-   "what": "commented on #133 in",
+   "at": "2026-12-03T14:49:34Z",
+   "what": "commented on #114 in",
    "repo": "undecuple/project-pyrrhus"
   },
   {
-   "at": "2026-12-02T14:04:28Z",
-   "what": "opened pull request #55 in",
-   "repo": "undecuple/qwarks-awakening"
-  },
-  {
-   "at": "2026-12-02T13:43:51Z",
-   "what": "closed pull request #133 in",
+   "at": "2026-12-03T14:49:32Z",
+   "what": "commented on #112 in",
    "repo": "undecuple/project-pyrrhus"
   },
   {
-   "at": "2026-12-02T13:43:49Z",
-   "what": "commented on #132 in",
+   "at": "2026-12-03T14:49:30Z",
+   "what": "commented on #101 in",
    "repo": "undecuple/project-pyrrhus"
   },
   {
-   "at": "2026-12-02T13:42:57Z",
-   "what": "merged pull request #54 in",
-   "repo": "undecuple/qwarks-awakening"
+   "at": "2026-12-03T14:49:28Z",
+   "what": "commented on #97 in",
+   "repo": "undecuple/project-pyrrhus"
   },
   {
-   "at": "2026-12-02T03:52:14Z",
-   "what": "pushed 1 commit to main in",
+   "at": "2026-12-03T14:47:51Z",
+   "what": "merged pull request #312 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-03T14:40:53Z",
+   "what": "opened pull request #312 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-03T14:34:51Z",
+   "what": "merged pull request #311 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-03T14:32:47Z",
+   "what": "merged pull request #186 in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-02T03:11:43Z",
+   "at": "2026-12-03T14:29:31Z",
+   "what": "commented on #74 in",
+   "repo": "undecuple/project-helghast"
+  },
+  {
+   "at": "2026-12-03T14:29:30Z",
+   "what": "commented on #70 in",
+   "repo": "undecuple/project-helghast"
+  },
+  {
+   "at": "2026-12-03T14:29:28Z",
+   "what": "commented on #68 in",
+   "repo": "undecuple/project-helghast"
+  },
+  {
+   "at": "2026-12-03T14:29:27Z",
+   "what": "commented on #67 in",
+   "repo": "undecuple/project-helghast"
+  },
+  {
+   "at": "2026-12-03T14:27:08Z",
+   "what": "merged pull request #10 in",
+   "repo": "undecuple/me"
+  },
+  {
+   "at": "2026-12-03T14:25:37Z",
+   "what": "opened pull request #186 in",
+   "repo": "undecuple/gitfurl"
+  },
+  {
+   "at": "2026-12-03T14:25:23Z",
+   "what": "opened pull request #311 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-03T14:25:22Z",
    "what": "created branch in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-01T22:46:29Z",
+   "at": "2026-12-02T14:04:27Z",
    "what": "created branch in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-01T18:02:14Z",
-   "what": "created branch in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-01T15:41:40Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-01T05:59:07Z",
-   "what": "created branch in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-11-27T14:03:43Z",
-   "what": "closed pull request #93 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-11-27T14:03:42Z",
-   "what": "closed pull request #96 in",
-   "repo": "undecuple/project-pyrrhus"
+   "repo": "undecuple/qwarks-awakening"
   }
  ],
  "contrib": [
+  {
+   "repo": "SilvioDiaz/tokyojungle",
+   "number": 8,
+   "title": "Notes on a portable or offline installer",
+   "pr": false,
+   "state": "open",
+   "updated": "2026-12-02T17:53:04Z",
+   "url": "https://github.com/SilvioDiaz/tokyojungle/issues/8"
+  },
   {
    "repo": "Tsamiuy/jsp-vs-ex",
    "number": 291,
@@ -918,15 +927,6 @@
    "state": "open",
    "updated": "2026-11-24T05:45:36Z",
    "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/249"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 252,
-   "title": "Docs: code map for maintainers",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-11-24T02:15:39Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/252"
   }
  ],
  "giscus": {
@@ -937,6 +937,6 @@
  },
  "errors": 0,
  "build": {
-  "sha": "096bd29e736c3b19616a7959ebef6d4be02445b4"
+  "sha": "b614189ef346e5d25515a8f4dbfe59d80226f72f"
  }
 }
