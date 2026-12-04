@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-03T19:37:55Z",
+ "generated": "2026-12-04T19:46:17Z",
  "user": "undecuple",
  "repos": [
   {
-   "name": "gitfurl",
-   "full_name": "undecuple/gitfurl",
-   "url": "https://github.com/undecuple/gitfurl",
+   "name": "undecuple",
+   "full_name": "undecuple/undecuple",
+   "url": "https://github.com/undecuple/undecuple",
    "fork": false,
-   "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
+   "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-03T19:07:07Z",
+   "pushed_at": "2026-12-04T18:21:53Z",
    "branch": "main",
    "ci": {
-    "state": "ok",
-    "total": 12,
-    "summary": "2 skipped, 10 success"
+    "state": "none",
+    "total": 0,
+    "summary": ""
    },
    "release": {
-    "tag": "v1.7.0",
-    "date": "2026-12-02T20:10:21Z",
+    "tag": null,
+    "date": null,
     "pre": false,
-    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.7.0"
+    "url": null
    },
    "open_prs": 0,
    "open_issues": 0
@@ -34,12 +34,12 @@
    "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
    "stars": 2,
    "forks": 0,
-   "pushed_at": "2026-12-03T16:14:00Z",
+   "pushed_at": "2026-12-04T15:07:39Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 4,
-    "summary": "4 success"
+    "total": 14,
+    "summary": "2 skipped, 12 success"
    },
    "release": {
     "tag": null,
@@ -48,6 +48,54 @@
     "url": null
    },
    "open_prs": 2,
+   "open_issues": 0
+  },
+  {
+   "name": "gitfurl",
+   "full_name": "undecuple/gitfurl",
+   "url": "https://github.com/undecuple/gitfurl",
+   "fork": false,
+   "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-04T02:55:05Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 14,
+    "summary": "14 success"
+   },
+   "release": {
+    "tag": "v1.8.1",
+    "date": "2026-12-04T03:06:19Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.8.1"
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
+   "fork": false,
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-03T19:37:57Z",
+   "branch": "main",
+   "ci": {
+    "state": "wait",
+    "total": 65,
+    "summary": "1 in_progress, 64 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
    "open_issues": 0
   },
   {
@@ -80,7 +128,7 @@
    "url": "https://github.com/undecuple/project-pyrrhus",
    "fork": false,
    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 192,
+   "stars": 194,
    "forks": 9,
    "pushed_at": "2026-12-03T14:43:46Z",
    "branch": "main",
@@ -97,54 +145,6 @@
    },
    "open_prs": 5,
    "open_issues": 20
-  },
-  {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
-   "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-03T14:27:07Z",
-   "branch": "main",
-   "ci": {
-    "state": "wait",
-    "total": 13,
-    "summary": "1 in_progress, 12 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
-   "name": "undecuple",
-   "full_name": "undecuple/undecuple",
-   "url": "https://github.com/undecuple/undecuple",
-   "fork": false,
-   "description": "",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-03T13:51:42Z",
-   "branch": "main",
-   "ci": {
-    "state": "none",
-    "total": 0,
-    "summary": ""
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
   },
   {
    "name": "agentVIEW",
@@ -200,14 +200,14 @@
    "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 200,
+   "stars": 201,
    "forks": 6,
    "pushed_at": "2026-12-03T01:05:54Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 14,
-    "summary": "1 skipped, 13 success"
+    "total": 16,
+    "summary": "1 skipped, 15 success"
    },
    "release": {
     "tag": "v0.1.12",
@@ -254,8 +254,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 9,
-    "summary": "9 success"
+    "total": 12,
+    "summary": "12 success"
    },
    "release": {
     "tag": "v0.1.0",
@@ -437,134 +437,119 @@
  ],
  "events": [
   {
-   "at": "2026-12-03T19:07:04Z",
-   "what": "merged pull request #187 in",
+   "at": "2026-12-04T02:41:42Z",
+   "what": "created branch in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-03T18:51:07Z",
-   "what": "opened pull request #187 in",
+   "at": "2026-12-03T04:39:03Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-03T03:23:44Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-03T03:14:53Z",
+   "what": "created branch in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-03T02:21:55Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-03T01:58:11Z",
+   "what": "pushed 1 commit to main in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-03T18:06:35Z",
-   "what": "commented on #124 in",
-   "repo": "undecuple/project-pyrrhus"
+   "at": "2026-12-03T01:27:50Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/agentVIEW"
   },
   {
-   "at": "2026-12-03T16:13:58Z",
-   "what": "merged pull request #69 in",
+   "at": "2026-12-03T01:17:33Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-03T00:58:42Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-03T00:39:35Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-03T00:31:17Z",
+   "what": "created branch in",
    "repo": "undecuple/ps3rc-feed"
   },
   {
-   "at": "2026-12-03T15:42:52Z",
-   "what": "merged pull request #313 in",
+   "at": "2026-12-03T00:04:19Z",
+   "what": "pushed 1 commit to main in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-03T15:28:50Z",
-   "what": "opened pull request #313 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-03T14:49:39Z",
-   "what": "commented on #65 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-03T14:49:37Z",
-   "what": "commented on #125 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-03T14:49:35Z",
-   "what": "commented on #116 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-03T14:49:34Z",
-   "what": "commented on #114 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-03T14:49:32Z",
-   "what": "commented on #112 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-03T14:49:30Z",
-   "what": "commented on #101 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-03T14:49:28Z",
-   "what": "commented on #97 in",
-   "repo": "undecuple/project-pyrrhus"
-  },
-  {
-   "at": "2026-12-03T14:47:51Z",
-   "what": "merged pull request #312 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-03T14:40:53Z",
-   "what": "opened pull request #312 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-03T14:34:51Z",
-   "what": "merged pull request #311 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-03T14:32:47Z",
-   "what": "merged pull request #186 in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-03T14:29:31Z",
-   "what": "commented on #74 in",
-   "repo": "undecuple/project-helghast"
-  },
-  {
-   "at": "2026-12-03T14:29:30Z",
-   "what": "commented on #70 in",
-   "repo": "undecuple/project-helghast"
-  },
-  {
-   "at": "2026-12-03T14:29:28Z",
-   "what": "commented on #68 in",
-   "repo": "undecuple/project-helghast"
-  },
-  {
-   "at": "2026-12-03T14:29:27Z",
-   "what": "commented on #67 in",
-   "repo": "undecuple/project-helghast"
-  },
-  {
-   "at": "2026-12-03T14:27:08Z",
-   "what": "merged pull request #10 in",
-   "repo": "undecuple/me"
-  },
-  {
-   "at": "2026-12-03T14:25:37Z",
-   "what": "opened pull request #186 in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-03T14:25:23Z",
-   "what": "opened pull request #311 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-03T14:25:22Z",
+   "at": "2026-12-02T23:41:47Z",
    "what": "created branch in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-02T14:04:27Z",
+   "at": "2026-12-02T23:32:58Z",
    "what": "created branch in",
-   "repo": "undecuple/qwarks-awakening"
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-02T22:31:10Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-02T22:23:13Z",
+   "what": "created branch in",
+   "repo": "undecuple/gitfurl"
+  },
+  {
+   "at": "2026-12-02T22:17:46Z",
+   "what": "created branch in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-02T21:37:54Z",
+   "what": "pushed 1 commit to feat/alerts in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-02T21:35:01Z",
+   "what": "pushed 1 commit to sync-0112 in",
+   "repo": "undecuple/project-helghast"
+  },
+  {
+   "at": "2026-12-02T21:24:17Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-02T20:56:26Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/gitfurl"
+  },
+  {
+   "at": "2026-12-02T20:54:48Z",
+   "what": "created branch in",
+   "repo": "undecuple/gitfurl"
+  },
+  {
+   "at": "2026-12-02T20:51:51Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
   }
  ],
  "contrib": [
