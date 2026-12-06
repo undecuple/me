@@ -1,31 +1,7 @@
 {
- "generated": "2026-12-05T20:39:06Z",
+ "generated": "2026-12-06T20:40:20Z",
  "user": "undecuple",
  "repos": [
-  {
-   "name": "undecuple",
-   "full_name": "undecuple/undecuple",
-   "url": "https://github.com/undecuple/undecuple",
-   "fork": false,
-   "description": "",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-05T18:57:19Z",
-   "branch": "main",
-   "ci": {
-    "state": "none",
-    "total": 0,
-    "summary": ""
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
   {
    "name": "ps3rc-feed",
    "full_name": "undecuple/ps3rc-feed",
@@ -34,12 +10,12 @@
    "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
    "stars": 2,
    "forks": 0,
-   "pushed_at": "2026-12-05T14:36:28Z",
+   "pushed_at": "2026-12-06T13:44:57Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 29,
-    "summary": "5 skipped, 24 success"
+    "total": 44,
+    "summary": "8 skipped, 36 success"
    },
    "release": {
     "tag": null,
@@ -51,6 +27,30 @@
    "open_issues": 0
   },
   {
+   "name": "undecuple",
+   "full_name": "undecuple/undecuple",
+   "url": "https://github.com/undecuple/undecuple",
+   "fork": false,
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-06T09:28:15Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 1,
+    "summary": "1 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
    "name": "me",
    "full_name": "undecuple/me",
    "url": "https://github.com/undecuple/me",
@@ -58,7 +58,7 @@
    "description": "Status page for the undecuple projects",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-04T19:46:19Z",
+   "pushed_at": "2026-12-05T20:39:09Z",
    "branch": "main",
    "ci": {
     "state": "wait",
@@ -128,7 +128,7 @@
    "url": "https://github.com/undecuple/project-pyrrhus",
    "fork": false,
    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 196,
+   "stars": 198,
    "forks": 9,
    "pushed_at": "2026-12-03T14:43:46Z",
    "branch": "main",
@@ -200,14 +200,14 @@
    "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 203,
+   "stars": 206,
    "forks": 6,
    "pushed_at": "2026-12-03T01:05:54Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 18,
-    "summary": "1 skipped, 17 success"
+    "total": 20,
+    "summary": "1 skipped, 19 success"
    },
    "release": {
     "tag": "v0.1.12",
@@ -437,6 +437,11 @@
  ],
  "events": [
   {
+   "at": "2026-12-04T02:54:55Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/gitfurl"
+  },
+  {
    "at": "2026-12-03T22:40:49Z",
    "what": "pushed 1 commit to main in",
    "repo": "undecuple/gitfurl"
@@ -504,11 +509,6 @@
   {
    "at": "2026-12-03T03:23:44Z",
    "what": "pushed 1 commit to main in",
-   "repo": "undecuple/agentVIEW"
-  },
-  {
-   "at": "2026-12-03T03:14:53Z",
-   "what": "created branch in",
    "repo": "undecuple/agentVIEW"
   },
   {
