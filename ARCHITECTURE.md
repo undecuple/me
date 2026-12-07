@@ -136,6 +136,7 @@ The build generates `status.json` and packages static files as-is. The repositor
 | Workflow syntax | `actionlint` | `pages.yml` |
 | Script syntax | Run `node --check app.js && node --check play.js` and `python3 -m py_compile tools/status.py`. | parse errors |
 | Data | Run `python3 tools/status.py USER /tmp/status.json` for the REST check. Set `GITHUB_TOKEN` and append `OWNER/REPO` to exercise the giscus query. | REST calls, optional GraphQL query and file shape |
+| Assets | `python3 tools/make_assets.py` rewrites `assets/banner.svg`, `assets/divider.svg` and `assets/social-preview.png` from fixed inputs; `git diff --exit-code assets` after a run shows no change; it refuses a zlib version it was not tested with | the images are reproducible |
 | Local site | copy the files and a current `status.json` into one folder, `python3 -m http.server`, open `index.html` | rendering and live overlay |
 | Browser behaviour | In headless Chromium over the DevTools protocol, check all five shipped pages for console errors. Exercise the home-page and scenario controls at 420 px and 1100 px. Verify that the 404 page displays the requested path. | the interactive parts and 404 path display |
 | After a merge | the `pages` run is green, and `status.json` `build.sha` equals `main` | the deployment |
