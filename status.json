@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-06T20:40:20Z",
+ "generated": "2026-12-08T03:37:18Z",
  "user": "undecuple",
  "repos": [
   {
-   "name": "ps3rc-feed",
-   "full_name": "undecuple/ps3rc-feed",
-   "url": "https://github.com/undecuple/ps3rc-feed",
+   "name": "re-psn",
+   "full_name": "undecuple/re-psn",
+   "url": "https://github.com/undecuple/re-psn",
    "fork": false,
-   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
-   "stars": 2,
-   "forks": 0,
-   "pushed_at": "2026-12-06T13:44:57Z",
+   "description": "A reimplementation of PSN (rooms, matchmaking, leaderboards) for statically recompiled PS3 games, with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-08T03:33:27Z",
    "branch": "main",
    "ci": {
-    "state": "ok",
-    "total": 44,
-    "summary": "8 skipped, 36 success"
+    "state": "wait",
+    "total": 11,
+    "summary": "1 in_progress, 10 success"
    },
    "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
+    "tag": "v0.13.0",
+    "date": "2026-12-08T02:51:50Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/re-psn/releases/tag/v0.13.0"
    },
-   "open_prs": 2,
+   "open_prs": 0,
    "open_issues": 0
   },
   {
@@ -34,12 +34,156 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-06T09:28:15Z",
+   "pushed_at": "2026-12-08T02:55:13Z",
+   "branch": "main",
+   "ci": {
+    "state": "none",
+    "total": 0,
+    "summary": ""
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "agentVIEW",
+   "full_name": "undecuple/agentVIEW",
+   "url": "https://github.com/undecuple/agentVIEW",
+   "fork": false,
+   "description": "Local-first Linux control-desk preview for Claude Code and Codex: embedded project terminals, hierarchy views, persistent records and read-only documents.",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-08T02:51:25Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 1,
-    "summary": "1 success"
+    "total": 6,
+    "summary": "1 skipped, 5 success"
+   },
+   "release": {
+    "tag": "v0.2.0",
+    "date": "2026-12-08T03:13:02Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/agentVIEW/releases/tag/v0.2.0"
+   },
+   "open_prs": 1,
+   "open_issues": 0
+  },
+  {
+   "name": "gitfurl",
+   "full_name": "undecuple/gitfurl",
+   "url": "https://github.com/undecuple/gitfurl",
+   "fork": false,
+   "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-08T02:41:17Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 9,
+    "summary": "9 success"
+   },
+   "release": {
+    "tag": "v1.8.1",
+    "date": "2026-12-04T03:06:19Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.8.1"
+   },
+   "open_prs": 2,
+   "open_issues": 0
+  },
+  {
+   "name": "project-pyrrhus",
+   "full_name": "undecuple/project-pyrrhus",
+   "url": "https://github.com/undecuple/project-pyrrhus",
+   "fork": false,
+   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+   "stars": 200,
+   "forks": 9,
+   "pushed_at": "2026-12-08T01:20:47Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 11,
+    "summary": "11 success"
+   },
+   "release": {
+    "tag": "v0.1.14",
+    "date": "2026-12-01T02:39:05Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.14"
+   },
+   "open_prs": 3,
+   "open_issues": 21
+  },
+  {
+   "name": "ps3recomp",
+   "full_name": "undecuple/ps3recomp",
+   "url": "https://github.com/undecuple/ps3recomp",
+   "fork": true,
+   "description": "Static recompilation runtime libraries for PlayStation 3 titles. ",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-08T00:31:11Z",
+   "branch": "master",
+   "ci": {
+    "state": "none",
+    "total": 0,
+    "summary": ""
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "insaniquarium-remastered",
+   "full_name": "undecuple/insaniquarium-remastered",
+   "url": "https://github.com/undecuple/insaniquarium-remastered",
+   "fork": false,
+   "description": "Mods for Insaniquarium! Deluxe on Steam: online co-op, extra modes, achievements, mutators and more.",
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-07T22:45:08Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 6,
+    "summary": "6 success"
+   },
+   "release": {
+    "tag": "v0.4.3",
+    "date": "2026-11-18T00:05:04Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/insaniquarium-remastered/releases/tag/v0.4.3"
+   },
+   "open_prs": 1,
+   "open_issues": 1
+  },
+  {
+   "name": "ps3rc-feed",
+   "full_name": "undecuple/ps3rc-feed",
+   "url": "https://github.com/undecuple/ps3rc-feed",
+   "fork": false,
+   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-07T21:29:57Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 14,
+    "summary": "1 skipped, 13 success"
    },
    "release": {
     "tag": null,
@@ -58,12 +202,12 @@
    "description": "Status page for the undecuple projects",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-05T20:39:09Z",
+   "pushed_at": "2026-12-07T21:14:29Z",
    "branch": "main",
    "ci": {
     "state": "wait",
-    "total": 100,
-    "summary": "1 in_progress, 99 success"
+    "total": 15,
+    "summary": "1 in_progress, 14 success"
    },
    "release": {
     "tag": null,
@@ -72,102 +216,6 @@
     "url": null
    },
    "open_prs": 0,
-   "open_issues": 0
-  },
-  {
-   "name": "gitfurl",
-   "full_name": "undecuple/gitfurl",
-   "url": "https://github.com/undecuple/gitfurl",
-   "fork": false,
-   "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-04T02:55:05Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 14,
-    "summary": "14 success"
-   },
-   "release": {
-    "tag": "v1.8.1",
-    "date": "2026-12-04T03:06:19Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.8.1"
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
-   "name": "re-psn",
-   "full_name": "undecuple/re-psn",
-   "url": "https://github.com/undecuple/re-psn",
-   "fork": false,
-   "description": "A reimplementation of PSN (rooms, matchmaking, leaderboards) for statically recompiled PS3 games, with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
-   "stars": 5,
-   "forks": 1,
-   "pushed_at": "2026-12-03T16:13:55Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 11,
-    "summary": "11 success"
-   },
-   "release": {
-    "tag": "v0.12.0",
-    "date": "2026-12-03T15:10:20Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/re-psn/releases/tag/v0.12.0"
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
-   "name": "project-pyrrhus",
-   "full_name": "undecuple/project-pyrrhus",
-   "url": "https://github.com/undecuple/project-pyrrhus",
-   "fork": false,
-   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 198,
-   "forks": 9,
-   "pushed_at": "2026-12-03T14:43:46Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 5,
-    "summary": "5 success"
-   },
-   "release": {
-    "tag": "v0.1.14",
-    "date": "2026-12-01T02:39:05Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.14"
-   },
-   "open_prs": 5,
-   "open_issues": 20
-  },
-  {
-   "name": "agentVIEW",
-   "full_name": "undecuple/agentVIEW",
-   "url": "https://github.com/undecuple/agentVIEW",
-   "fork": false,
-   "description": "Local-first Linux control-desk preview for Claude Code and Codex: embedded project terminals, hierarchy views, persistent records and read-only documents.",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-03T04:39:01Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 1,
-    "summary": "1 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 1,
    "open_issues": 0
   },
   {
@@ -178,12 +226,12 @@
    "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
    "stars": 36,
    "forks": 1,
-   "pushed_at": "2026-12-03T02:54:35Z",
+   "pushed_at": "2026-12-07T20:20:53Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 15,
-    "summary": "15 success"
+    "total": 6,
+    "summary": "6 success"
    },
    "release": {
     "tag": "launcher-v0.4.2",
@@ -191,7 +239,7 @@
     "pre": false,
     "url": "https://github.com/undecuple/qwarks-awakening/releases/tag/launcher-v0.4.2"
    },
-   "open_prs": 1,
+   "open_prs": 0,
    "open_issues": 3
   },
   {
@@ -200,14 +248,14 @@
    "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 206,
+   "stars": 208,
    "forks": 6,
    "pushed_at": "2026-12-03T01:05:54Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 20,
-    "summary": "1 skipped, 19 success"
+    "total": 25,
+    "summary": "1 skipped, 24 success"
    },
    "release": {
     "tag": "v0.1.12",
@@ -217,30 +265,6 @@
    },
    "open_prs": 3,
    "open_issues": 8
-  },
-  {
-   "name": "insaniquarium-remastered",
-   "full_name": "undecuple/insaniquarium-remastered",
-   "url": "https://github.com/undecuple/insaniquarium-remastered",
-   "fork": false,
-   "description": "Mods for Insaniquarium! Deluxe on Steam: online co-op, extra modes, achievements, mutators and more.",
-   "stars": 4,
-   "forks": 1,
-   "pushed_at": "2026-11-26T14:57:49Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 12,
-    "summary": "12 success"
-   },
-   "release": {
-    "tag": "v0.4.3",
-    "date": "2026-11-18T00:05:04Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/insaniquarium-remastered/releases/tag/v0.4.3"
-   },
-   "open_prs": 0,
-   "open_issues": 1
   },
   {
    "name": "paatii-neko",
@@ -302,8 +326,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 13,
-    "summary": "2 skipped, 11 success"
+    "total": 16,
+    "summary": "2 skipped, 14 success"
    },
    "release": {
     "tag": null,
@@ -387,30 +411,6 @@
    "open_issues": 0
   },
   {
-   "name": "ps3recomp",
-   "full_name": "undecuple/ps3recomp",
-   "url": "https://github.com/undecuple/ps3recomp",
-   "fork": true,
-   "description": "Static recompilation runtime libraries for PlayStation 3 titles. ",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-11-24T00:57:04Z",
-   "branch": "master",
-   "ci": {
-    "state": "none",
-    "total": 0,
-    "summary": ""
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
    "name": "ico-recomp",
    "full_name": "undecuple/ico-recomp",
    "url": "https://github.com/undecuple/ico-recomp",
@@ -437,97 +437,166 @@
  ],
  "events": [
   {
-   "at": "2026-12-04T02:54:55Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-03T22:40:49Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-03T19:59:59Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-03T15:42:53Z",
-   "what": "pushed 1 commit to main in",
+   "at": "2026-12-08T03:33:26Z",
+   "what": "merged pull request #325 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-03T15:28:49Z",
-   "what": "created branch in",
+   "at": "2026-12-08T03:28:31Z",
+   "what": "opened pull request #325 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-03T14:40:51Z",
-   "what": "created branch in",
+   "at": "2026-12-08T03:24:56Z",
+   "what": "merged pull request #324 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-03T14:32:49Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-03T14:25:36Z",
-   "what": "created branch in",
-   "repo": "undecuple/gitfurl"
-  },
-  {
-   "at": "2026-12-03T13:52:22Z",
-   "what": "pushed 1 commit to main in",
+   "at": "2026-12-08T03:18:21Z",
+   "what": "opened pull request #324 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-03T13:51:44Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/undecuple"
-  },
-  {
-   "at": "2026-12-03T13:25:27Z",
-   "what": "created branch in",
+   "at": "2026-12-08T03:07:37Z",
+   "what": "merged pull request #323 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-03T13:11:03Z",
-   "what": "pushed 1 commit to main in",
+   "at": "2026-12-08T03:02:12Z",
+   "what": "opened pull request #323 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T02:41:15Z",
+   "what": "merged pull request #195 in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-03T13:01:49Z",
-   "what": "pushed 1 commit to window/route-card in",
+   "at": "2026-12-08T02:33:12Z",
+   "what": "opened pull request #195 in",
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-03T05:39:51Z",
-   "what": "created branch in",
-   "repo": "undecuple/gitfurl"
+   "at": "2026-12-08T02:22:33Z",
+   "what": "merged pull request #322 in",
+   "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-03T03:23:44Z",
-   "what": "pushed 1 commit to main in",
+   "at": "2026-12-08T02:19:11Z",
+   "what": "merged pull request #65 in",
    "repo": "undecuple/agentVIEW"
   },
   {
-   "at": "2026-12-03T02:21:55Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/agentVIEW"
-  },
-  {
-   "at": "2026-12-02T22:31:10Z",
-   "what": "created branch in",
+   "at": "2026-12-08T02:18:42Z",
+   "what": "opened pull request #322 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-02T22:23:13Z",
-   "what": "created branch in",
-   "repo": "undecuple/gitfurl"
+   "at": "2026-12-08T02:10:27Z",
+   "what": "merged pull request #321 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T02:10:24Z",
+   "what": "opened pull request #65 in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-08T01:30:31Z",
+   "what": "opened pull request #321 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T01:25:27Z",
+   "what": "merged pull request #320 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T01:20:46Z",
+   "what": "merged pull request #139 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-08T01:07:59Z",
+   "what": "opened pull request #320 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T01:07:40Z",
+   "what": "opened pull request #139 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-08T01:03:09Z",
+   "what": "merged pull request #64 in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-08T01:02:29Z",
+   "what": "merged pull request #63 in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-08T01:02:15Z",
+   "what": "merged pull request #319 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T00:57:07Z",
+   "what": "opened pull request #319 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T00:53:49Z",
+   "what": "opened pull request #64 in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-08T00:53:42Z",
+   "what": "opened pull request #63 in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-08T00:47:17Z",
+   "what": "merged pull request #318 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T00:41:11Z",
+   "what": "opened pull request #318 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T00:34:25Z",
+   "what": "merged pull request #316 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T00:31:19Z",
+   "what": "opened pull request #903 in",
+   "repo": "sp00nznet/ps3recomp"
+  },
+  {
+   "at": "2026-12-08T00:29:32Z",
+   "what": "commented on #317 in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T00:22:26Z",
+   "what": "closed pull request #317 in",
+   "repo": "undecuple/re-psn"
   }
  ],
  "contrib": [
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 903,
+   "title": "cellHttp: request header setters, cookie init, and a request buffer that cannot overflow",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-08T00:31:19Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/903"
+  },
   {
    "repo": "SilvioDiaz/tokyojungle",
    "number": 8,
@@ -878,15 +947,6 @@
    "state": "merged",
    "updated": "2026-11-24T11:43:12Z",
    "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/251"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 249,
-   "title": "Online: reconcile rollback safety and session menus (#248)",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-11-24T05:45:36Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/249"
   }
  ],
  "giscus": {
@@ -897,6 +957,6 @@
  },
  "errors": 0,
  "build": {
-  "sha": "b614189ef346e5d25515a8f4dbfe59d80226f72f"
+  "sha": "bc536f0ed144210ca17458d6977877fcf101ae5d"
  }
 }
