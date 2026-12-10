@@ -1,31 +1,7 @@
 {
- "generated": "2026-12-09T01:55:23Z",
+ "generated": "2026-12-10T05:48:12Z",
  "user": "undecuple",
  "repos": [
-  {
-   "name": "re-psn",
-   "full_name": "undecuple/re-psn",
-   "url": "https://github.com/undecuple/re-psn",
-   "fork": false,
-   "description": "A reimplementation of PSN (rooms, matchmaking, leaderboards) for statically recompiled PS3 games, with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
-   "stars": 5,
-   "forks": 1,
-   "pushed_at": "2026-12-09T01:29:14Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 11,
-    "summary": "11 success"
-   },
-   "release": {
-    "tag": "v0.15.0",
-    "date": "2026-12-08T22:16:37Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/re-psn/releases/tag/v0.15.0"
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
   {
    "name": "undecuple",
    "full_name": "undecuple/undecuple",
@@ -34,7 +10,7 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-09T00:55:30Z",
+   "pushed_at": "2026-12-10T04:55:11Z",
    "branch": "main",
    "ci": {
     "state": "none",
@@ -51,6 +27,78 @@
    "open_issues": 0
   },
   {
+   "name": "project-pyrrhus",
+   "full_name": "undecuple/project-pyrrhus",
+   "url": "https://github.com/undecuple/project-pyrrhus",
+   "fork": false,
+   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+   "stars": 201,
+   "forks": 9,
+   "pushed_at": "2026-12-10T02:12:49Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 17,
+    "summary": "17 success"
+   },
+   "release": {
+    "tag": "v0.1.14",
+    "date": "2026-12-01T02:39:05Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.14"
+   },
+   "open_prs": 3,
+   "open_issues": 20
+  },
+  {
+   "name": "re-psn",
+   "full_name": "undecuple/re-psn",
+   "url": "https://github.com/undecuple/re-psn",
+   "fork": false,
+   "description": "A reimplementation of PSN (rooms, matchmaking, leaderboards) for statically recompiled PS3 games, with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
+   "stars": 5,
+   "forks": 1,
+   "pushed_at": "2026-12-09T23:23:25Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 11,
+    "summary": "11 success"
+   },
+   "release": {
+    "tag": "v0.16.0",
+    "date": "2026-12-09T23:04:46Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/re-psn/releases/tag/v0.16.0"
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "ps3rc-feed",
+   "full_name": "undecuple/ps3rc-feed",
+   "url": "https://github.com/undecuple/ps3rc-feed",
+   "fork": false,
+   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-09T17:04:11Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 43,
+    "summary": "5 skipped, 38 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 1,
+   "open_issues": 0
+  },
+  {
    "name": "ps3recomp",
    "full_name": "undecuple/ps3recomp",
    "url": "https://github.com/undecuple/ps3recomp",
@@ -58,7 +106,7 @@
    "description": "Static recompilation runtime libraries for PlayStation 3 titles. ",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-08T19:10:30Z",
+   "pushed_at": "2026-12-09T13:12:34Z",
    "branch": "master",
    "ci": {
     "state": "none",
@@ -75,19 +123,19 @@
    "open_issues": 0
   },
   {
-   "name": "ps3rc-feed",
-   "full_name": "undecuple/ps3rc-feed",
-   "url": "https://github.com/undecuple/ps3rc-feed",
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
    "fork": false,
-   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
-   "stars": 2,
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-08T16:57:02Z",
+   "pushed_at": "2026-12-09T01:55:26Z",
    "branch": "main",
    "ci": {
-    "state": "ok",
-    "total": 29,
-    "summary": "3 skipped, 26 success"
+    "state": "wait",
+    "total": 100,
+    "summary": "1 in_progress, 99 success"
    },
    "release": {
     "tag": null,
@@ -95,7 +143,7 @@
     "pre": false,
     "url": null
    },
-   "open_prs": 1,
+   "open_prs": 0,
    "open_issues": 0
   },
   {
@@ -147,30 +195,6 @@
    "open_issues": 0
   },
   {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
-   "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-08T03:37:21Z",
-   "branch": "main",
-   "ci": {
-    "state": "wait",
-    "total": 65,
-    "summary": "1 in_progress, 64 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
    "name": "gitfurl",
    "full_name": "undecuple/gitfurl",
    "url": "https://github.com/undecuple/gitfurl",
@@ -195,30 +219,6 @@
    "open_issues": 0
   },
   {
-   "name": "project-pyrrhus",
-   "full_name": "undecuple/project-pyrrhus",
-   "url": "https://github.com/undecuple/project-pyrrhus",
-   "fork": false,
-   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 201,
-   "forks": 9,
-   "pushed_at": "2026-12-08T01:20:47Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 11,
-    "summary": "11 success"
-   },
-   "release": {
-    "tag": "v0.1.14",
-    "date": "2026-12-01T02:39:05Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.14"
-   },
-   "open_prs": 3,
-   "open_issues": 20
-  },
-  {
    "name": "qwarks-awakening",
    "full_name": "undecuple/qwarks-awakening",
    "url": "https://github.com/undecuple/qwarks-awakening",
@@ -230,8 +230,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 6,
-    "summary": "6 success"
+    "total": 7,
+    "summary": "7 success"
    },
    "release": {
     "tag": "launcher-v0.4.2",
@@ -240,7 +240,7 @@
     "url": "https://github.com/undecuple/qwarks-awakening/releases/tag/launcher-v0.4.2"
    },
    "open_prs": 0,
-   "open_issues": 3
+   "open_issues": 4
   },
   {
    "name": "project-helghast",
@@ -248,14 +248,14 @@
    "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 212,
+   "stars": 213,
    "forks": 7,
    "pushed_at": "2026-12-03T01:05:54Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 27,
-    "summary": "1 skipped, 26 success"
+    "total": 30,
+    "summary": "1 skipped, 29 success"
    },
    "release": {
     "tag": "v0.1.12",
@@ -437,142 +437,141 @@
  ],
  "events": [
   {
-   "at": "2026-12-09T01:29:12Z",
-   "what": "merged pull request #349 in",
+   "at": "2026-12-10T01:59:32Z",
+   "what": "merged pull request #141 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-10T01:44:09Z",
+   "what": "opened pull request #141 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-09T23:23:24Z",
+   "what": "merged pull request #353 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-09T01:20:41Z",
-   "what": "opened pull request #349 in",
+   "at": "2026-12-09T23:18:13Z",
+   "what": "opened pull request #353 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-09T01:04:42Z",
-   "what": "merged pull request #348 in",
+   "at": "2026-12-09T23:10:32Z",
+   "what": "merged pull request #140 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-09T22:55:39Z",
+   "what": "opened pull request #140 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-09T22:44:51Z",
+   "what": "merged pull request #352 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-09T01:00:17Z",
-   "what": "merged pull request #347 in",
+   "at": "2026-12-09T22:39:38Z",
+   "what": "opened pull request #352 in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-09T00:53:54Z",
-   "what": "opened pull request #348 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-09T00:53:49Z",
-   "what": "merged pull request #346 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-09T00:44:47Z",
-   "what": "opened pull request #347 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-09T00:44:42Z",
-   "what": "opened pull request #346 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T22:34:23Z",
-   "what": "merged pull request #345 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T22:29:07Z",
-   "what": "merged pull request #344 in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T05:45:07Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T05:11:43Z",
-   "what": "created branch in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T03:33:27Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T03:28:31Z",
-   "what": "created branch in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T03:24:57Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T01:07:58Z",
-   "what": "created branch in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T01:03:11Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/agentVIEW"
-  },
-  {
-   "at": "2026-12-08T01:02:30Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/agentVIEW"
-  },
-  {
-   "at": "2026-12-08T01:02:16Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T00:57:05Z",
-   "what": "created branch in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T00:47:18Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/re-psn"
-  },
-  {
-   "at": "2026-12-08T00:31:12Z",
+   "at": "2026-12-09T13:12:35Z",
    "what": "created branch in",
    "repo": "undecuple/ps3recomp"
   },
   {
-   "at": "2026-12-08T00:18:53Z",
+   "at": "2026-12-08T21:20:08Z",
    "what": "created branch in",
    "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-07T23:01:59Z",
-   "what": "created branch in",
-   "repo": "undecuple/agentVIEW"
-  },
-  {
-   "at": "2026-12-07T20:37:04Z",
+   "at": "2026-12-08T19:54:37Z",
    "what": "pushed 1 commit to main in",
-   "repo": "undecuple/project-pyrrhus"
+   "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-07T20:16:16Z",
-   "what": "pushed 1 commit to freshness-check in",
-   "repo": "undecuple/ps3rc-feed"
+   "at": "2026-12-08T19:31:15Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/re-psn"
   },
   {
-   "at": "2026-12-07T20:12:09Z",
-   "what": "pushed 1 commit to skip-unchanged in",
-   "repo": "undecuple/ps3rc-feed"
+   "at": "2026-12-08T19:26:04Z",
+   "what": "pushed 1 commit to metrics-endpoint in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T19:23:09Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T19:14:09Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T19:10:25Z",
+   "what": "created branch in",
+   "repo": "undecuple/ps3recomp"
+  },
+  {
+   "at": "2026-12-08T18:11:01Z",
+   "what": "pushed 1 commit to roadmap-refresh in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T18:00:53Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T17:24:36Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T15:38:45Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T15:20:40Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/insaniquarium-remastered"
+  },
+  {
+   "at": "2026-12-08T15:14:52Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T15:10:06Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T13:24:06Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
+  },
+  {
+   "at": "2026-12-08T06:23:59Z",
+   "what": "created branch in",
+   "repo": "undecuple/re-psn"
   }
  ],
  "contrib": [
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 912,
+   "title": "np_psnr: fail a relayed send too large for one UDP datagram",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-09T13:12:37Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/912"
+  },
   {
    "repo": "sp00nznet/ps3recomp",
    "number": 910,
@@ -923,15 +922,6 @@
    "state": "open",
    "updated": "2026-11-24T19:39:51Z",
    "url": "https://github.com/Tsamiuy/jsp-vs-ex/issues/259"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 257,
-   "title": "Training: damage, combo and vitals readout (display only)",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-11-24T17:17:07Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/257"
   }
  ],
  "giscus": {
