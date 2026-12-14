@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:24:34Z",
+ "generated": "2026-12-14T01:59:58Z",
  "user": "undecuple",
  "repos": [
   {
@@ -10,12 +10,12 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-12T20:55:15Z",
+   "pushed_at": "2026-12-14T01:55:20Z",
    "branch": "main",
    "ci": {
-    "state": "ok",
-    "total": 1,
-    "summary": "1 success"
+    "state": "none",
+    "total": 0,
+    "summary": ""
    },
    "release": {
     "tag": null,
@@ -34,12 +34,12 @@
    "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
    "stars": 2,
    "forks": 0,
-   "pushed_at": "2026-12-12T08:54:48Z",
+   "pushed_at": "2026-12-13T16:14:39Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 70,
-    "summary": "9 skipped, 61 success"
+    "total": 84,
+    "summary": "11 skipped, 73 success"
    },
    "release": {
     "tag": null,
@@ -58,7 +58,7 @@
    "description": "Status page for the undecuple projects",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-11T12:07:02Z",
+   "pushed_at": "2026-12-12T22:24:36Z",
    "branch": "main",
    "ci": {
     "state": "wait",
@@ -80,8 +80,8 @@
    "url": "https://github.com/undecuple/project-pyrrhus",
    "fork": false,
    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 210,
-   "forks": 9,
+   "stars": 211,
+   "forks": 8,
    "pushed_at": "2026-12-10T23:38:53Z",
    "branch": "main",
    "ci": {
@@ -129,7 +129,7 @@
    "fork": false,
    "description": "A reimplementation of PSN (rooms, matchmaking, leaderboards) for statically recompiled PS3 games, with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
    "stars": 7,
-   "forks": 1,
+   "forks": 0,
    "pushed_at": "2026-12-09T23:23:25Z",
    "branch": "main",
    "ci": {
@@ -225,7 +225,7 @@
    "fork": false,
    "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
    "stars": 37,
-   "forks": 1,
+   "forks": 0,
    "pushed_at": "2026-12-07T20:20:53Z",
    "branch": "main",
    "ci": {
@@ -249,13 +249,13 @@
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
    "stars": 216,
-   "forks": 7,
+   "forks": 6,
    "pushed_at": "2026-12-03T01:05:54Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 36,
-    "summary": "1 skipped, 35 success"
+    "total": 38,
+    "summary": "1 skipped, 37 success"
    },
    "release": {
     "tag": "v0.1.12",
@@ -263,7 +263,7 @@
     "pre": true,
     "url": "https://github.com/undecuple/project-helghast/releases/tag/v0.1.12"
    },
-   "open_prs": 3,
+   "open_prs": 1,
    "open_issues": 8
   },
   {
