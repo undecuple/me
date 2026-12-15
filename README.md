@@ -51,7 +51,7 @@ The site uses an ANSI/NFO style with a block-letter banner, double-line frames a
 - The site renders text with DOM methods, including `textContent` and `createTextNode`. It restricts data-driven links to GitHub. Fixed links include the re:psn project site, Ko-fi and Discord. The site fetches local JSON and uses the GitHub API and the optional giscus widget. It sets no cookies and loads no external fonts.
 - [ARCHITECTURE.md](ARCHITECTURE.md) maps the code: layers, entry points, data and control flow, tests.
 - The project docs pages use `play.js`, which plays the scenarios in `re-psn.json` and `ps3recomp.json`.
-- The workflow declares `permissions: {}` at the top level. The `build` job has `contents: write`, `actions: write`, `discussions: read` and `pages: write`. The `deploy` job has `pages: write` and `id-token: write`. Actions are pinned by commit.
+- The workflow declares `permissions: {}` at the top level. The `build` job has `contents: read`, `discussions: read` and `pages: write`, and its checkout keeps no token. The `deploy` job has `pages: write` and `id-token: write`. The scheduled-only `snapshot` job, which runs after a successful deploy, has `contents: write` and `actions: write`. Actions are pinned by commit.
 - Comments use giscus: one discussion for the whole site, titled "Site Discussions", in the category Announcements, so only the giscus bot opens threads. `status.py` reads the repository id and the category id with one GraphQL read query and puts them in `status.json`.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="660"></p>
@@ -63,7 +63,7 @@ The site uses an ANSI/NFO style with a block-letter banner, double-line frames a
 3. For comments: turn Discussions on and install the [giscus app](https://github.com/apps/giscus) for the repository.
 4. For the social preview: Settings, General, Social preview, upload `assets/social-preview.png` (1280x640).
 
-GitHub turns off scheduled workflows in a public repository after 60 days without activity. After the guard passes, a scheduled run attempts to re-enable the workflow and commit `status.json` to `snapshot`. It skips both if the last snapshot commit is less than 20 hours old. Whether either action resets the 60-day timer is unconfirmed. If the page shows "status.json is N h old", re-enable the workflow under Actions or push to `main`.
+GitHub turns off scheduled workflows in a public repository after 60 days without activity. After the guard passes and the deploy succeeds, a scheduled run attempts to re-enable the workflow and commit `status.json` to `snapshot`. It skips both if the last snapshot commit is less than 20 hours old. Whether either action resets the 60-day timer is unconfirmed. If the page shows "status.json is N h old", re-enable the workflow under Actions or push to `main`.
 
 The generator excludes private repositories from the listing in `status.json`. It accepts an optional `GITHUB_TOKEN` for API access.
 
