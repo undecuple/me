@@ -20,6 +20,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false   # tools/status.py runs without a token on disk
+      - name: Tests (tools/status.py, offline)
+        if: github.event_name == 'push'
+        run: python3 -m unittest discover -s tests
       - name: Build status.json
         env:
           GITHUB_TOKEN: ${{ github.token }}
