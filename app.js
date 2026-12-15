@@ -123,6 +123,17 @@
     var box = document.getElementById("comments");
     if (!box || !g || !/^R_[A-Za-z0-9_-]+$/.test(g.repo_id || "") || !/^DIC_[A-Za-z0-9_-]+$/.test(g.category_id || "") ||
         !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(g.repo || "")) return;
+    // nothing is requested from giscus.app until the visitor asks for the comments
+    var ask = el("p", "none", "Comments load from giscus.app (it talks to GitHub) only after you click. ");
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = "Show comments";
+    btn.addEventListener("click", function () { load(g, box); });
+    ask.appendChild(btn);
+    box.textContent = "";
+    box.appendChild(ask);
+  }
+  function load(g, box) {
     var s = document.createElement("script");
     s.src = "https://giscus.app/client.js";
     s.async = true;
