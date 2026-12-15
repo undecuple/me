@@ -34,6 +34,8 @@ h2 i { width: 36px; height: 14px; flex: none;
   background: linear-gradient(90deg, var(--fg) 0 25%, #787487 25% 50%, var(--line) 50% 75%, #2b2733 75%); }
 .bar { margin: 0 0 8px; color: var(--sub); }
 .bar button { font: inherit; color: var(--fg); background: none; border: 1px solid var(--line); padding: 2px 8px; margin: 0 4px 4px 0; cursor: pointer; }
+#comments button { font: inherit; color: var(--fg); background: none; border: 1px solid var(--line); padding: 2px 8px; cursor: pointer; }
+#comments button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 .bar button.on { color: var(--bg); background: var(--fg); border-color: var(--fg); }
 .bar button:focus-visible, .bar input:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 .bar label { margin-left: 8px; }
