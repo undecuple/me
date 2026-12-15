@@ -35,7 +35,7 @@ flowchart TB
 
 | Layer | Files | Job |
 |---|---|---|
-| Automation | `.github/workflows/pages.yml` | the only workflow: build, guard, snapshot, deploy |
+| Automation | `.github/workflows/pages.yml` | the only workflow: build and guard, deploy, then the daily snapshot |
 | Data build | `tools/status.py` | reads public repositories, CI, releases, pull requests, events; writes `status.json` |
 | Pages | `*.html` | four pages load `app.js` with shared markup. The two scenario pages also load `play.js`. `404.html` uses its own inline script. |
 | Behaviour | `app.js`, `play.js` | draws the tables, live numbers, comments, effects; plays the scenarios |
@@ -47,7 +47,7 @@ flowchart TB
 
 | Entry | What starts there |
 |---|---|
-| Push to `main`, `workflow_dispatch`, schedule `17 * * * *` | starts `build` in `pages.yml`. The `deploy` job follows a successful build and artifact upload. |
+| Push to `main`, `workflow_dispatch`, schedule `17 * * * *` | starts `build` in `pages.yml`. The `deploy` job follows a successful build and artifact upload. On scheduled runs the `snapshot` job follows a successful deploy. |
 | `python3 tools/status.py USER OUTFILE [OWNER/REPO]` | writes `OUTFILE` (the workflow passes `status.json`); `OWNER/REPO` is only for the giscus ids |
 | `index.html` loads `app.js` | table, contributions, events, comments, live overlay, effects, command line |
 | `docs.html` loads `app.js` | snapshot-based profile counts, generated timestamp, top button, shared effects |
@@ -124,7 +124,7 @@ flowchart LR
 - Text goes in with DOM methods, including `textContent` and `createTextNode`.
 - Data-driven links are restricted to GitHub. Fixed links include the re:psn project site, Ko-fi and Discord. The site fetches `status.json` and scenario JSON locally and uses the GitHub API and the optional giscus widget.
 - No cookies, no browser storage, no external fonts.
-- Actions are pinned by commit. The workflow grants write permissions separately to `build` and `deploy`.
+- Actions are pinned by commit. `build` is read-only for contents and keeps no token; `deploy` and `snapshot` hold their own write scopes.
 - A scheduled or manual run that has more than 3 failed API calls fails on purpose, so the previous deployment stays.
 
 ## Build and test map
