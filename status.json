@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-18T16:21:36Z",
+ "generated": "2026-12-19T13:21:07Z",
  "user": "undecuple",
  "repos": [
   {
-   "name": "ps3rc-feed",
-   "full_name": "undecuple/ps3rc-feed",
-   "url": "https://github.com/undecuple/ps3rc-feed",
+   "name": "undecuple",
+   "full_name": "undecuple/undecuple",
+   "url": "https://github.com/undecuple/undecuple",
    "fork": false,
-   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
-   "stars": 2,
+   "description": "",
+   "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-18T15:54:21Z",
+   "pushed_at": "2026-12-19T12:55:14Z",
    "branch": "main",
    "ci": {
-    "state": "ok",
-    "total": 71,
-    "summary": "10 skipped, 61 success"
+    "state": "none",
+    "total": 0,
+    "summary": ""
    },
    "release": {
     "tag": null,
@@ -27,14 +27,14 @@
    "open_issues": 0
   },
   {
-   "name": "undecuple",
-   "full_name": "undecuple/undecuple",
-   "url": "https://github.com/undecuple/undecuple",
-   "fork": false,
-   "description": "",
+   "name": "etmxb",
+   "full_name": "undecuple/etmxb",
+   "url": "https://github.com/undecuple/etmxb",
+   "fork": true,
+   "description": "Enter the Matrix (Xbox) static recompilation port for Windows, built on xboxrecomp. No game content included.",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-18T14:55:31Z",
+   "pushed_at": "2026-12-19T12:52:20Z",
    "branch": "main",
    "ci": {
     "state": "ok",
@@ -58,7 +58,7 @@
    "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
    "stars": 8,
    "forks": 0,
-   "pushed_at": "2026-12-18T00:16:48Z",
+   "pushed_at": "2026-12-19T09:24:23Z",
    "branch": "main",
    "ci": {
     "state": "ok",
@@ -71,23 +71,23 @@
     "pre": true,
     "url": "https://github.com/undecuple/open-net/releases/tag/v0.17.0"
    },
-   "open_prs": 1,
+   "open_prs": 13,
    "open_issues": 0
   },
   {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
+   "name": "ps3rc-feed",
+   "full_name": "undecuple/ps3rc-feed",
+   "url": "https://github.com/undecuple/ps3rc-feed",
    "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
+   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
+   "stars": 2,
    "forks": 0,
-   "pushed_at": "2026-12-17T19:06:58Z",
+   "pushed_at": "2026-12-19T06:30:15Z",
    "branch": "main",
    "ci": {
-    "state": "wait",
-    "total": 100,
-    "summary": "1 in_progress, 28 skipped, 71 success"
+    "state": "ok",
+    "total": 92,
+    "summary": "13 skipped, 79 success"
    },
    "release": {
     "tag": null,
@@ -106,7 +106,7 @@
    "description": "Work in progress: online play for OpenShao (Mortal Kombat: Shaolin Monks) using re-psn. Fork of OAleex/OpenShao.",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-17T13:49:02Z",
+   "pushed_at": "2026-12-19T06:25:49Z",
    "branch": "main",
    "ci": {
     "state": "ok",
@@ -118,6 +118,30 @@
     "date": "2026-12-17T13:50:25Z",
     "pre": false,
     "url": "https://github.com/undecuple/OnlineShao/releases/tag/v0.6.0-online.4"
+   },
+   "open_prs": 4,
+   "open_issues": 0
+  },
+  {
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
+   "fork": false,
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-18T16:22:28Z",
+   "branch": "main",
+   "ci": {
+    "state": "wait",
+    "total": 100,
+    "summary": "1 in_progress, 28 skipped, 71 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
    },
    "open_prs": 0,
    "open_issues": 0
@@ -152,14 +176,14 @@
    "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 216,
+   "stars": 217,
    "forks": 6,
    "pushed_at": "2026-12-16T13:19:29Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 23,
-    "summary": "23 success"
+    "total": 25,
+    "summary": "25 success"
    },
    "release": {
     "tag": "v0.1.13",
@@ -176,7 +200,7 @@
    "url": "https://github.com/undecuple/project-pyrrhus",
    "fork": false,
    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 213,
+   "stars": 217,
    "forks": 9,
    "pushed_at": "2026-12-16T07:14:11Z",
    "branch": "main",
@@ -200,7 +224,7 @@
    "url": "https://github.com/undecuple/insaniquarium-remastered",
    "fork": false,
    "description": "Mods for Insaniquarium! Deluxe on Steam: online co-op, extra modes, achievements, mutators and more.",
-   "stars": 6,
+   "stars": 7,
    "forks": 1,
    "pushed_at": "2026-12-16T00:17:48Z",
    "branch": "main",
@@ -461,125 +485,178 @@
  ],
  "events": [
   {
-   "at": "2026-12-18T00:16:46Z",
-   "what": "merged pull request #389 in",
+   "at": "2026-12-19T12:52:20Z",
+   "what": "merged pull request #7 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T12:50:19Z",
+   "what": "opened pull request #7 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T11:33:30Z",
+   "what": "merged pull request #6 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T11:32:00Z",
+   "what": "opened pull request #6 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T10:52:54Z",
+   "what": "merged pull request #5 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T10:51:41Z",
+   "what": "opened pull request #5 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T10:46:40Z",
+   "what": "merged pull request #4 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T10:45:23Z",
+   "what": "opened pull request #4 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T09:24:24Z",
+   "what": "opened pull request #417 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-18T00:11:57Z",
-   "what": "opened pull request #389 in",
+   "at": "2026-12-19T08:10:42Z",
+   "what": "merged pull request #3 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T08:09:33Z",
+   "what": "opened pull request #3 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T08:06:55Z",
+   "what": "merged pull request #2 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T08:05:37Z",
+   "what": "opened pull request #2 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T08:00:30Z",
+   "what": "merged pull request #1 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T07:57:33Z",
+   "what": "opened pull request #1 in",
+   "repo": "undecuple/etmxb"
+  },
+  {
+   "at": "2026-12-19T07:38:56Z",
+   "what": "opened pull request #416 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-18T00:04:05Z",
-   "what": "merged pull request #387 in",
+   "at": "2026-12-19T07:35:53Z",
+   "what": "opened pull request #415 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T23:56:17Z",
-   "what": "merged pull request #388 in",
+   "at": "2026-12-19T07:24:38Z",
+   "what": "opened pull request #414 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T23:48:16Z",
-   "what": "pushed 1 commit to test/window-close-wait in",
+   "at": "2026-12-19T07:17:47Z",
+   "what": "opened pull request #413 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T23:43:12Z",
-   "what": "commented on #39 in",
-   "repo": "BlashtedPC/Uno-2006-Xbox-360-Recompilation"
-  },
-  {
-   "at": "2026-12-17T23:40:53Z",
-   "what": "created branch in",
+   "at": "2026-12-19T07:15:20Z",
+   "what": "opened pull request #412 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T23:40:53Z",
-   "what": "opened pull request #388 in",
+   "at": "2026-12-19T07:05:40Z",
+   "what": "opened pull request #411 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T23:39:25Z",
-   "what": "opened pull request #387 in",
+   "at": "2026-12-19T07:04:37Z",
+   "what": "opened pull request #410 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T21:34:29Z",
-   "what": "pushed 1 commit to main in",
+   "at": "2026-12-19T07:01:32Z",
+   "what": "opened pull request #409 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T21:22:01Z",
+   "at": "2026-12-19T06:25:50Z",
+   "what": "opened pull request #4 in",
+   "repo": "undecuple/OnlineShao"
+  },
+  {
+   "at": "2026-12-19T06:24:08Z",
+   "what": "opened pull request #3 in",
+   "repo": "undecuple/OnlineShao"
+  },
+  {
+   "at": "2026-12-19T06:24:03Z",
+   "what": "opened pull request #2 in",
+   "repo": "undecuple/OnlineShao"
+  },
+  {
+   "at": "2026-12-19T06:22:53Z",
+   "what": "opened pull request #1 in",
+   "repo": "undecuple/OnlineShao"
+  },
+  {
+   "at": "2026-12-17T21:08:27Z",
    "what": "pushed 1 commit to chore/rename-open-net in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T18:38:02Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-17T18:06:25Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-17T16:44:11Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-17T16:33:10Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-17T15:06:11Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-17T14:48:08Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-17T14:39:29Z",
+   "at": "2026-12-17T18:32:18Z",
    "what": "created branch in",
    "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-17T13:49:01Z",
-   "what": "pushed 1 commit to online-netplay in",
-   "repo": "undecuple/OnlineShao"
-  },
-  {
-   "at": "2026-12-17T04:31:15Z",
-   "what": "pushed 1 commit to feat/pair-kit in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-17T02:27:25Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/OnlineShao"
-  },
-  {
-   "at": "2026-12-17T00:04:06Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/OnlineShao"
   }
  ],
  "contrib": [
   {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 375,
-   "title": "Audio: AUDIO_REC records what the port hands to the WASAPI device (toolkit patch 3013, off by default)",
-   "pr": true,
+   "repo": "OAleex/OpenShao",
+   "number": 82,
+   "title": "[Feature] Online play for two players: a working fork, offered for main",
+   "pr": false,
    "state": "open",
-   "updated": "2026-12-18T16:21:14Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/375"
+   "updated": "2026-12-19T05:48:22Z",
+   "url": "https://github.com/OAleex/OpenShao/issues/82"
+  },
+  {
+   "repo": "elripalda/RecompLauncher",
+   "number": 1516,
+   "title": "Review score: clearer and fairer across versions, repeat reports and hardware",
+   "pr": false,
+   "state": "closed",
+   "updated": "2026-12-19T01:00:39Z",
+   "url": "https://github.com/elripalda/RecompLauncher/issues/1516"
+  },
+  {
+   "repo": "elripalda/RecompLauncher",
+   "number": 1598,
+   "title": "Minimum and recommended hardware on a recomp's page",
+   "pr": false,
+   "state": "closed",
+   "updated": "2026-12-19T00:55:02Z",
+   "url": "https://github.com/elripalda/RecompLauncher/issues/1598"
   },
   {
    "repo": "Tsamiuy/jsp-vs-ex",
@@ -589,6 +666,15 @@
    "state": "open",
    "updated": "2026-12-18T16:21:14Z",
    "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/374"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 375,
+   "title": "Audio: AUDIO_REC records what the port hands to the WASAPI device (toolkit patch 3013, off by default)",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-18T16:21:14Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/375"
   },
   {
    "repo": "Tsamiuy/jsp-vs-ex",
@@ -643,24 +729,6 @@
    "state": "open",
    "updated": "2026-12-17T23:43:11Z",
    "url": "https://github.com/sp00nznet/ps3recomp/issues/910"
-  },
-  {
-   "repo": "OAleex/OpenShao",
-   "number": 82,
-   "title": "[Feature] Online play for two players: a working fork, offered for main",
-   "pr": false,
-   "state": "open",
-   "updated": "2026-12-17T21:47:49Z",
-   "url": "https://github.com/OAleex/OpenShao/issues/82"
-  },
-  {
-   "repo": "elripalda/RecompLauncher",
-   "number": 1516,
-   "title": "Review score: clearer and fairer across versions, repeat reports and hardware",
-   "pr": false,
-   "state": "open",
-   "updated": "2026-12-15T22:43:48Z",
-   "url": "https://github.com/elripalda/RecompLauncher/issues/1516"
   },
   {
    "repo": "miroslavdanutalexandru-alt/Resistance2Port",
@@ -922,15 +990,6 @@
    "state": "merged",
    "updated": "2026-12-14T22:44:05Z",
    "url": "https://github.com/Vorlain/PSRecomp-AutoToolkits/pull/21"
-  },
-  {
-   "repo": "Vorlain/PSRecomp-AutoToolkits",
-   "number": 20,
-   "title": "README: say what the PS3 toolkit does and does not do yet, and which ps3recomp it pins",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-14T22:39:15Z",
-   "url": "https://github.com/Vorlain/PSRecomp-AutoToolkits/pull/20"
   }
  ],
  "giscus": {
