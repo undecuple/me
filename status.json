@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:21:07Z",
+ "generated": "2026-12-20T13:29:54Z",
  "user": "undecuple",
  "repos": [
   {
@@ -10,12 +10,84 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-19T12:55:14Z",
+   "pushed_at": "2026-12-20T12:51:42Z",
    "branch": "main",
    "ci": {
-    "state": "none",
-    "total": 0,
-    "summary": ""
+    "state": "ok",
+    "total": 1,
+    "summary": "1 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "ps3rc-feed",
+   "full_name": "undecuple/ps3rc-feed",
+   "url": "https://github.com/undecuple/ps3rc-feed",
+   "fork": false,
+   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-20T08:25:17Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 100,
+    "summary": "15 skipped, 85 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "open-net",
+   "full_name": "undecuple/open-net",
+   "url": "https://github.com/undecuple/open-net",
+   "fork": false,
+   "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
+   "stars": 9,
+   "forks": 0,
+   "pushed_at": "2026-12-19T16:11:48Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 13,
+    "summary": "13 success"
+   },
+   "release": {
+    "tag": "v0.17.0",
+    "date": "2026-12-15T06:31:45Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/open-net/releases/tag/v0.17.0"
+   },
+   "open_prs": 1,
+   "open_issues": 0
+  },
+  {
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
+   "fork": false,
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-19T13:21:35Z",
+   "branch": "main",
+   "ci": {
+    "state": "wait",
+    "total": 100,
+    "summary": "1 in_progress, 28 skipped, 71 success"
    },
    "release": {
     "tag": null,
@@ -51,54 +123,6 @@
    "open_issues": 0
   },
   {
-   "name": "open-net",
-   "full_name": "undecuple/open-net",
-   "url": "https://github.com/undecuple/open-net",
-   "fork": false,
-   "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
-   "stars": 8,
-   "forks": 0,
-   "pushed_at": "2026-12-19T09:24:23Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 13,
-    "summary": "13 success"
-   },
-   "release": {
-    "tag": "v0.17.0",
-    "date": "2026-12-15T06:31:45Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/open-net/releases/tag/v0.17.0"
-   },
-   "open_prs": 13,
-   "open_issues": 0
-  },
-  {
-   "name": "ps3rc-feed",
-   "full_name": "undecuple/ps3rc-feed",
-   "url": "https://github.com/undecuple/ps3rc-feed",
-   "fork": false,
-   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
-   "stars": 2,
-   "forks": 0,
-   "pushed_at": "2026-12-19T06:30:15Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 92,
-    "summary": "13 skipped, 79 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
    "name": "OnlineShao",
    "full_name": "undecuple/OnlineShao",
    "url": "https://github.com/undecuple/OnlineShao",
@@ -120,30 +144,6 @@
     "url": "https://github.com/undecuple/OnlineShao/releases/tag/v0.6.0-online.4"
    },
    "open_prs": 4,
-   "open_issues": 0
-  },
-  {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
-   "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-18T16:22:28Z",
-   "branch": "main",
-   "ci": {
-    "state": "wait",
-    "total": 100,
-    "summary": "1 in_progress, 28 skipped, 71 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
    "open_issues": 0
   },
   {
@@ -177,13 +177,13 @@
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
    "stars": 217,
-   "forks": 6,
+   "forks": 7,
    "pushed_at": "2026-12-16T13:19:29Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 25,
-    "summary": "25 success"
+    "total": 27,
+    "summary": "27 success"
    },
    "release": {
     "tag": "v0.1.13",
@@ -224,7 +224,7 @@
    "url": "https://github.com/undecuple/insaniquarium-remastered",
    "fork": false,
    "description": "Mods for Insaniquarium! Deluxe on Steam: online co-op, extra modes, achievements, mutators and more.",
-   "stars": 7,
+   "stars": 8,
    "forks": 1,
    "pushed_at": "2026-12-16T00:17:48Z",
    "branch": "main",
@@ -485,148 +485,123 @@
  ],
  "events": [
   {
-   "at": "2026-12-19T12:52:20Z",
-   "what": "merged pull request #7 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
    "at": "2026-12-19T12:50:19Z",
-   "what": "opened pull request #7 in",
+   "what": "created branch in",
    "repo": "undecuple/etmxb"
   },
   {
-   "at": "2026-12-19T11:33:30Z",
-   "what": "merged pull request #6 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
-   "at": "2026-12-19T11:32:00Z",
-   "what": "opened pull request #6 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
-   "at": "2026-12-19T10:52:54Z",
-   "what": "merged pull request #5 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
-   "at": "2026-12-19T10:51:41Z",
-   "what": "opened pull request #5 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
-   "at": "2026-12-19T10:46:40Z",
-   "what": "merged pull request #4 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
-   "at": "2026-12-19T10:45:23Z",
-   "what": "opened pull request #4 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
-   "at": "2026-12-19T09:24:24Z",
-   "what": "opened pull request #417 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T08:10:42Z",
-   "what": "merged pull request #3 in",
+   "at": "2026-12-19T08:10:43Z",
+   "what": "pushed 1 commit to main in",
    "repo": "undecuple/etmxb"
   },
   {
    "at": "2026-12-19T08:09:33Z",
-   "what": "opened pull request #3 in",
+   "what": "created branch in",
    "repo": "undecuple/etmxb"
   },
   {
-   "at": "2026-12-19T08:06:55Z",
-   "what": "merged pull request #2 in",
+   "at": "2026-12-19T08:06:56Z",
+   "what": "pushed 1 commit to main in",
    "repo": "undecuple/etmxb"
   },
   {
-   "at": "2026-12-19T08:05:37Z",
-   "what": "opened pull request #2 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
-   "at": "2026-12-19T08:00:30Z",
-   "what": "merged pull request #1 in",
-   "repo": "undecuple/etmxb"
-  },
-  {
-   "at": "2026-12-19T07:57:33Z",
-   "what": "opened pull request #1 in",
+   "at": "2026-12-19T08:05:36Z",
+   "what": "created branch in",
    "repo": "undecuple/etmxb"
   },
   {
    "at": "2026-12-19T07:38:56Z",
-   "what": "opened pull request #416 in",
+   "what": "created branch in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-19T07:35:53Z",
-   "what": "opened pull request #415 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T07:24:38Z",
-   "what": "opened pull request #414 in",
+   "at": "2026-12-19T07:24:37Z",
+   "what": "created branch in",
    "repo": "undecuple/open-net"
   },
   {
    "at": "2026-12-19T07:17:47Z",
-   "what": "opened pull request #413 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T07:15:20Z",
-   "what": "opened pull request #412 in",
+   "what": "created branch in",
    "repo": "undecuple/open-net"
   },
   {
    "at": "2026-12-19T07:05:40Z",
-   "what": "opened pull request #411 in",
+   "what": "created branch in",
    "repo": "undecuple/open-net"
   },
   {
    "at": "2026-12-19T07:04:37Z",
-   "what": "opened pull request #410 in",
+   "what": "created branch in",
    "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T07:01:32Z",
-   "what": "opened pull request #409 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T06:25:50Z",
-   "what": "opened pull request #4 in",
-   "repo": "undecuple/OnlineShao"
-  },
-  {
-   "at": "2026-12-19T06:24:08Z",
-   "what": "opened pull request #3 in",
-   "repo": "undecuple/OnlineShao"
   },
   {
    "at": "2026-12-19T06:24:03Z",
-   "what": "opened pull request #2 in",
+   "what": "created branch in",
    "repo": "undecuple/OnlineShao"
   },
   {
-   "at": "2026-12-19T06:22:53Z",
-   "what": "opened pull request #1 in",
-   "repo": "undecuple/OnlineShao"
-  },
-  {
-   "at": "2026-12-17T21:08:27Z",
-   "what": "pushed 1 commit to chore/rename-open-net in",
+   "at": "2026-12-19T04:35:31Z",
+   "what": "pushed 1 commit to nightly in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-17T18:32:18Z",
+   "at": "2026-12-19T04:28:07Z",
+   "what": "pushed 1 commit to nightly in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T04:16:38Z",
+   "what": "pushed 1 commit to nightly in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T04:14:05Z",
+   "what": "pushed 1 commit to nightly in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T03:57:08Z",
+   "what": "pushed 1 commit to docs/nightly-audit in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T03:51:23Z",
    "what": "created branch in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T03:38:39Z",
+   "what": "pushed 1 commit to nightly in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T03:33:21Z",
+   "what": "pushed 1 commit to fix/linux-launcher-and-status in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T03:31:42Z",
+   "what": "pushed 1 commit to kit/rmlui-room-overlay in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T03:24:22Z",
+   "what": "created branch in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T03:22:07Z",
+   "what": "pushed 1 commit to ci/nightly-review in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T03:09:25Z",
+   "what": "pushed 1 commit to fix/linux-launcher-and-status in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-19T00:57:13Z",
+   "what": "pushed 1 commit to nightly in",
    "repo": "undecuple/open-net"
   }
  ],
@@ -637,7 +612,7 @@
    "title": "[Feature] Online play for two players: a working fork, offered for main",
    "pr": false,
    "state": "open",
-   "updated": "2026-12-19T05:48:22Z",
+   "updated": "2026-12-19T15:49:36Z",
    "url": "https://github.com/OAleex/OpenShao/issues/82"
   },
   {
