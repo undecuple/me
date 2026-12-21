@@ -1,0 +1,216 @@
+{
+ "scenarios": [
+  {
+   "id": "build",
+   "title": "Build: from your own disc to a Godot project",
+   "summary": "What Loom does on the player's PC, from the player's own files, to get a native Godot port.",
+   "steps": [
+    {
+     "from": "1",
+     "to": "2",
+     "message": "check",
+     "caption": "The player supplies their own already-decrypted files. Loom checks them against the title's manifest (names, sizes, SHA-256 and the disc's identity) before anything reads them, and refuses anything else. There are no keys and no key handling.",
+     "kind": "tcp",
+     "path": [
+      [
+       180,
+       52
+      ],
+      [
+       245,
+       52
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "message": "convert",
+     "caption": "The title's conversion steps run in order on the player's files. They rebuild only what changed, and everything they write stays out of anything shared.",
+     "kind": "tcp",
+     "path": [
+      [
+       415,
+       52
+      ],
+      [
+       480,
+       52
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "3",
+     "to": "3",
+     "message": "",
+     "caption": "Nothing from the game is ever distributed: not code, not data, not keys. It is built and kept on the player's machine.",
+     "kind": "note",
+     "path": [],
+     "lost": false
+    },
+    {
+     "from": "3",
+     "to": "6",
+     "message": "lift",
+     "caption": "The game's own code is recompiled ahead of time into native source for a Godot extension. Its jobs become native functions.",
+     "kind": "tcp",
+     "path": [
+      [
+       565,
+       80
+      ],
+      [
+       565,
+       176
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "6",
+     "to": "5",
+     "message": "compile",
+     "caption": "The extension is compiled with a pinned toolchain: one Nix flake pins Godot 4.7.2, clang 21 and the godot-cpp commit, or the same versions come as hash-checked downloads without Nix.",
+     "kind": "tcp",
+     "path": [
+      [
+       480,
+       204
+      ],
+      [
+       415,
+       204
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "5",
+     "to": "4",
+     "message": "assemble",
+     "caption": "Loom assembles the Godot project and installs its addon. The result is native code plus Godot, and nothing that emulates the console.",
+     "kind": "tcp",
+     "path": [
+      [
+       245,
+       204
+      ],
+      [
+       180,
+       204
+      ]
+     ],
+     "lost": false
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "title": "Run: what a Loom port does while playing",
+   "summary": "Who does what once the built port is running.",
+   "steps": [
+    {
+     "from": "1",
+     "to": "2",
+     "message": "platform calls",
+     "caption": "The lifted game code calls native platform services instead of the console's operating system. Nothing interprets PPU, SPU or RSX code at run time.",
+     "kind": "tcp",
+     "path": [
+      [
+       180,
+       52
+      ],
+      [
+       245,
+       52
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "message": "audio, input, saves",
+     "caption": "Godot does the audio, the input and the saves, through those services.",
+     "kind": "relay",
+     "path": [
+      [
+       415,
+       52
+      ],
+      [
+       480,
+       52
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "1",
+     "to": "4",
+     "message": "SPU job",
+     "caption": "SPU work runs as native functions called by the game code.",
+     "kind": "direct",
+     "path": [
+      [
+       95,
+       80
+      ],
+      [
+       95,
+       176
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "1",
+     "to": "5",
+     "message": "draw records",
+     "caption": "Graphics are hooked above the console's command stream: the port turns draw records into calls on Godot's RenderingDevice.",
+     "kind": "tcp",
+     "path": [
+      [
+       95,
+       80
+      ],
+      [
+       330,
+       176
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "5",
+     "to": "6",
+     "message": "RenderingDevice",
+     "caption": "Godot draws the frame, with Forward+ as the only renderer.",
+     "kind": "relay",
+     "path": [
+      [
+       415,
+       204
+      ],
+      [
+       480,
+       204
+      ]
+     ],
+     "lost": false
+    },
+    {
+     "from": "5",
+     "to": "5",
+     "message": "",
+     "caption": "Loom's CI guards check that no emulation layer is present. Fidelity is measured by comparing images, scenes and input against reference captures that developers supply, with must-fail controls next to every gate.",
+     "kind": "note",
+     "path": [],
+     "lost": false
+    }
+   ]
+  }
+ ]
+}

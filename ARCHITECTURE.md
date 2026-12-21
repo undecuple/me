@@ -14,12 +14,12 @@ flowchart TB
   end
   subgraph site["Static site (served by GitHub Pages)"]
     pages["index.html, docs.html"]
-    scenarios["re-psn.html, ps3recomp.html"]
+    scenarios["re-psn.html, ps3recomp.html, loom.html"]
     missing["404.html (inline script)"]
     css["style.css"]
-    app["app.js (four pages with shared markup)"]
+    app["app.js (five pages with shared markup)"]
     play["play.js (two project pages)"]
-    data[("re-psn.json, ps3recomp.json")]
+    data[("re-psn.json, ps3recomp.json, loom.json")]
   end
   sj --> site
   pages --> css
@@ -37,10 +37,10 @@ flowchart TB
 |---|---|---|
 | Automation | `.github/workflows/pages.yml` | the only workflow: build and guard, deploy, then the daily snapshot |
 | Data build | `tools/status.py` | reads public repositories, CI, releases, pull requests, events; writes `status.json` |
-| Pages | `*.html` | four pages load `app.js` with shared markup. The two scenario pages also load `play.js`. `404.html` uses its own inline script. |
+| Pages | `*.html` | five pages load `app.js` with shared markup. The three scenario pages also load `play.js`. `404.html` uses its own inline script. |
 | Behaviour | `app.js`, `play.js` | draws the tables, live numbers, comments, effects; plays the scenarios |
 | Look | `style.css` | palette tokens on `:root`, page rules, the project-page diagrams, terminal extras |
-| Scenario data | `re-psn.json`, `ps3recomp.json` | steps, captions and drawing paths for the diagrams |
+| Scenario data | `re-psn.json`, `ps3recomp.json`, `loom.json` | steps, captions and drawing paths for the diagrams |
 | Repository | `README.md`, `.github/ISSUE_TEMPLATE/*`, `.github/FUNDING.yml`, `assets/*`, `LICENSE` | description, forms, images |
 
 ## Entry points
@@ -51,7 +51,7 @@ flowchart TB
 | `python3 tools/status.py USER OUTFILE [OWNER/REPO]` | writes `OUTFILE` (the workflow passes `status.json`); `OWNER/REPO` is only for the giscus ids |
 | `index.html` loads `app.js` | table, contributions, events, comments, live overlay, effects, command line |
 | `docs.html` loads `app.js` | snapshot-based profile counts, generated timestamp, top button, shared effects |
-| `re-psn.html`, `ps3recomp.html` load `play.js` then `app.js`; `<body data-scenarios="NAME.json">` | player for that JSON file |
+| `re-psn.html`, `ps3recomp.html`, `loom.html` load `play.js` then `app.js`; `<body data-scenarios="NAME.json">` | player for that JSON file |
 | `404.html` | message built from the path; loads `/me/style.css` |
 
 ## Data flow
@@ -115,7 +115,7 @@ flowchart LR
   pager --> contrib["renderContrib() redraws contributions"]
 ```
 
-`app.js` is one IIFE shared by four pages. Shared handlers expect markup such as the top button. The table and live overlay require `rowsEl`, which exists on the home page. The file starts with helpers (`time`, `ago`, `el`, `link`, `num`), then covers the table and lists, comments, button handlers, scroll and top button, effects (bounce, confetti, banner ads, fall and restore), live overlay and mood line, and terminal extras.
+`app.js` is one IIFE shared by five pages. Shared handlers expect markup such as the top button. The table and live overlay require `rowsEl`, which exists on the home page. The file starts with helpers (`time`, `ago`, `el`, `link`, `num`), then covers the table and lists, comments, button handlers, scroll and top button, effects (bounce, confetti, banner ads, fall and restore), live overlay and mood line, and terminal extras.
 
 `play.js` keeps the state machine (`create`, `play`, `pause`, `forward`, `back`, `jump`, `tick`) separate from the DOM builders (`mount` and the helpers). Its transitions update each scenario's playback state in place. The file is one IIFE that fetches the scenario file named on `<body>`. If the fetch fails, the static page stays as it is.
 

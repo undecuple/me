@@ -36,7 +36,7 @@ It shows what each project is doing: build state, last push, releases and open i
 - **A table of eligible public repositories** from the first page of up to 100 owned repositories returned by GitHub. The generator skips private, archived and disabled entries. The table shows CI state, last push, latest release, stars, forks, open pull requests and issues. It sorts by last push by default. You can also sort by name, stars, forks, CI, pull requests or release.
 - **Contributions** shows up to 40 public pull requests and issues in other accounts' repositories, ordered by most recent update, with 10 per page.
 - **Recent activity:** a feed of public events, newest first.
-- **Project docs:** pages that explain the projects, with playable step-by-step diagrams. Today: how a re:psn server introduces players, and how a PS3 game becomes a native PC program with ps3recomp.
+- **Project docs:** pages that explain the projects, with playable step-by-step diagrams. Today: how a re:psn server introduces players, how a PS3 game becomes a native PC program with ps3recomp, and how Loom builds a native Godot port from the player's own disc dump.
 - **Comments** through giscus (GitHub Discussions in this repository).
 
 The site uses an ANSI/NFO style with a block-letter banner, double-line frames and a palette based on guts.nvim.
@@ -51,7 +51,7 @@ The site uses an ANSI/NFO style with a block-letter banner, double-line frames a
 - The site renders text with DOM methods, including `textContent` and `createTextNode`. It restricts data-driven links to GitHub. Fixed links include the re:psn project site, Ko-fi and Discord. The site fetches local JSON and uses the GitHub API and the optional giscus widget. It sets no cookies and loads no external fonts.
 - [ARCHITECTURE.md](ARCHITECTURE.md) maps the code: layers, entry points, data and control flow, tests.
 - `tests/test_status.py` checks `describe()`, the private/archived filter and the CI state with fake API answers; the workflow runs it on pushes: `python3 -m unittest discover -s tests`.
-- The project docs pages use `play.js`, which plays the scenarios in `re-psn.json` and `ps3recomp.json`.
+- The project docs pages use `play.js`, which plays the scenarios in `re-psn.json`, `ps3recomp.json` and `loom.json`.
 - The workflow declares `permissions: {}` at the top level. The `build` job has `contents: read`, `discussions: read` and `pages: write`, and its checkout keeps no token. The `deploy` job has `pages: write` and `id-token: write`. The scheduled-only `snapshot` job, which runs after a successful deploy, has `contents: write` and `actions: write`. Actions are pinned by commit.
 - Comments use giscus: one discussion for the whole site, titled "Site Discussions", in the category Announcements, so only the giscus bot opens threads. `status.py` reads the repository id and the category id with one GraphQL read query and puts them in `status.json`.
 
