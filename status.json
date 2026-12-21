@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:29:54Z",
+ "generated": "2026-12-21T19:13:11Z",
  "user": "undecuple",
  "repos": [
   {
@@ -10,7 +10,175 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-20T12:51:42Z",
+   "pushed_at": "2026-12-21T18:55:36Z",
+   "branch": "main",
+   "ci": {
+    "state": "none",
+    "total": 0,
+    "summary": ""
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 1,
+   "open_issues": 0
+  },
+  {
+   "name": "project-pyrrhus",
+   "full_name": "undecuple/project-pyrrhus",
+   "url": "https://github.com/undecuple/project-pyrrhus",
+   "fork": false,
+   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+   "stars": 227,
+   "forks": 9,
+   "pushed_at": "2026-12-21T18:29:13Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 13,
+    "summary": "13 success"
+   },
+   "release": {
+    "tag": "v0.1.17",
+    "date": "2026-12-15T05:26:27Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.17"
+   },
+   "open_prs": 0,
+   "open_issues": 2
+  },
+  {
+   "name": "ps3rc-feed",
+   "full_name": "undecuple/ps3rc-feed",
+   "url": "https://github.com/undecuple/ps3rc-feed",
+   "fork": false,
+   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-21T18:27:28Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 2,
+    "summary": "2 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "agentVIEW",
+   "full_name": "undecuple/agentVIEW",
+   "url": "https://github.com/undecuple/agentVIEW",
+   "fork": false,
+   "description": "Local-first Linux control-desk preview for Claude Code and Codex: embedded project terminals, hierarchy views, persistent records and read-only documents.",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-21T18:23:11Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 3,
+    "summary": "3 success"
+   },
+   "release": {
+    "tag": "v0.2.0",
+    "date": "2026-12-08T03:13:02Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/agentVIEW/releases/tag/v0.2.0"
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "gitfurl",
+   "full_name": "undecuple/gitfurl",
+   "url": "https://github.com/undecuple/gitfurl",
+   "fork": false,
+   "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-21T18:23:04Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 9,
+    "summary": "9 success"
+   },
+   "release": {
+    "tag": "v1.8.1",
+    "date": "2026-12-04T03:06:19Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.8.1"
+   },
+   "open_prs": 1,
+   "open_issues": 0
+  },
+  {
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
+   "fork": false,
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-21T18:05:11Z",
+   "branch": "main",
+   "ci": {
+    "state": "wait",
+    "total": 100,
+    "summary": "1 in_progress, 29 skipped, 70 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 2,
+   "open_issues": 0
+  },
+  {
+   "name": "open-net",
+   "full_name": "undecuple/open-net",
+   "url": "https://github.com/undecuple/open-net",
+   "fork": false,
+   "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
+   "stars": 9,
+   "forks": 0,
+   "pushed_at": "2026-12-21T17:59:32Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 13,
+    "summary": "13 success"
+   },
+   "release": {
+    "tag": "v0.17.0",
+    "date": "2026-12-15T06:31:45Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/open-net/releases/tag/v0.17.0"
+   },
+   "open_prs": 3,
+   "open_issues": 0
+  },
+  {
+   "name": "spindle",
+   "full_name": "undecuple/spindle",
+   "url": "https://github.com/undecuple/spindle",
+   "fork": false,
+   "description": "Read your own console game data, edit it in Blender, export it for Godot",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-21T16:14:57Z",
    "branch": "main",
    "ci": {
     "state": "ok",
@@ -27,73 +195,97 @@
    "open_issues": 0
   },
   {
-   "name": "ps3rc-feed",
-   "full_name": "undecuple/ps3rc-feed",
-   "url": "https://github.com/undecuple/ps3rc-feed",
+   "name": "loom",
+   "full_name": "undecuple/loom",
+   "url": "https://github.com/undecuple/loom",
    "fork": false,
-   "description": "Unofficial activity feed for PS3 recompilation projects on GitHub. Read-only collector and a static page. Not real time.",
+   "description": "Loom: build a native Godot port of a PS3 game from your own disc dump.",
    "stars": 2,
    "forks": 0,
-   "pushed_at": "2026-12-20T08:25:17Z",
+   "pushed_at": "2026-12-21T15:19:50Z",
    "branch": "main",
    "ci": {
-    "state": "ok",
-    "total": 100,
-    "summary": "15 skipped, 85 success"
+    "state": "none",
+    "total": 0,
+    "summary": ""
    },
    "release": {
-    "tag": null,
-    "date": null,
+    "tag": "v0.1.0",
+    "date": "2026-12-21T15:19:51Z",
     "pre": false,
-    "url": null
+    "url": "https://github.com/undecuple/loom/releases/tag/v0.1.0"
    },
    "open_prs": 0,
    "open_issues": 0
   },
   {
-   "name": "open-net",
-   "full_name": "undecuple/open-net",
-   "url": "https://github.com/undecuple/open-net",
+   "name": "qwarks-awakening",
+   "full_name": "undecuple/qwarks-awakening",
+   "url": "https://github.com/undecuple/qwarks-awakening",
    "fork": false,
-   "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
-   "stars": 9,
+   "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
+   "stars": 41,
    "forks": 0,
-   "pushed_at": "2026-12-19T16:11:48Z",
+   "pushed_at": "2026-12-21T03:26:08Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 13,
-    "summary": "13 success"
+    "total": 7,
+    "summary": "7 success"
    },
    "release": {
-    "tag": "v0.17.0",
-    "date": "2026-12-15T06:31:45Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/open-net/releases/tag/v0.17.0"
+    "tag": "launcher-v0.4.3",
+    "date": "2026-12-15T14:14:18Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/qwarks-awakening/releases/tag/launcher-v0.4.3"
    },
-   "open_prs": 1,
-   "open_issues": 0
+   "open_prs": 0,
+   "open_issues": 1
   },
   {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
+   "name": "project-helghast",
+   "full_name": "undecuple/project-helghast",
+   "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-19T13:21:35Z",
+   "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+   "stars": 220,
+   "forks": 7,
+   "pushed_at": "2026-12-21T03:25:49Z",
    "branch": "main",
    "ci": {
-    "state": "wait",
-    "total": 100,
-    "summary": "1 in_progress, 28 skipped, 71 success"
+    "state": "ok",
+    "total": 9,
+    "summary": "9 success"
    },
    "release": {
-    "tag": null,
-    "date": null,
+    "tag": "v0.1.13",
+    "date": "2026-12-15T00:44:45Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/project-helghast/releases/tag/v0.1.13"
+   },
+   "open_prs": 0,
+   "open_issues": 1
+  },
+  {
+   "name": "OnlineShao",
+   "full_name": "undecuple/OnlineShao",
+   "url": "https://github.com/undecuple/OnlineShao",
+   "fork": true,
+   "description": "Work in progress: online play for OpenShao (Mortal Kombat: Shaolin Monks) using re-psn. Fork of OAleex/OpenShao.",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-21T03:05:02Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 1,
+    "summary": "1 success"
+   },
+   "release": {
+    "tag": "v0.6.0-online.4",
+    "date": "2026-12-17T13:50:25Z",
     "pre": false,
-    "url": null
+    "url": "https://github.com/undecuple/OnlineShao/releases/tag/v0.6.0-online.4"
    },
    "open_prs": 0,
    "open_issues": 0
@@ -123,102 +315,6 @@
    "open_issues": 0
   },
   {
-   "name": "OnlineShao",
-   "full_name": "undecuple/OnlineShao",
-   "url": "https://github.com/undecuple/OnlineShao",
-   "fork": true,
-   "description": "Work in progress: online play for OpenShao (Mortal Kombat: Shaolin Monks) using re-psn. Fork of OAleex/OpenShao.",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-19T06:25:49Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 3,
-    "summary": "3 success"
-   },
-   "release": {
-    "tag": "v0.6.0-online.4",
-    "date": "2026-12-17T13:50:25Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/OnlineShao/releases/tag/v0.6.0-online.4"
-   },
-   "open_prs": 4,
-   "open_issues": 0
-  },
-  {
-   "name": "agentVIEW",
-   "full_name": "undecuple/agentVIEW",
-   "url": "https://github.com/undecuple/agentVIEW",
-   "fork": false,
-   "description": "Local-first Linux control-desk preview for Claude Code and Codex: embedded project terminals, hierarchy views, persistent records and read-only documents.",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-16T15:52:20Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 1,
-    "summary": "1 success"
-   },
-   "release": {
-    "tag": "v0.2.0",
-    "date": "2026-12-08T03:13:02Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/agentVIEW/releases/tag/v0.2.0"
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
-   "name": "project-helghast",
-   "full_name": "undecuple/project-helghast",
-   "url": "https://github.com/undecuple/project-helghast",
-   "fork": false,
-   "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 217,
-   "forks": 7,
-   "pushed_at": "2026-12-16T13:19:29Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 27,
-    "summary": "27 success"
-   },
-   "release": {
-    "tag": "v0.1.13",
-    "date": "2026-12-15T00:44:45Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/project-helghast/releases/tag/v0.1.13"
-   },
-   "open_prs": 2,
-   "open_issues": 7
-  },
-  {
-   "name": "project-pyrrhus",
-   "full_name": "undecuple/project-pyrrhus",
-   "url": "https://github.com/undecuple/project-pyrrhus",
-   "fork": false,
-   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 217,
-   "forks": 9,
-   "pushed_at": "2026-12-16T07:14:11Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 23,
-    "summary": "23 success"
-   },
-   "release": {
-    "tag": "v0.1.17",
-    "date": "2026-12-15T05:26:27Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.17"
-   },
-   "open_prs": 4,
-   "open_issues": 24
-  },
-  {
    "name": "insaniquarium-remastered",
    "full_name": "undecuple/insaniquarium-remastered",
    "url": "https://github.com/undecuple/insaniquarium-remastered",
@@ -241,30 +337,6 @@
    },
    "open_prs": 0,
    "open_issues": 1
-  },
-  {
-   "name": "qwarks-awakening",
-   "full_name": "undecuple/qwarks-awakening",
-   "url": "https://github.com/undecuple/qwarks-awakening",
-   "fork": false,
-   "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
-   "stars": 41,
-   "forks": 0,
-   "pushed_at": "2026-12-15T05:50:20Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 32,
-    "summary": "5 skipped, 27 success"
-   },
-   "release": {
-    "tag": "launcher-v0.4.3",
-    "date": "2026-12-15T14:14:18Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/qwarks-awakening/releases/tag/launcher-v0.4.3"
-   },
-   "open_prs": 0,
-   "open_issues": 3
   },
   {
    "name": "ps3recomp",
@@ -315,30 +387,6 @@
    "open_issues": 0
   },
   {
-   "name": "gitfurl",
-   "full_name": "undecuple/gitfurl",
-   "url": "https://github.com/undecuple/gitfurl",
-   "fork": false,
-   "description": "Helper for running user-supplied Windows installers on Linux through Wine, with a graphical app.",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-14T22:37:52Z",
-   "branch": "main",
-   "ci": {
-    "state": "fail",
-    "total": 17,
-    "summary": "1 failure, 16 success"
-   },
-   "release": {
-    "tag": "v1.8.1",
-    "date": "2026-12-04T03:06:19Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/gitfurl/releases/tag/v1.8.1"
-   },
-   "open_prs": 3,
-   "open_issues": 0
-  },
-  {
    "name": "paatii-neko",
    "full_name": "undecuple/paatii-neko",
    "url": "https://github.com/undecuple/paatii-neko",
@@ -374,8 +422,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 19,
-    "summary": "2 skipped, 17 success"
+    "total": 22,
+    "summary": "2 skipped, 20 success"
    },
    "release": {
     "tag": null,
@@ -485,127 +533,283 @@
  ],
  "events": [
   {
-   "at": "2026-12-19T12:50:19Z",
-   "what": "created branch in",
-   "repo": "undecuple/etmxb"
+   "at": "2026-12-21T18:29:12Z",
+   "what": "merged pull request #151 in",
+   "repo": "undecuple/project-pyrrhus"
   },
   {
-   "at": "2026-12-19T08:10:43Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/etmxb"
+   "at": "2026-12-21T18:27:26Z",
+   "what": "merged pull request #75 in",
+   "repo": "undecuple/ps3rc-feed"
   },
   {
-   "at": "2026-12-19T08:09:33Z",
-   "what": "created branch in",
-   "repo": "undecuple/etmxb"
+   "at": "2026-12-21T18:23:12Z",
+   "what": "merged pull request #69 in",
+   "repo": "undecuple/agentVIEW"
   },
   {
-   "at": "2026-12-19T08:06:56Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "undecuple/etmxb"
+   "at": "2026-12-21T18:23:02Z",
+   "what": "merged pull request #197 in",
+   "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-19T08:05:36Z",
-   "what": "created branch in",
-   "repo": "undecuple/etmxb"
+   "at": "2026-12-21T18:14:55Z",
+   "what": "opened pull request #75 in",
+   "repo": "undecuple/ps3rc-feed"
   },
   {
-   "at": "2026-12-19T07:38:56Z",
-   "what": "created branch in",
+   "at": "2026-12-21T18:14:47Z",
+   "what": "opened pull request #69 in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
+   "at": "2026-12-21T18:14:43Z",
+   "what": "opened pull request #197 in",
+   "repo": "undecuple/gitfurl"
+  },
+  {
+   "at": "2026-12-21T18:10:35Z",
+   "what": "opened pull request #151 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-21T18:10:02Z",
+   "what": "opened pull request #11 in",
+   "repo": "undecuple/undecuple"
+  },
+  {
+   "at": "2026-12-21T18:05:14Z",
+   "what": "opened pull request #17 in",
+   "repo": "undecuple/me"
+  },
+  {
+   "at": "2026-12-21T18:05:12Z",
+   "what": "opened pull request #16 in",
+   "repo": "undecuple/me"
+  },
+  {
+   "at": "2026-12-21T18:01:12Z",
+   "what": "merged pull request #10 in",
+   "repo": "undecuple/undecuple"
+  },
+  {
+   "at": "2026-12-21T17:59:33Z",
+   "what": "opened pull request #460 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-19T07:24:37Z",
-   "what": "created branch in",
+   "at": "2026-12-21T17:58:19Z",
+   "what": "opened pull request #459 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-19T07:17:47Z",
-   "what": "created branch in",
+   "at": "2026-12-21T17:56:00Z",
+   "what": "merged pull request #458 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-19T07:05:40Z",
-   "what": "created branch in",
+   "at": "2026-12-21T17:55:57Z",
+   "what": "commented on #458 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-19T07:04:37Z",
-   "what": "created branch in",
+   "at": "2026-12-21T17:52:52Z",
+   "what": "opened pull request #10 in",
+   "repo": "undecuple/undecuple"
+  },
+  {
+   "at": "2026-12-21T17:45:42Z",
+   "what": "opened pull request #458 in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-19T06:24:03Z",
-   "what": "created branch in",
-   "repo": "undecuple/OnlineShao"
+   "at": "2026-12-21T17:35:02Z",
+   "what": "merged pull request #456 in",
+   "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-19T04:35:31Z",
+   "at": "2026-12-21T17:34:58Z",
+   "what": "commented on #456 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-21T17:27:10Z",
+   "what": "opened pull request #456 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-21T17:26:14Z",
+   "what": "merged pull request #455 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-21T17:26:10Z",
+   "what": "commented on #455 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-21T17:18:48Z",
+   "what": "opened pull request #455 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-21T17:10:11Z",
+   "what": "merged pull request #454 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-21T17:10:08Z",
+   "what": "commented on #454 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-21T17:02:47Z",
+   "what": "opened pull request #454 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-21T16:14:56Z",
+   "what": "merged pull request #19 in",
+   "repo": "undecuple/spindle"
+  },
+  {
+   "at": "2026-12-21T13:14:52Z",
    "what": "pushed 1 commit to nightly in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-19T04:28:07Z",
-   "what": "pushed 1 commit to nightly in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T04:16:38Z",
-   "what": "pushed 1 commit to nightly in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T04:14:05Z",
-   "what": "pushed 1 commit to nightly in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T03:57:08Z",
-   "what": "pushed 1 commit to docs/nightly-audit in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T03:51:23Z",
+   "at": "2026-12-21T13:12:22Z",
    "what": "created branch in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T03:38:39Z",
-   "what": "pushed 1 commit to nightly in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T03:33:21Z",
-   "what": "pushed 1 commit to fix/linux-launcher-and-status in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T03:31:42Z",
-   "what": "pushed 1 commit to kit/rmlui-room-overlay in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T03:24:22Z",
-   "what": "created branch in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T03:22:07Z",
-   "what": "pushed 1 commit to ci/nightly-review in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T03:09:25Z",
-   "what": "pushed 1 commit to fix/linux-launcher-and-status in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-19T00:57:13Z",
-   "what": "pushed 1 commit to nightly in",
-   "repo": "undecuple/open-net"
+   "repo": "undecuple/spindle"
   }
  ],
  "contrib": [
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 375,
+   "title": "Audio: AUDIO_REC records what the port hands to the WASAPI device (toolkit patch 3013, off by default)",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-21T14:57:33Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/375"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 374,
+   "title": "Training menu: keep the Yes / No lock and the layer's pictures alive through exit()",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-21T14:53:52Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/374"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 373,
+   "title": "RecompLauncher support: recomplauncher.json in the portable zip, a setup step and a data folder",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-21T14:53:10Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/373"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 372,
+   "title": "Skip opening logos: an opt-in setting that leaves the company logos out of the start",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-21T14:33:25Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/372"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 368,
+   "title": "Remastered menus: the restyled Training menu becomes an option, off by default",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-21T13:59:56Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/368"
+  },
+  {
+   "repo": "rikuwru/recomphaven",
+   "number": 90,
+   "title": "[Submission]: Project Pyrrhus / Killzone 2",
+   "pr": false,
+   "state": "open",
+   "updated": "2026-12-21T03:05:28Z",
+   "url": "https://github.com/rikuwru/recomphaven/issues/90"
+  },
+  {
+   "repo": "rikuwru/recomphaven",
+   "number": 89,
+   "title": "[Submission]: Project Helghast / Killzone 3",
+   "pr": false,
+   "state": "open",
+   "updated": "2026-12-21T03:05:27Z",
+   "url": "https://github.com/rikuwru/recomphaven/issues/89"
+  },
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 214,
+   "title": "Proposal: 40 general runtime/lifter/RSX fixes from a Killzone 3 port (one PR each, your pick)",
+   "pr": false,
+   "state": "closed",
+   "updated": "2026-12-21T03:05:25Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/issues/214"
+  },
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 913,
+   "title": "np_psnr: report a relayed send the host refused",
+   "pr": true,
+   "state": "closed",
+   "updated": "2026-12-21T02:50:59Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/913"
+  },
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 912,
+   "title": "np_psnr: fail a relayed send too large for one UDP datagram",
+   "pr": true,
+   "state": "closed",
+   "updated": "2026-12-21T02:50:56Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/912"
+  },
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 909,
+   "title": "psnr: update the vendored client to re-psn v0.14.0",
+   "pr": true,
+   "state": "closed",
+   "updated": "2026-12-21T02:50:53Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/909"
+  },
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 908,
+   "title": "docs: point ONLINE.md at re-psn and describe its relay",
+   "pr": true,
+   "state": "closed",
+   "updated": "2026-12-21T02:50:51Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/908"
+  },
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 907,
+   "title": "np_psnr: accept relayed datagrams only from the server",
+   "pr": true,
+   "state": "closed",
+   "updated": "2026-12-21T02:50:49Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/907"
+  },
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 906,
+   "title": "np_psnr: keep punching new peers once eight have been seen",
+   "pr": true,
+   "state": "closed",
+   "updated": "2026-12-21T02:50:46Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/906"
+  },
   {
    "repo": "OAleex/OpenShao",
    "number": 82,
@@ -632,51 +836,6 @@
    "state": "closed",
    "updated": "2026-12-19T00:55:02Z",
    "url": "https://github.com/elripalda/RecompLauncher/issues/1598"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 374,
-   "title": "Training menu: keep the Yes / No lock and the layer's pictures alive through exit()",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-12-18T16:21:14Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/374"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 375,
-   "title": "Audio: AUDIO_REC records what the port hands to the WASAPI device (toolkit patch 3013, off by default)",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-12-18T16:21:14Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/375"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 373,
-   "title": "RecompLauncher support: recomplauncher.json in the portable zip, a setup step and a data folder",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-12-18T16:21:13Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/373"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 372,
-   "title": "Skip opening logos: an opt-in setting that leaves the company logos out of the start",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-12-18T16:21:12Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/372"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 368,
-   "title": "Remastered menus: the restyled Training menu becomes an option, off by default",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-12-18T16:21:11Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/368"
   },
   {
    "repo": "Tsamiuy/jsp-vs-ex",
@@ -884,87 +1043,6 @@
    "state": "merged",
    "updated": "2026-12-15T01:59:15Z",
    "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/345"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 346,
-   "title": "Online menu drawing groundwork: shared canvas and text drawing, and the page backdrop (inert)",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-15T01:42:48Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/346"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 356,
-   "title": "Document the first-fight shader wait (#343) and drop the 8062 references",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-12-15T01:26:43Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/356"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 355,
-   "title": "HD texture pack: one SHA256SUMS file instead of four .sha256 files",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-12-15T01:26:39Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/355"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 348,
-   "title": "Move the Port Settings model into jsp_port_menu_model.h (refactor, no behaviour change)",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-15T01:21:10Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/348"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 354,
-   "title": "Move the toolkit's psnr client up to re-psn v0.16.0",
-   "pr": true,
-   "state": "open",
-   "updated": "2026-12-15T01:10:00Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/354"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 347,
-   "title": "Add the pure rules for two PCs to agree on the character pick (inert)",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-15T01:05:30Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/347"
-  },
-  {
-   "repo": "Vorlain/PSRecomp-AutoToolkits",
-   "number": 22,
-   "title": "build: generate CHANGELOG.md from git history and check it in CI",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-14T23:41:31Z",
-   "url": "https://github.com/Vorlain/PSRecomp-AutoToolkits/pull/22"
-  },
-  {
-   "repo": "Vorlain/PSRecomp-AutoToolkits",
-   "number": 23,
-   "title": "feat(ps3): window with projects, run history, step tracker and agent prompts",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-14T23:29:17Z",
-   "url": "https://github.com/Vorlain/PSRecomp-AutoToolkits/pull/23"
-  },
-  {
-   "repo": "Vorlain/PSRecomp-AutoToolkits",
-   "number": 21,
-   "title": "Add CHANGELOG.md, a VERSION file and a release script",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-14T22:44:05Z",
-   "url": "https://github.com/Vorlain/PSRecomp-AutoToolkits/pull/21"
   }
  ],
  "giscus": {
