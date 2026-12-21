@@ -589,7 +589,9 @@
     var st = document.getElementById("stamp");
     if (st) st.textContent = st.textContent.replace(/\nlive[^\n]*$/, "") + "\n" + text;
   }
-  fetch("status.json", { cache: "no-cache" })
+  // the wiki pages live in sub-folders: their <body> names the way back to the site root in data-root ("../" or "../../")
+  var root = /^(\.\.\/){0,2}$/.test(document.body.getAttribute("data-root") || "") ? document.body.getAttribute("data-root") || "" : "";
+  fetch(root + "status.json", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("status " + r.status); return r.json(); })
     .then(function (d) {
       data = d;

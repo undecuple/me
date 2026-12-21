@@ -1,0 +1,19 @@
+{
+ "projects": [
+  {
+   "id": "loom",
+   "title": "Loom",
+   "repo": "undecuple/loom",
+   "branch": "main",
+   "docs": "docs",
+   "summary": "Build a native Godot port of a PS3 game from your own disc dump.",
+   "files": [
+    {"file": "building.md", "title": "Building a port", "tags": ["player", "guide"], "order": 1},
+    {"file": "code-map.md", "title": "Code map", "tags": ["developer", "reference"], "order": 2},
+    {"file": "moves.md", "title": "Moves", "tags": ["developer", "reference"], "order": 3},
+    {"file": "outside-code.md", "title": "Outside code", "tags": ["developer", "reference"], "order": 4},
+    {"file": "goal-template.md", "title": "Goal template", "tags": ["developer", "how-to"], "order": 5}
+   ]
+  }
+ ]
+}
