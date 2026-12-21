@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom: how a native Godot port is built</title>
+<meta name="description" content="How Loom builds a native Godot port from the player's own disc dump: a build and a run scenario you can play step by step.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2032%2032%22%20width=%2232%22%20height=%2232%22%20shape-rendering=%22crispEdges%22%3E%3Ctitle%3Eundecuple%3C/title%3E%3Crect%20width=%2232%22%20height=%2232%22%20rx=%225%22%20fill=%22%23101113%22/%3E%3Crect%20x=%22.5%22%20y=%22.5%22%20width=%2231%22%20height=%2231%22%20rx=%224.5%22%20fill=%22none%22%20stroke=%22%23554a62%22/%3E%3Cpath%20transform=%22translate(1%201)%22%20fill=%22%23554a62%22%20d=%22M2%208h4v4h-4zM10%208h4v4h-4zM2%2012h4v4h-4zM10%2012h4v4h-4zM2%2016h4v4h-4zM10%2016h4v4h-4zM2%2020h4v4h-4zM6%2020h4v4h-4zM10%2020h4v4h-4zM18%208h4v4h-4zM22%208h4v4h-4zM26%208h4v4h-4zM18%2012h4v4h-4zM26%2012h4v4h-4zM18%2016h4v4h-4zM26%2016h4v4h-4zM18%2020h4v4h-4zM26%2020h4v4h-4z%22/%3E%3Cpath%20fill=%22%239f9e99%22%20d=%22M2%208h4v4h-4zM10%208h4v4h-4zM2%2012h4v4h-4zM10%2012h4v4h-4zM2%2016h4v4h-4zM10%2016h4v4h-4zM2%2020h4v4h-4zM6%2020h4v4h-4zM10%2020h4v4h-4zM18%208h4v4h-4zM22%208h4v4h-4zM26%208h4v4h-4zM18%2012h4v4h-4zM26%2012h4v4h-4zM18%2016h4v4h-4zM26%2016h4v4h-4zM18%2020h4v4h-4zM26%2020h4v4h-4z%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-scenarios="loom.json">
+<main>
+<h1 class="sr">Loom: how a native Godot port is built</h1>
+<div class="top">
+<div class="top-main">
+<svg class="banner" viewBox="0 0 671 200" role="img" aria-label="undecuple" xmlns="http://www.w3.org/2000/svg">
+<title>Click 3 times for free robux!</title>
+<defs><pattern id="dither" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#554a62"/><rect x="2" y="2" width="2" height="2" fill="#554a62"/></pattern></defs>
+<rect x="3" y="3" width="665" height="194" fill="none" stroke="#554a62" stroke-width="2"/>
+<rect x="8" y="8" width="655" height="184" fill="none" stroke="#554a62" stroke-width="2"/>
+<text x="647" y="34" text-anchor="end" fill="#7a837c" font-family="monospace" font-size="14">live&lt;feed&gt;</text>
+<path d="M55 57h11v11h-11zM99 57h11v11h-11zM55 68h11v11h-11zM99 68h11v11h-11zM55 79h11v11h-11zM99 79h11v11h-11zM55 90h11v11h-11zM99 90h11v11h-11zM66 101h11v11h-11zM77 101h11v11h-11zM88 101h11v11h-11zM121 57h11v11h-11zM132 57h11v11h-11zM143 57h11v11h-11zM154 57h11v11h-11zM121 68h11v11h-11zM165 68h11v11h-11zM121 79h11v11h-11zM165 79h11v11h-11zM121 90h11v11h-11zM165 90h11v11h-11zM121 101h11v11h-11zM165 101h11v11h-11zM187 57h11v11h-11zM198 57h11v11h-11zM209 57h11v11h-11zM220 57h11v11h-11zM187 68h11v11h-11zM231 68h11v11h-11zM187 79h11v11h-11zM231 79h11v11h-11zM187 90h11v11h-11zM231 90h11v11h-11zM187 101h11v11h-11zM198 101h11v11h-11zM209 101h11v11h-11zM220 101h11v11h-11zM253 57h11v11h-11zM264 57h11v11h-11zM275 57h11v11h-11zM286 57h11v11h-11zM297 57h11v11h-11zM253 68h11v11h-11zM253 79h11v11h-11zM264 79h11v11h-11zM275 79h11v11h-11zM286 79h11v11h-11zM253 90h11v11h-11zM253 101h11v11h-11zM264 101h11v11h-11zM275 101h11v11h-11zM286 101h11v11h-11zM297 101h11v11h-11zM330 57h11v11h-11zM341 57h11v11h-11zM352 57h11v11h-11zM363 57h11v11h-11zM319 68h11v11h-11zM319 79h11v11h-11zM319 90h11v11h-11zM330 101h11v11h-11zM341 101h11v11h-11zM352 101h11v11h-11zM363 101h11v11h-11zM385 57h11v11h-11zM429 57h11v11h-11zM385 68h11v11h-11zM429 68h11v11h-11zM385 79h11v11h-11zM429 79h11v11h-11zM385 90h11v11h-11zM429 90h11v11h-11zM396 101h11v11h-11zM407 101h11v11h-11zM418 101h11v11h-11zM451 57h11v11h-11zM462 57h11v11h-11zM473 57h11v11h-11zM484 57h11v11h-11zM451 68h11v11h-11zM495 68h11v11h-11zM451 79h11v11h-11zM462 79h11v11h-11zM473 79h11v11h-11zM484 79h11v11h-11zM451 90h11v11h-11zM451 101h11v11h-11zM517 57h11v11h-11zM517 68h11v11h-11zM517 79h11v11h-11zM517 90h11v11h-11zM517 101h11v11h-11zM528 101h11v11h-11zM539 101h11v11h-11zM550 101h11v11h-11zM561 101h11v11h-11zM583 57h11v11h-11zM594 57h11v11h-11zM605 57h11v11h-11zM616 57h11v11h-11zM627 57h11v11h-11zM583 68h11v11h-11zM583 79h11v11h-11zM594 79h11v11h-11zM605 79h11v11h-11zM616 79h11v11h-11zM583 90h11v11h-11zM583 101h11v11h-11zM594 101h11v11h-11zM605 101h11v11h-11zM616 101h11v11h-11zM627 101h11v11h-11z" fill="url(#dither)" shape-rendering="crispEdges"/>
+<path d="M44 46h11v11h-11zM88 46h11v11h-11zM44 57h11v11h-11zM88 57h11v11h-11zM44 68h11v11h-11zM88 68h11v11h-11zM44 79h11v11h-11zM88 79h11v11h-11zM55 90h11v11h-11zM66 90h11v11h-11zM77 90h11v11h-11zM110 46h11v11h-11zM121 46h11v11h-11zM132 46h11v11h-11zM143 46h11v11h-11zM110 57h11v11h-11zM154 57h11v11h-11zM110 68h11v11h-11zM154 68h11v11h-11zM110 79h11v11h-11zM154 79h11v11h-11zM110 90h11v11h-11zM154 90h11v11h-11zM176 46h11v11h-11zM187 46h11v11h-11zM198 46h11v11h-11zM209 46h11v11h-11zM176 57h11v11h-11zM220 57h11v11h-11zM176 68h11v11h-11zM220 68h11v11h-11zM176 79h11v11h-11zM220 79h11v11h-11zM176 90h11v11h-11zM187 90h11v11h-11zM198 90h11v11h-11zM209 90h11v11h-11zM242 46h11v11h-11zM253 46h11v11h-11zM264 46h11v11h-11zM275 46h11v11h-11zM286 46h11v11h-11zM242 57h11v11h-11zM242 68h11v11h-11zM253 68h11v11h-11zM264 68h11v11h-11zM275 68h11v11h-11zM242 79h11v11h-11zM242 90h11v11h-11zM253 90h11v11h-11zM264 90h11v11h-11zM275 90h11v11h-11zM286 90h11v11h-11zM319 46h11v11h-11zM330 46h11v11h-11zM341 46h11v11h-11zM352 46h11v11h-11zM308 57h11v11h-11zM308 68h11v11h-11zM308 79h11v11h-11zM319 90h11v11h-11zM330 90h11v11h-11zM341 90h11v11h-11zM352 90h11v11h-11zM374 46h11v11h-11zM418 46h11v11h-11zM374 57h11v11h-11zM418 57h11v11h-11zM374 68h11v11h-11zM418 68h11v11h-11zM374 79h11v11h-11zM418 79h11v11h-11zM385 90h11v11h-11zM396 90h11v11h-11zM407 90h11v11h-11zM440 46h11v11h-11zM451 46h11v11h-11zM462 46h11v11h-11zM473 46h11v11h-11zM440 57h11v11h-11zM484 57h11v11h-11zM440 68h11v11h-11zM451 68h11v11h-11zM462 68h11v11h-11zM473 68h11v11h-11zM440 79h11v11h-11zM440 90h11v11h-11zM506 46h11v11h-11zM506 57h11v11h-11zM506 68h11v11h-11zM506 79h11v11h-11zM506 90h11v11h-11zM517 90h11v11h-11zM528 90h11v11h-11zM539 90h11v11h-11zM550 90h11v11h-11zM572 46h11v11h-11zM583 46h11v11h-11zM594 46h11v11h-11zM605 46h11v11h-11zM616 46h11v11h-11zM572 57h11v11h-11zM572 68h11v11h-11zM583 68h11v11h-11zM594 68h11v11h-11zM605 68h11v11h-11zM572 79h11v11h-11zM572 90h11v11h-11zM583 90h11v11h-11zM594 90h11v11h-11zM605 90h11v11h-11zM616 90h11v11h-11z" fill="#9f9e99" shape-rendering="crispEdges"/>
+<path d="M8 146H663" stroke="#554a62" stroke-width="2" fill="none"/>
+<text xml:space="preserve" x="335" y="176" text-anchor="middle" fill="#9f9e99" font-family="monospace" font-size="16" letter-spacing="8">P R O J E C T S   S T A T U S</text>
+</svg>
+<nav class="nfo" aria-label="Profile">
+  <span class="k">profile</span><a href="https://github.com/undecuple">github.com/undecuple</a>
+  <span class="k">repos</span><span id="i-repos">-</span>
+  <span class="k">stars</span><span id="i-stars">-</span>
+  <span class="k">last push</span><span id="i-last">-</span>
+  <span class="k">community</span><span><a href="https://discord.gg/W8fMT78Q7k" rel="noopener">discord server</a> (unofficial fan work)</span>
+  <span class="k">support</span><span><a class="btn" href="https://ko-fi.com/P5P615QPPM" rel="noopener" title="This button makes my dreams come true.">support me on ko-fi</a></span>
+</nav>
+</div>
+<nav class="quick" aria-label="Quick links">
+  <h2 class="qh">QUICK LINKS</h2>
+  <ul>
+    <li><a href="./">home</a></li>
+    <li><a href="docs.html">project docs</a></li>
+    <li><a href="#build">build</a></li>
+    <li><a href="#run">run</a></li>
+  </ul>
+</nav>
+</div>
+<p class="back"><a href="docs.html">&larr; project docs</a> &nbsp; <a href="./">main page</a> &nbsp; <a href="https://github.com/undecuple/loom">Loom on GitHub</a> &nbsp; <a href="https://github.com/undecuple/spindle">Spindle</a></p>
+<section id="scenarios" aria-labelledby="h-scn">
+<h2 id="h-scn"><i></i>LOOM, HOW A NATIVE GODOT PORT IS BUILT <small>two simulated walk-throughs</small></h2>
+<p>Loom is the shared toolkit behind native Godot ports of console games. A port built with Loom ships native code plus Godot, and nothing that emulates the console. These two scenarios follow a port from the player's own files to the first frames. They are fixed scripts that explain the project's own README, not a recording of a game.</p>
+<p class="legend"><span class="lg lg-tcp">step or call inside the port</span> <span class="lg lg-relay">work done by Godot</span> <span class="lg lg-direct">SPU work</span></p>
+<p>The project is undecuple/loom (MIT licence). As of its README on 2026-12-21 it is in early development. The build runs on the player's machine, from the player's own copy of a game; no game code or data is part of Loom. Its sibling <a href="https://github.com/undecuple/spindle">Spindle</a> reads game data into Blender and exports glTF for Godot.</p>
+</section>
+<section id="build" aria-labelledby="h-build">
+<h2 id="h-build"><i></i>Build: from your own disc to a Godot project</h2>
+<p>What Loom does on the player's PC, from the player's own files, to get a native Godot port.</p>
+<svg class="action-diagram" viewBox="0 0 660 260" role="img" aria-label="Diagram: Build: from your own disc to a Godot project. The steps below describe it." xmlns="http://www.w3.org/2000/svg"><line class="edge e-tcp" x1="180" y1="52" x2="245" y2="52"/><line class="edge e-tcp" x1="415" y1="52" x2="480" y2="52"/><line class="edge e-tcp" x1="565" y1="80" x2="565" y2="176"/><line class="edge e-tcp" x1="480" y1="204" x2="415" y2="204"/><line class="edge e-tcp" x1="245" y1="204" x2="180" y2="204"/><rect class="node" x="10" y="24" width="170" height="56"/><text class="node-name" x="95" y="48" text-anchor="middle">your own files</text><text class="node-addr" x="95" y="67" text-anchor="middle">decrypted dump</text><rect class="node" x="245" y="24" width="170" height="56"/><text class="node-name" x="330" y="48" text-anchor="middle">input check</text><text class="node-addr" x="330" y="67" text-anchor="middle">manifest, SHA-256</text><rect class="node" x="480" y="24" width="170" height="56"/><text class="node-name" x="565" y="48" text-anchor="middle">conversion steps</text><text class="node-addr" x="565" y="67" text-anchor="middle">kept private</text><rect class="node" x="480" y="176" width="170" height="56"/><text class="node-name" x="565" y="200" text-anchor="middle">lifter</text><text class="node-addr" x="565" y="219" text-anchor="middle">to native source</text><rect class="node" x="245" y="176" width="170" height="56"/><text class="node-name" x="330" y="200" text-anchor="middle">compiler</text><text class="node-addr" x="330" y="219" text-anchor="middle">pinned toolchain</text><rect class="node" x="10" y="176" width="170" height="56"/><text class="node-name" x="95" y="200" text-anchor="middle">Godot project</text><text class="node-addr" x="95" y="219" text-anchor="middle">extension + addon</text></svg>
+<ol class="steps">
+<li><span class="who">your own files &rarr; input check</span> <code class="msg">check</code> The player supplies their own already-decrypted files. Loom checks them against the title&#x27;s manifest (names, sizes, SHA-256 and the disc&#x27;s identity) before anything reads them, and refuses anything else. There are no keys and no key handling.</li>
+<li><span class="who">input check &rarr; conversion steps</span> <code class="msg">convert</code> The title&#x27;s conversion steps run in order on the player&#x27;s files. They rebuild only what changed, and everything they write stays out of anything shared.</li>
+<li><span class="who">conversion steps</span> Nothing from the game is ever distributed: not code, not data, not keys. It is built and kept on the player&#x27;s machine.</li>
+<li><span class="who">conversion steps &rarr; lifter</span> <code class="msg">lift</code> The game&#x27;s own code is recompiled ahead of time into native source for a Godot extension. Its jobs become native functions.</li>
+<li><span class="who">lifter &rarr; compiler</span> <code class="msg">compile</code> The extension is compiled with a pinned toolchain: one Nix flake pins Godot 4.7.2, clang 21 and the godot-cpp commit, or the same versions come as hash-checked downloads without Nix.</li>
+<li><span class="who">compiler &rarr; Godot project</span> <code class="msg">assemble</code> Loom assembles the Godot project and installs its addon. The result is native code plus Godot, and nothing that emulates the console.</li>
+</ol>
+</section>
+<section id="run" aria-labelledby="h-run">
+<h2 id="h-run"><i></i>Run: what a Loom port does while playing</h2>
+<p>Who does what once the built port is running.</p>
+<svg class="action-diagram" viewBox="0 0 660 260" role="img" aria-label="Diagram: Run: what a Loom port does while playing. The steps below describe it." xmlns="http://www.w3.org/2000/svg"><line class="edge e-tcp" x1="180" y1="52" x2="245" y2="52"/><line class="edge e-relay" x1="415" y1="52" x2="480" y2="52"/><line class="edge e-direct" x1="95" y1="80" x2="95" y2="176"/><line class="edge e-tcp" x1="95" y1="80" x2="330" y2="176"/><line class="edge e-relay" x1="415" y1="204" x2="480" y2="204"/><rect class="node" x="10" y="24" width="170" height="56"/><text class="node-name" x="95" y="48" text-anchor="middle">lifted game code</text><text class="node-addr" x="95" y="67" text-anchor="middle">native code</text><rect class="node" x="245" y="24" width="170" height="56"/><text class="node-name" x="330" y="48" text-anchor="middle">platform services</text><text class="node-addr" x="330" y="67" text-anchor="middle">in the extension</text><rect class="node" x="480" y="24" width="170" height="56"/><text class="node-name" x="565" y="48" text-anchor="middle">Godot</text><text class="node-addr" x="565" y="67" text-anchor="middle">audio, input, saves</text><rect class="node" x="480" y="176" width="170" height="56"/><text class="node-name" x="565" y="200" text-anchor="middle">screen</text><text class="node-addr" x="565" y="219" text-anchor="middle">Godot renders</text><rect class="node" x="245" y="176" width="170" height="56"/><text class="node-name" x="330" y="200" text-anchor="middle">RenderingDevice hook</text><text class="node-addr" x="330" y="219" text-anchor="middle">above draw commands</text><rect class="node" x="10" y="176" width="170" height="56"/><text class="node-name" x="95" y="200" text-anchor="middle">SPU jobs</text><text class="node-addr" x="95" y="219" text-anchor="middle">native functions</text></svg>
+<ol class="steps">
+<li><span class="who">lifted game code &rarr; platform services</span> <code class="msg">platform calls</code> The lifted game code calls native platform services instead of the console&#x27;s operating system. Nothing interprets PPU, SPU or RSX code at run time.</li>
+<li><span class="who">platform services &rarr; Godot</span> <code class="msg">audio, input, saves</code> Godot does the audio, the input and the saves, through those services.</li>
+<li><span class="who">lifted game code &rarr; SPU jobs</span> <code class="msg">SPU job</code> SPU work runs as native functions called by the game code.</li>
+<li><span class="who">lifted game code &rarr; RenderingDevice hook</span> <code class="msg">draw records</code> Graphics are hooked above the console&#x27;s command stream: the port turns draw records into calls on Godot&#x27;s RenderingDevice.</li>
+<li><span class="who">RenderingDevice hook &rarr; screen</span> <code class="msg">RenderingDevice</code> Godot draws the frame, with Forward+ as the only renderer.</li>
+<li><span class="who">RenderingDevice hook</span> Loom&#x27;s CI guards check that no emulation layer is present. Fidelity is measured by comparing images, scenes and input against reference captures that developers supply, with must-fail controls next to every gate.</li>
+</ol>
+</section>
+<footer>
+<pre id="stamp">-</pre>
+<p>Loom is by undecuple and is not affiliated with Sony. Game imagery and code are not part of it. Repository numbers on this page come from a scheduled build and can be a little out of date; the main page also reads them live from the GitHub API (api.github.com) in your browser. Text is prepared with AI agent assistance and approved by a person before it is posted.
+<a href="https://github.com/undecuple">github.com/undecuple</a></p>
+</footer>
+</main>
+<button id="wreck" type="button" title="What’s the worst that can happen on a Friday?">git push --force</button>
+<span id="wreckmsg" class="sr" role="status"></span>
+<span id="adsmsg" class="sr" role="status"></span>
+<button id="totop" type="button" hidden aria-label="Back to top">^ top</button>
+<script src="play.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
