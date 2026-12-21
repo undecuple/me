@@ -36,6 +36,7 @@ flowchart TB
 | Layer | Files | Job |
 |---|---|---|
 | Automation | `.github/workflows/pages.yml` | the only workflow: build and guard, deploy, then the daily snapshot |
+| Wiki build | `tools/pull_docs.py`, `projects.json`, `wiki.js` | pulls the projects' Markdown docs at build time into `_site/wiki` and a search index; the browser script searches it |
 | Data build | `tools/status.py` | reads public repositories, CI, releases, pull requests, events; writes `status.json` |
 | Pages | `*.html` | five pages load `app.js` with shared markup. The three scenario pages also load `play.js`. `404.html` uses its own inline script. |
 | Behaviour | `app.js`, `play.js` | draws the tables, live numbers, comments, effects; plays the scenarios |
