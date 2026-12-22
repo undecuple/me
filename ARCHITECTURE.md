@@ -37,6 +37,7 @@ flowchart TB
 |---|---|---|
 | Automation | `.github/workflows/pages.yml` | the only workflow: build and guard, deploy, then the daily snapshot |
 | Wiki build | `tools/pull_docs.py`, `projects.json`, `wiki.js` | pulls the projects' Markdown docs at build time into `_site/wiki` and a search index; the browser script searches it |
+| Asset stamp | `tools/stamp_assets.py` | after the wiki step, adds `?v=<content hash>` to the style, script and icon links of every page in `_site` |
 | Manifest | `tools/make_manifest.py` | after the wiki step, writes `_site/manifest.json` (path, size, sha256 of every file) for a mirror that serves the site elsewhere |
 | Data build | `tools/status.py` | reads public repositories, CI, releases, pull requests, events; writes `status.json` |
 | Pages | `*.html` | five pages load `app.js` with shared markup. The three scenario pages also load `play.js`. `404.html` loads `404.js`. |

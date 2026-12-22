@@ -166,5 +166,11 @@ class Rendering(unittest.TestCase):
             self.assertNotIn(' style="', page)
 
 
+    def test_code_inside_bold_is_rendered_and_still_escaped(self):
+        a, _ = render_one("# T\n\n**open `a<b>.md` now** and *see `c.json`*\n")
+        self.assertIn("<strong>open <code>a&lt;b&gt;.md</code> now</strong>", a)
+        self.assertIn("<em>see <code>c.json</code></em>", a)
+
+
 if __name__ == "__main__":
     unittest.main()

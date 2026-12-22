@@ -43,15 +43,6 @@
       "reference"
      ],
      "order": 4
-    },
-    {
-     "file": "goal-template.md",
-     "title": "Goal template",
-     "tags": [
-      "developer",
-      "how-to"
-     ],
-     "order": 5
     }
    ]
   },
