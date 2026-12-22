@@ -55,6 +55,8 @@
   }
 
   var data = null, st = parseHash();
+  var searchForm = document.getElementById('wikiform');
+  if (searchForm) { searchForm.addEventListener('submit', function (ev) { ev.preventDefault(); }); }
   var input = document.getElementById('wq'), box = document.getElementById('wikifilters'),
       list = document.getElementById('wikiresults'), count = document.getElementById('wikicount');
   if (!input || !box || !list || !count) { return; }

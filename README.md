@@ -38,6 +38,7 @@ It shows what each project is doing: build state, last push, releases and open i
 - **Recent activity:** a feed of public events, newest first.
 - **Project docs:** pages that explain the projects, with playable step-by-step diagrams. Today: how a re:psn server introduces players, how a PS3 game becomes a native PC program with ps3recomp, and how Loom builds a native Godot port from the player's own disc dump.
 - **Wiki:** `wiki/` holds the documentation of the projects listed in `projects.json`. `tools/pull_docs.py` reads each project's Markdown (public repositories, GET only) at build time, writes static pages and `wiki/search-index.json`; `wiki.js` searches that index in the browser with filters by project and type (the query and filters live in the URL hash, nothing is stored). Text is escaped, links go only to GitHub or other wiki pages, images are not fetched, and text that looks like a secret, a private path or an e-mail address fails the run, so the previous deployment stays. A project's wiki text is changed in that project's own repository.
+- **Manifest:** `manifest.json` in the built site lists every file with its size and sha256 (`tools/make_manifest.py`), so a server that mirrors the site can verify what it fetched. The build fails on an unexpected path or file type.
 - **Comments** through giscus (GitHub Discussions in this repository).
 
 The site uses an ANSI/NFO style with a block-letter banner, double-line frames and a palette based on guts.nvim.
