@@ -154,5 +154,17 @@ class Rendering(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
 
 
+    def test_pages_have_no_inline_handlers_scripts_or_styles(self):
+        r, out = build({"guide.md": "# T\n\ntext\n"})
+        self.assertEqual(r.returncode, 0, r.stderr)
+        for rel in ("index.html", os.path.join("p", "guide.html")):
+            with open(os.path.join(out, "wiki", rel), encoding="utf-8") as f:
+                page = f.read()
+            self.assertIsNone(re.search(r"\son[a-z]+=", page), rel)
+            self.assertIsNone(re.search(r"<script(?![^>]*\ssrc=)", page), rel)
+            self.assertNotIn("<style", page)
+            self.assertNotIn(' style="', page)
+
+
 if __name__ == "__main__":
     unittest.main()

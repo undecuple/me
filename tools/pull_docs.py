@@ -313,7 +313,7 @@ def main():
         json.dump({"projects": projects_out, "entries": index}, f, ensure_ascii=False, separators=(",", ":"))
     home = ('<p class="back"><a href="../">&larr; main page</a></p>\n'
             '<section id="wiki" aria-labelledby="h-wiki"><h2 id="h-wiki"><i></i>WIKI <small>search and filter the docs of every project</small></h2>\n'
-            '<form id="wikiform" class="wikibar" role="search" action="#" onsubmit="return false"><label for="wq" class="sr">Search the wiki</label>'
+            '<form id="wikiform" class="wikibar" role="search"><label for="wq" class="sr">Search the wiki</label>'
             '<input id="wq" type="search" placeholder="search the wiki (press / to focus)" autocomplete="off" maxlength="100">\n'
             '<div id="wikifilters"></div></form>\n<p id="wikicount" role="status" aria-live="polite"></p>\n'
             '<ul id="wikiresults" class="events wikiresults"><li class="none">Search needs JavaScript. Pages: '

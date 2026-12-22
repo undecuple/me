@@ -36,12 +36,15 @@ jobs:
           echo "failed API calls: $errors"
           if [ "$errors" -gt 3 ]; then echo "too many failed calls, keeping the previous deployment"; exit 1; fi
       - name: Collect the site
-        run: mkdir _site && cp index.html docs.html re-psn.html ps3recomp.html loom.html 404.html style.css app.js play.js wiki.js re-psn.json ps3recomp.json loom.json status.json _site/
+        run: mkdir _site && cp index.html docs.html re-psn.html ps3recomp.html loom.html 404.html 404.js style.css app.js play.js wiki.js re-psn.json ps3recomp.json loom.json status.json _site/
       - name: Build the wiki (docs of the projects in projects.json)
         # reads the listed public repositories with GET and writes _site/wiki; any failure fails the run, so the previous deployment stays
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 tools/pull_docs.py projects.json _site
+      - name: List the site files (manifest.json for the mirror)
+        # reads only the files in _site and writes _site/manifest.json (path, size, sha256); fails on an unexpected path or file type
+        run: python3 tools/make_manifest.py _site
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
