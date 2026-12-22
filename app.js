@@ -1,6 +1,6 @@
 "use strict";
 (function () {
-  var data = null, sortKey = "pushed", showForks = true, conPage = 0;
+  var data = null, sortKey = "pushed", sortSaid = false, showForks = true, conPage = 0;
   var CON_PER_PAGE = 10;
   var rowsEl = document.getElementById("rows");
   var evEl = document.getElementById("events");
@@ -75,6 +75,8 @@
       rowsEl.appendChild(tr);
     });
     if (!list.length) msg(rowsEl, 8, "none", "nothing to show");
+    var sm = document.getElementById("sortmsg");
+    if (sm && sortSaid) sm.textContent = "sorted by " + sortKey + ", " + list.length + " projects";
   }
   function renderContrib() {
     var list = (data.contrib || []).slice().sort(function (a, b) { return time(b.updated) - time(a.updated); });
@@ -128,7 +130,7 @@
     var btn = document.createElement("button");
     btn.type = "button";
     btn.textContent = "Show comments";
-    btn.addEventListener("click", function () { load(g, box); });
+    btn.addEventListener("click", function () { box.tabIndex = -1; box.focus(); load(g, box); });
     ask.appendChild(btn);
     box.textContent = "";
     box.appendChild(ask);
@@ -143,8 +145,20 @@
       "data-emit-metadata": "0", "data-input-position": "top", "data-theme": "dark_dimmed", "data-lang": "en",
       "data-loading": "lazy" };
     Object.keys(attrs).forEach(function (k) { s.setAttribute(k, attrs[k]); });
+    var loaded = false;
+    s.addEventListener("load", function () { loaded = true; });
+    s.addEventListener("error", function () { commentsFailed(g, box); });
     box.textContent = "";
     box.appendChild(s);
+    setTimeout(function () { if (!loaded && !box.querySelector("iframe")) commentsFailed(g, box); }, 8000);
+  }
+  function commentsFailed(g, box) {
+    if (box.querySelector("iframe") || box.getAttribute("data-failed")) return;
+    box.setAttribute("data-failed", "1");
+    box.textContent = "";
+    var p = el("p", "none", "Comments could not load (the comment service may be blocked or down). ");
+    p.appendChild(link("Open the discussion on GitHub", "https://github.com/" + g.repo + "/discussions"));
+    box.appendChild(p);
   }
   // The project pages use this script too, for the profile box and the extras; they lack the tables below.
   function on(id, name, fn) { var e = document.getElementById(id); if (e) e.addEventListener(name, fn); }
@@ -152,6 +166,7 @@
     var k = ev.target && ev.target.getAttribute && ev.target.getAttribute("data-sort");
     if (!k) return;
     sortKey = k;
+    sortSaid = true;
     var bs = document.querySelectorAll("#bar button");
     for (var i = 0; i < bs.length; i++) {
       bs[i].className = bs[i] === ev.target ? "on" : "";
@@ -266,24 +281,24 @@
     });
   }
   var ADS = [
-    { c: "ad-dial", w: 250, t: "Free Offer - Web Wanderer", r: [["div", "ad-pre", "DIALUPPY"], ["div", "ad-big", "Free connection"], ["div", "ad-big", "Free modem"], ["div", "", "(it is a rock)"], ["div", "ad-cta", "Click here to find out more"]] },
-    { c: "ad-win", w: 290, t: "Advertisement - Pixel Explorer", r: [["div", "ad-redbar", "Enter to WIN!  PRINTOMATIC"], ["div", "ad-blue", "WIN a 1,000,000-pixel Color Printer"], ["div", "", "World's fastest printer for under"], ["div", "ad-price", "$0.00"]] },
-    { c: "ad-yougo", w: 300, t: "Special Offer - Try TURBO Free!", r: [["div", "ad-script", "Before you go, did you know..."], ["div", "", "You can add TURBO to your dial-up connection!"], ["div", "ad-small", "Works with any basic modem screech"], ["div", "ad-small", "Built-in protection for your family (mostly)"], ["div", "ad-cta", "GET A FREE TRIAL!  45 days FREE"]] },
-    { c: "ad-news", w: 290, t: "What's New - Surfscape", r: [["div", "ad-h", "What's New"], ["div", "ad-li", "Science proves it: cursors drink coffee"], ["div", "ad-li", "Beware: popular bugs do THIS"], ["div", "ad-li", "What was found in the Stone Age cache"], ["div", "ad-li", "Strange space object mystery deepens"], ["div", "ad-li", "Delete this e-mail scam (it is just a joke)"]] },
-    { c: "ad-rates", w: 270, t: "Lower your cost - Rates Explorer", r: [["div", "ad-h", "Are you paying too much for semicolons?"], ["div", "ad-green", "Rates are at historic lows!"], ["div", "", "Get free semicolons today"], ["div", "ad-pre", "SEMICOLON DEPOT"]] },
-    { c: "ad-iq", w: 260, t: "Quiz-o-matic Tests - Explorer", r: [["div", "ad-h", "Take this free test!"], ["div", "", "The classic IQ and personality quiz:"], ["div", "ad-big", "Which semicolon are you?"], ["div", "ad-cta", "Start now"]] },
-    { c: "ad-nap", w: 240, t: "Nap World - 15 FREE GIFTS!", r: [["div", "ad-star", "15 FREE POWER NAPS"], ["div", "", "Try 2 risk-free issues of"], ["div", "ad-pre", "NAP WORLD"], ["div", "ad-cta", "Click here"]] },
-    { c: "ad-trip", w: 280, t: "Gnome Network - Explorer", r: [["div", "ad-pre", "ROAMING GNOME"], ["div", "ad-h", "This Week's Top Deals on the Internet"], ["div", "ad-li", "Moon trip, 3 nights ... 0.00"], ["div", "ad-li", "Cheap carrot beans ... 3.99"], ["div", "ad-li", "A nice chair ... 1 pixel"]] },
-    { c: "ad-hot", w: 250, t: "Hot! - Explorer", r: [["div", "ad-big ad-hotred", "HOT SINGLE PIXELS IN YOUR AREA"], ["div", "", "They want to meet you"], ["div", "ad-cta", "Click here"]] },
-    { c: "ad-visit", w: 270, t: "Congratulations! - Explorer", r: [["div", "ad-h", "Congratulations!"], ["div", "", "You are visitor number NaN"], ["div", "ad-cta", "Click here to claim your prize"], ["div", "ad-small", "(the prize is nothing)"]] }
+    { c: "pw-dial", w: 250, t: "Free Offer - Web Wanderer", r: [["div", "pw-pre", "DIALUPPY"], ["div", "pw-big", "Free connection"], ["div", "pw-big", "Free modem"], ["div", "", "(it is a rock)"], ["div", "pw-cta", "Click here to find out more"]] },
+    { c: "pw-win", w: 290, t: "Advertisement - Pixel Explorer", r: [["div", "pw-redbar", "Enter to WIN!  PRINTOMATIC"], ["div", "pw-blue", "WIN a 1,000,000-pixel Color Printer"], ["div", "", "World's fastest printer for under"], ["div", "pw-price", "$0.00"]] },
+    { c: "pw-yougo", w: 300, t: "Special Offer - Try TURBO Free!", r: [["div", "pw-script", "Before you go, did you know..."], ["div", "", "You can add TURBO to your dial-up connection!"], ["div", "pw-small", "Works with any basic modem screech"], ["div", "pw-small", "Built-in protection for your family (mostly)"], ["div", "pw-cta", "GET A FREE TRIAL!  45 days FREE"]] },
+    { c: "pw-news", w: 290, t: "What's New - Surfscape", r: [["div", "pw-h", "What's New"], ["div", "pw-li", "Science proves it: cursors drink coffee"], ["div", "pw-li", "Beware: popular bugs do THIS"], ["div", "pw-li", "What was found in the Stone Age cache"], ["div", "pw-li", "Strange space object mystery deepens"], ["div", "pw-li", "Delete this e-mail scam (it is just a joke)"]] },
+    { c: "pw-rates", w: 270, t: "Lower your cost - Rates Explorer", r: [["div", "pw-h", "Are you paying too much for semicolons?"], ["div", "pw-green", "Rates are at historic lows!"], ["div", "", "Get free semicolons today"], ["div", "pw-pre", "SEMICOLON DEPOT"]] },
+    { c: "pw-iq", w: 260, t: "Quiz-o-matic Tests - Explorer", r: [["div", "pw-h", "Take this free test!"], ["div", "", "The classic IQ and personality quiz:"], ["div", "pw-big", "Which semicolon are you?"], ["div", "pw-cta", "Start now"]] },
+    { c: "pw-nap", w: 240, t: "Nap World - 15 FREE GIFTS!", r: [["div", "pw-star", "15 FREE POWER NAPS"], ["div", "", "Try 2 risk-free issues of"], ["div", "pw-pre", "NAP WORLD"], ["div", "pw-cta", "Click here"]] },
+    { c: "pw-trip", w: 280, t: "Gnome Network - Explorer", r: [["div", "pw-pre", "ROAMING GNOME"], ["div", "pw-h", "This Week's Top Deals on the Internet"], ["div", "pw-li", "Moon trip, 3 nights ... 0.00"], ["div", "pw-li", "Cheap carrot beans ... 3.99"], ["div", "pw-li", "A nice chair ... 1 pixel"]] },
+    { c: "pw-hot", w: 250, t: "Hot! - Explorer", r: [["div", "pw-big pw-hotred", "HOT SINGLE PIXELS IN YOUR AREA"], ["div", "", "They want to meet you"], ["div", "pw-cta", "Click here"]] },
+    { c: "pw-visit", w: 270, t: "Congratulations! - Explorer", r: [["div", "pw-h", "Congratulations!"], ["div", "", "You are visitor number NaN"], ["div", "pw-cta", "Click here to claim your prize"], ["div", "pw-small", "(the prize is nothing)"]] }
   ];
   function shuffled(list) {
     var l = list.slice();
     for (var i = l.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = l[i]; l[i] = l[j]; l[j] = t; }
     return l;
   }
-  var ADS_MAX = 30, adsLive = [], bannerClicks = 0;
-  var bannerEl = document.querySelector("svg.banner"), adsMsg = document.getElementById("adsmsg");
+  var ADS_MAX = 30, adsLive = [], bannerClicks = 0, lastBannerClick = 0;
+  var bannerEl = document.querySelector("svg.banner"), adsMsg = document.getElementById("popmsg");
   function dropAd(ad, now) {
     var i = adsLive.indexOf(ad);
     if (i < 0) return;
@@ -296,20 +311,26 @@
   }
   function spawnAds() {
     shuffled(ADS).forEach(function (spec) {
-      var ad = el("div", "ad " + spec.c), bar = el("div", "ad-title"), btns = el("span", "ad-btns"), body = el("div", "ad-body");
+      var ad = el("div", "pw " + spec.c), bar = el("div", "pw-title"), btns = el("span", "pw-btns"), body = el("div", "pw-body");
       ad.setAttribute("aria-hidden", "true");
       ad.style.width = Math.min(spec.w, window.innerWidth - 16) + "px";
-      bar.appendChild(el("span", "ad-ttext", spec.t));
+      bar.appendChild(el("span", "pw-ttext", spec.t));
       ["_", "\u25a1", "\u00d7"].forEach(function (g) { btns.appendChild(el("span", "", g)); });
       bar.appendChild(btns);
       spec.r.forEach(function (row) { body.appendChild(el(row[0], row[1], row[2])); });
-      body.appendChild(el("div", "ad-tag", "fake ad"));
+      body.appendChild(el("div", "pw-tag", "fake ad"));
       ad.appendChild(bar);
       ad.appendChild(body);
       ad.addEventListener("click", function (ev) { dropAd(ev.currentTarget, false); });
       document.body.appendChild(ad);
-      ad.style.left = rnd(8, Math.max(8, window.innerWidth - ad.offsetWidth - 8)) + "px";
-      ad.style.top = rnd(8, Math.max(8, window.innerHeight - ad.offsetHeight - 8)) + "px";
+      var br = bannerEl ? bannerEl.getBoundingClientRect() : null, tries = 0, x, y;
+      do {
+        x = rnd(8, Math.max(8, window.innerWidth - ad.offsetWidth - 8));
+        y = rnd(8, Math.max(8, window.innerHeight - ad.offsetHeight - 8));
+        tries++;
+      } while (br && tries < 12 && x < br.right && x + ad.offsetWidth > br.left && y < br.bottom && y + ad.offsetHeight > br.top);
+      ad.style.left = x + "px";
+      ad.style.top = y + "px";
       adsLive.push(ad);
       ad.timer = setTimeout(dropAd.bind(null, ad, false), 5000);
       while (adsLive.length > ADS_MAX) dropAd(adsLive[0], true);
@@ -319,7 +340,10 @@
   }
   if (bannerEl) {
     bannerEl.addEventListener("click", function () {
-      if (++bannerClicks % 3 === 0) spawnAds();
+      var now = Date.now();
+      if (now - lastBannerClick > 1500) bannerClicks = 0;
+      lastBannerClick = now;
+      if (++bannerClicks >= 3) { bannerClicks = 0; spawnAds(); }
     });
   }
   document.addEventListener("keydown", function (ev) {

@@ -81,6 +81,12 @@ class Ctx:
         return f"https://github.com/{self.project['repo']}/blob/{self.project['branch']}/{urllib.parse.quote(norm)}"
 
 
+def with_code(text):
+    """Escape text and turn `code` spans inside it into <code> (used inside bold and italic)."""
+    parts = re.split(r"`([^`]+)`", text)
+    return "".join(("<code>" + html.escape(x, quote=False) + "</code>") if n % 2 else html.escape(x, quote=False) for n, x in enumerate(parts))
+
+
 def inline(text, ctx):
     out, i = [], 0
     pat = re.compile(r"\[!\[([^\]]*)\]\([^)\s]*\)\]\(([^)\s]+)\)|`([^`]+)`|\*\*([^*]+)\*\*|(?<![\w*])\*([^*\s][^*]*)\*(?![\w*])|!?\[([^\]]*)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
@@ -94,9 +100,9 @@ def inline(text, ctx):
         elif code is not None:
             out.append("<code>" + html.escape(code, quote=False) + "</code>")
         elif bold is not None:
-            out.append("<strong>" + html.escape(bold, quote=False) + "</strong>")
+            out.append("<strong>" + with_code(bold) + "</strong>")
         elif em is not None:
-            out.append("<em>" + html.escape(em, quote=False) + "</em>")
+            out.append("<em>" + with_code(em) + "</em>")
         elif m.group(0).startswith("!"):
             out.append(html.escape(label, quote=False))
         else:

@@ -9,7 +9,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>undecuple</title>
 <meta name="description" content="Status and recent activity of the undecuple projects, refreshed from the GitHub API.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2032%2032%22%20width=%2232%22%20height=%2232%22%20shape-rendering=%22crispEdges%22%3E%3Ctitle%3Eundecuple%3C/title%3E%3Crect%20width=%2232%22%20height=%2232%22%20rx=%225%22%20fill=%22%23101113%22/%3E%3Crect%20x=%22.5%22%20y=%22.5%22%20width=%2231%22%20height=%2231%22%20rx=%224.5%22%20fill=%22none%22%20stroke=%22%23554a62%22/%3E%3Cpath%20transform=%22translate(1%201)%22%20fill=%22%23554a62%22%20d=%22M2%208h4v4h-4zM10%208h4v4h-4zM2%2012h4v4h-4zM10%2012h4v4h-4zM2%2016h4v4h-4zM10%2016h4v4h-4zM2%2020h4v4h-4zM6%2020h4v4h-4zM10%2020h4v4h-4zM18%208h4v4h-4zM22%208h4v4h-4zM26%208h4v4h-4zM18%2012h4v4h-4zM26%2012h4v4h-4zM18%2016h4v4h-4zM26%2016h4v4h-4zM18%2020h4v4h-4zM26%2020h4v4h-4z%22/%3E%3Cpath%20fill=%22%239f9e99%22%20d=%22M2%208h4v4h-4zM10%208h4v4h-4zM2%2012h4v4h-4zM10%2012h4v4h-4zM2%2016h4v4h-4zM10%2016h4v4h-4zM2%2020h4v4h-4zM6%2020h4v4h-4zM10%2020h4v4h-4zM18%208h4v4h-4zM22%208h4v4h-4zM26%208h4v4h-4zM18%2012h4v4h-4zM26%2012h4v4h-4zM18%2016h4v4h-4zM26%2016h4v4h-4zM18%2020h4v4h-4zM26%2020h4v4h-4z%22/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -64,9 +64,10 @@
   <label><input type="checkbox" id="forks" checked> show forks</label>
 </p>
 <div class="tablewrap" tabindex="0" role="region" aria-label="Projects">
+<p class="sr" id="sortmsg" role="status"></p>
 <table id="tbl">
 <thead><tr><th>project</th><th>ci</th><th>last push</th><th>release</th><th class="n">stars</th><th class="n">forks</th><th class="n">prs</th><th class="n">issues</th></tr></thead>
-<tbody id="rows" aria-live="polite"><tr><td colspan="8">loading status.json ...</td></tr></tbody>
+<tbody id="rows"><tr><td colspan="8">loading status.json ...</td></tr></tbody>
 </table>
 </div>
 <noscript><p>This page needs JavaScript to show the table. The data is in <a href="status.json">status.json</a>.</p></noscript>
@@ -103,7 +104,7 @@ Comments load the giscus widget from giscus.app (which talks to GitHub) only aft
 </main>
 <button id="wreck" type="button" title="What’s the worst that can happen on a Friday?">git push --force</button>
 <span id="wreckmsg" class="sr" role="status"></span>
-<span id="adsmsg" class="sr" role="status"></span>
+<span id="popmsg" class="sr" role="status"></span>
 <button id="totop" type="button" hidden aria-label="Back to top">^ top</button>
 <script src="app.js"></script>
 </body>
