@@ -27,7 +27,7 @@ REPO = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
 FILE = re.compile(r"[A-Za-z0-9_.-]{1,80}\.md")
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCAN = {"private key": re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"), "token": re.compile(r"\b(ghp_|gho_|ghs_|github_pat_|sk-)[A-Za-z0-9_]{16,}"),
-        "home path": re.compile(r"/(?:home|Users)/[A-Za-z][A-Za-z0-9_.-]*/|[A-Za-z]:\\Users\\"), "e-mail address": re.compile(r"\b[\w.+-]+@[\w-]+\.[\w.-]+\b")}
+        "home path": re.compile(r"/(?:home|Users)/[A-Za-z][A-Za-z0-9_.-]*/|[A-Za-z]:\\Users\\"), "e-mail address": re.compile(r"\b[\w.+-]+@(?![\w-]+\.(?:png|webp|jpe?g|gif|svg|avif)\b)[A-Za-z0-9][\w-]*\.[A-Za-z][\w.-]*\b")}
 ALLOWED_MAIL = ("@users.noreply.github.com",)
 
 
