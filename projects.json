@@ -8,11 +8,378 @@
    "docs": "docs",
    "summary": "Build a native Godot port of a PS3 game from your own disc dump.",
    "files": [
-    {"file": "building.md", "title": "Building a port", "tags": ["player", "guide"], "order": 1},
-    {"file": "code-map.md", "title": "Code map", "tags": ["developer", "reference"], "order": 2},
-    {"file": "moves.md", "title": "Moves", "tags": ["developer", "reference"], "order": 3},
-    {"file": "outside-code.md", "title": "Outside code", "tags": ["developer", "reference"], "order": 4},
-    {"file": "goal-template.md", "title": "Goal template", "tags": ["developer", "how-to"], "order": 5}
+    {
+     "file": "building.md",
+     "title": "Building a port",
+     "tags": [
+      "player",
+      "guide"
+     ],
+     "order": 1
+    },
+    {
+     "file": "code-map.md",
+     "title": "Code map",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 2
+    },
+    {
+     "file": "moves.md",
+     "title": "Moves",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 3
+    },
+    {
+     "file": "outside-code.md",
+     "title": "Outside code",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 4
+    },
+    {
+     "file": "goal-template.md",
+     "title": "Goal template",
+     "tags": [
+      "developer",
+      "how-to"
+     ],
+     "order": 5
+    }
+   ]
+  },
+  {
+   "id": "spindle",
+   "title": "Spindle",
+   "repo": "undecuple/spindle",
+   "branch": "main",
+   "docs": "docs",
+   "summary": "A Blender add-on and command-line toolkit that turns your own game files into editable scenes and Godot-ready glTF.",
+   "files": [
+    {
+     "file": "project.md",
+     "title": "Project overview",
+     "tags": [
+      "player",
+      "guide"
+     ],
+     "order": 1
+    },
+    {
+     "file": "tools.md",
+     "title": "Tools",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 2
+    },
+    {
+     "file": "games.md",
+     "title": "Supported games",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 3
+    },
+    {
+     "file": "core.md",
+     "title": "Core",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 4
+    },
+    {
+     "file": "code-map.md",
+     "title": "Code map",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 5
+    },
+    {
+     "file": "formats-kz3.md",
+     "title": "Killzone 3 formats",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 6
+    },
+    {
+     "file": "formats-rc.md",
+     "title": "Ratchet & Clank formats",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 7
+    },
+    {
+     "file": "unity.md",
+     "title": "Unity notes",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 8
+    }
+   ]
+  },
+  {
+   "id": "helghast",
+   "title": "Project Helghast",
+   "repo": "undecuple/project-helghast",
+   "branch": "main",
+   "docs": "docs",
+   "summary": "Unofficial PC port of Killzone 3. A frozen build; the work continues as a native Godot port.",
+   "files": [
+    {
+     "file": "HOW-IT-WORKS.md",
+     "title": "How it works",
+     "tags": [
+      "player",
+      "guide"
+     ],
+     "order": 1
+    },
+    {
+     "file": "INSTALL.md",
+     "title": "Install",
+     "tags": [
+      "player",
+      "how-to"
+     ],
+     "order": 2
+    },
+    {
+     "file": "BUILDING.md",
+     "title": "Building",
+     "tags": [
+      "developer",
+      "how-to"
+     ],
+     "order": 3
+    },
+    {
+     "file": "CODEMAP.md",
+     "title": "Code map",
+     "tags": [
+      "developer",
+      "reference"
+     ],
+     "order": 4
+    },
+    {
+     "file": "FEATURES.md",
+     "title": "Features",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 5
+    },
+    {
+     "file": "KNOWN_ISSUES.md",
+     "title": "Known issues",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 6
+    },
+    {
+     "file": "ROADMAP.md",
+     "title": "Roadmap",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 7
+    },
+    {
+     "file": "GLOSSARY.md",
+     "title": "Glossary",
+     "tags": [
+      "reference"
+     ],
+     "order": 8
+    },
+    {
+     "file": "FORKING.md",
+     "title": "Forking",
+     "tags": [
+      "developer",
+      "how-to"
+     ],
+     "order": 9
+    }
+   ]
+  },
+  {
+   "id": "pyrrhus",
+   "title": "Project Pyrrhus",
+   "repo": "undecuple/project-pyrrhus",
+   "branch": "main",
+   "docs": "docs",
+   "summary": "Unofficial PC port of Killzone 2. A frozen build; the work continues as a native Godot port.",
+   "files": [
+    {
+     "file": "HOW-IT-WORKS.md",
+     "title": "How it works",
+     "tags": [
+      "player",
+      "guide"
+     ],
+     "order": 1
+    },
+    {
+     "file": "INSTALL.md",
+     "title": "Install",
+     "tags": [
+      "player",
+      "how-to"
+     ],
+     "order": 2
+    },
+    {
+     "file": "FAQ.md",
+     "title": "FAQ",
+     "tags": [
+      "player",
+      "guide"
+     ],
+     "order": 3
+    },
+    {
+     "file": "TROUBLESHOOTING.md",
+     "title": "Troubleshooting",
+     "tags": [
+      "player",
+      "how-to"
+     ],
+     "order": 4
+    },
+    {
+     "file": "BUILDING.md",
+     "title": "Building",
+     "tags": [
+      "developer",
+      "how-to"
+     ],
+     "order": 5
+    },
+    {
+     "file": "FEATURES.md",
+     "title": "Features",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 6
+    },
+    {
+     "file": "KNOWN_ISSUES.md",
+     "title": "Known issues",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 7
+    },
+    {
+     "file": "ROADMAP.md",
+     "title": "Roadmap",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 8
+    }
+   ]
+  },
+  {
+   "id": "qwarks-awakening",
+   "title": "Qwark's Awakening",
+   "repo": "undecuple/qwarks-awakening",
+   "branch": "main",
+   "docs": "docs",
+   "summary": "Unofficial PC ports of ten Ratchet & Clank games. A frozen build; the work continues as a native Godot port.",
+   "files": [
+    {
+     "file": "BUILDING.md",
+     "title": "Building",
+     "tags": [
+      "developer",
+      "how-to"
+     ],
+     "order": 1
+    },
+    {
+     "file": "ONLINE.md",
+     "title": "Online play",
+     "tags": [
+      "player",
+      "guide"
+     ],
+     "order": 2
+    },
+    {
+     "file": "LINUX.md",
+     "title": "Linux",
+     "tags": [
+      "player",
+      "how-to"
+     ],
+     "order": 3
+    },
+    {
+     "file": "FEATURE-PARITY.md",
+     "title": "Feature parity",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 4
+    },
+    {
+     "file": "KNOWN_ISSUES.md",
+     "title": "Known issues",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 5
+    },
+    {
+     "file": "ROADMAP.md",
+     "title": "Roadmap",
+     "tags": [
+      "player",
+      "reference"
+     ],
+     "order": 6
+    },
+    {
+     "file": "FORKING.md",
+     "title": "Forking",
+     "tags": [
+      "developer",
+      "how-to"
+     ],
+     "order": 7
+    }
    ]
   }
  ]

@@ -145,5 +145,14 @@ class Rendering(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
 
 
+    def test_package_versions_and_image_names_are_not_addresses(self):
+        r, _ = build({"guide.md": "# T\n\ncom.unity.pkg@6.0 python@3.12 banner@2x.png\n"})
+        self.assertEqual(r.returncode, 0, r.stderr)
+        r, _ = build({"guide.md": "# T\n\nwrite to someone@example.org\n"})
+        self.assertEqual(r.returncode, 1)
+        r, _ = build({"guide.md": "# T\n\nwrite to someone@163.com\n"})
+        self.assertEqual(r.returncode, 1)
+
+
 if __name__ == "__main__":
     unittest.main()
