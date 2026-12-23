@@ -1,31 +1,7 @@
 {
- "generated": "2026-12-22T16:55:34Z",
+ "generated": "2026-12-23T17:56:45Z",
  "user": "undecuple",
  "repos": [
-  {
-   "name": "open-net",
-   "full_name": "undecuple/open-net",
-   "url": "https://github.com/undecuple/open-net",
-   "fork": false,
-   "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
-   "stars": 9,
-   "forks": 0,
-   "pushed_at": "2026-12-22T16:52:26Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 41,
-    "summary": "41 success"
-   },
-   "release": {
-    "tag": "v0.18.1",
-    "date": "2026-12-22T13:37:27Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/open-net/releases/tag/v0.18.1"
-   },
-   "open_prs": 7,
-   "open_issues": 0
-  },
   {
    "name": "undecuple",
    "full_name": "undecuple/undecuple",
@@ -34,12 +10,12 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-22T15:55:22Z",
+   "pushed_at": "2026-12-23T17:55:37Z",
    "branch": "main",
    "ci": {
-    "state": "wait",
-    "total": 1,
-    "summary": "1 queued"
+    "state": "none",
+    "total": 0,
+    "summary": ""
    },
    "release": {
     "tag": null,
@@ -51,19 +27,67 @@
    "open_issues": 0
   },
   {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
+   "name": "project-pyrrhus",
+   "full_name": "undecuple/project-pyrrhus",
+   "url": "https://github.com/undecuple/project-pyrrhus",
    "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-22T15:43:49Z",
+   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+   "stars": 226,
+   "forks": 9,
+   "pushed_at": "2026-12-23T17:37:22Z",
    "branch": "main",
    "ci": {
-    "state": "wait",
-    "total": 10,
-    "summary": "1 in_progress, 3 skipped, 6 success"
+    "state": "ok",
+    "total": 13,
+    "summary": "13 success"
+   },
+   "release": {
+    "tag": "v0.1.17",
+    "date": "2026-12-15T05:26:27Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.17"
+   },
+   "open_prs": 1,
+   "open_issues": 3
+  },
+  {
+   "name": "loom",
+   "full_name": "undecuple/loom",
+   "url": "https://github.com/undecuple/loom",
+   "fork": false,
+   "description": "Loom: build a native Godot port of a PS3 game from your own disc dump.",
+   "stars": 2,
+   "forks": 0,
+   "pushed_at": "2026-12-23T17:27:22Z",
+   "branch": "main",
+   "ci": {
+    "state": "none",
+    "total": 0,
+    "summary": ""
+   },
+   "release": {
+    "tag": "v0.2.1",
+    "date": "2026-12-23T17:27:22Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/loom/releases/tag/v0.2.1"
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "HydroThunderPORT",
+   "full_name": "undecuple/HydroThunderPORT",
+   "url": "https://github.com/undecuple/HydroThunderPORT",
+   "fork": true,
+   "description": "Unofficial native PC port of Hydro Thunder Hurricane (Xbox 360) for Windows & Linux — static recompilation with ReXGlue, Vulkan. FINAL BUILD available.",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-23T16:51:32Z",
+   "branch": "main",
+   "ci": {
+    "state": "none",
+    "total": 0,
+    "summary": ""
    },
    "release": {
     "tag": null,
@@ -82,7 +106,7 @@
    "description": "Read your own console game data, edit it in Blender, export it for Godot",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-22T15:05:01Z",
+   "pushed_at": "2026-12-23T14:09:53Z",
    "branch": "main",
    "ci": {
     "state": "ok",
@@ -90,10 +114,106 @@
     "summary": "1 success"
    },
    "release": {
-    "tag": "v0.1.0",
-    "date": "2026-12-21T21:21:29Z",
+    "tag": "v0.1.1",
+    "date": "2026-12-22T19:18:45Z",
     "pre": false,
-    "url": "https://github.com/undecuple/spindle/releases/tag/v0.1.0"
+    "url": "https://github.com/undecuple/spindle/releases/tag/v0.1.1"
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "open-net",
+   "full_name": "undecuple/open-net",
+   "url": "https://github.com/undecuple/open-net",
+   "fork": false,
+   "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
+   "stars": 9,
+   "forks": 0,
+   "pushed_at": "2026-12-23T06:33:46Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 41,
+    "summary": "41 success"
+   },
+   "release": {
+    "tag": "v0.18.1",
+    "date": "2026-12-22T13:37:27Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/open-net/releases/tag/v0.18.1"
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "project-helghast",
+   "full_name": "undecuple/project-helghast",
+   "url": "https://github.com/undecuple/project-helghast",
+   "fork": false,
+   "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+   "stars": 222,
+   "forks": 7,
+   "pushed_at": "2026-12-23T02:05:57Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 22,
+    "summary": "22 success"
+   },
+   "release": {
+    "tag": "v0.1.13",
+    "date": "2026-12-15T00:44:45Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/project-helghast/releases/tag/v0.1.13"
+   },
+   "open_prs": 1,
+   "open_issues": 1
+  },
+  {
+   "name": "ps3recomp",
+   "full_name": "undecuple/ps3recomp",
+   "url": "https://github.com/undecuple/ps3recomp",
+   "fork": true,
+   "description": "Static recompilation runtime libraries for PlayStation 3 titles. ",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-22T23:21:23Z",
+   "branch": "master",
+   "ci": {
+    "state": "none",
+    "total": 0,
+    "summary": ""
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
+   "fork": false,
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-22T16:56:26Z",
+   "branch": "main",
+   "ci": {
+    "state": "wait",
+    "total": 97,
+    "summary": "1 in_progress, 28 skipped, 68 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
    },
    "open_prs": 0,
    "open_issues": 0
@@ -158,8 +278,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 19,
-    "summary": "13 skipped, 6 success"
+    "total": 46,
+    "summary": "40 skipped, 6 success"
    },
    "release": {
     "tag": null,
@@ -195,60 +315,12 @@
    "open_issues": 0
   },
   {
-   "name": "project-helghast",
-   "full_name": "undecuple/project-helghast",
-   "url": "https://github.com/undecuple/project-helghast",
-   "fork": false,
-   "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 218,
-   "forks": 7,
-   "pushed_at": "2026-12-21T22:16:00Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 19,
-    "summary": "19 success"
-   },
-   "release": {
-    "tag": "v0.1.13",
-    "date": "2026-12-15T00:44:45Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/project-helghast/releases/tag/v0.1.13"
-   },
-   "open_prs": 0,
-   "open_issues": 1
-  },
-  {
-   "name": "loom",
-   "full_name": "undecuple/loom",
-   "url": "https://github.com/undecuple/loom",
-   "fork": false,
-   "description": "Loom: build a native Godot port of a PS3 game from your own disc dump.",
-   "stars": 2,
-   "forks": 0,
-   "pushed_at": "2026-12-21T21:22:02Z",
-   "branch": "main",
-   "ci": {
-    "state": "none",
-    "total": 0,
-    "summary": ""
-   },
-   "release": {
-    "tag": "v0.2.0",
-    "date": "2026-12-21T21:23:01Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/loom/releases/tag/v0.2.0"
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
    "name": "qwarks-awakening",
    "full_name": "undecuple/qwarks-awakening",
    "url": "https://github.com/undecuple/qwarks-awakening",
    "fork": false,
    "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
-   "stars": 41,
+   "stars": 40,
    "forks": 0,
    "pushed_at": "2026-12-21T20:19:03Z",
    "branch": "main",
@@ -265,30 +337,6 @@
    },
    "open_prs": 0,
    "open_issues": 1
-  },
-  {
-   "name": "project-pyrrhus",
-   "full_name": "undecuple/project-pyrrhus",
-   "url": "https://github.com/undecuple/project-pyrrhus",
-   "fork": false,
-   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 226,
-   "forks": 9,
-   "pushed_at": "2026-12-21T18:29:13Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 14,
-    "summary": "14 success"
-   },
-   "release": {
-    "tag": "v0.1.17",
-    "date": "2026-12-15T05:26:27Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.17"
-   },
-   "open_prs": 0,
-   "open_issues": 3
   },
   {
    "name": "OnlineShao",
@@ -328,30 +376,6 @@
     "state": "ok",
     "total": 1,
     "summary": "1 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
-   "name": "ps3recomp",
-   "full_name": "undecuple/ps3recomp",
-   "url": "https://github.com/undecuple/ps3recomp",
-   "fork": true,
-   "description": "Static recompilation runtime libraries for PlayStation 3 titles. ",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-15T03:07:54Z",
-   "branch": "master",
-   "ci": {
-    "state": "none",
-    "total": 0,
-    "summary": ""
    },
    "release": {
     "tag": null,
@@ -533,150 +557,429 @@
  ],
  "events": [
   {
-   "at": "2026-12-22T16:52:10Z",
-   "what": "merged pull request #512 in",
+   "at": "2026-12-23T17:46:58Z",
+   "what": "opened pull request #398 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T17:46:54Z",
+   "what": "opened pull request #397 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T17:46:50Z",
+   "what": "opened pull request #396 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T17:37:22Z",
+   "what": "merged pull request #154 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-23T17:27:22Z",
+   "what": "published release v0.2.1 in",
+   "repo": "undecuple/loom"
+  },
+  {
+   "at": "2026-12-23T17:23:58Z",
+   "what": "opened pull request #154 in",
+   "repo": "undecuple/project-pyrrhus"
+  },
+  {
+   "at": "2026-12-23T17:12:01Z",
+   "what": "commented on #10 in",
+   "repo": "monscriser/HydroThunderPORT"
+  },
+  {
+   "at": "2026-12-23T16:55:54Z",
+   "what": "commented on #14 in",
+   "repo": "monscriser/HydroThunderPORT"
+  },
+  {
+   "at": "2026-12-23T16:51:42Z",
+   "what": "opened pull request #15 in",
+   "repo": "monscriser/HydroThunderPORT"
+  },
+  {
+   "at": "2026-12-23T16:39:44Z",
+   "what": "commented on #10 in",
+   "repo": "monscriser/HydroThunderPORT"
+  },
+  {
+   "at": "2026-12-23T15:44:48Z",
+   "what": "merged pull request #395 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T15:26:25Z",
+   "what": "opened pull request #395 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T15:24:54Z",
+   "what": "merged pull request #370 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T15:24:42Z",
+   "what": "merged pull request #355 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T15:24:29Z",
+   "what": "merged pull request #353 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T15:24:08Z",
+   "what": "merged pull request #354 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T15:03:17Z",
+   "what": "merged pull request #376 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T15:03:04Z",
+   "what": "merged pull request #379 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T14:43:20Z",
+   "what": "merged pull request #378 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T14:41:54Z",
+   "what": "merged pull request #364 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-23T14:09:54Z",
+   "what": "merged pull request #32 in",
+   "repo": "undecuple/spindle"
+  },
+  {
+   "at": "2026-12-23T14:06:46Z",
+   "what": "opened pull request #32 in",
+   "repo": "undecuple/spindle"
+  },
+  {
+   "at": "2026-12-23T13:55:25Z",
+   "what": "merged pull request #31 in",
+   "repo": "undecuple/spindle"
+  },
+  {
+   "at": "2026-12-23T02:07:24Z",
+   "what": "pushed 1 commit to nightly in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-22T16:43:58Z",
-   "what": "opened pull request #512 in",
+   "at": "2026-12-22T23:57:58Z",
+   "what": "pushed 1 commit to nightly in",
    "repo": "undecuple/open-net"
   },
   {
-   "at": "2026-12-22T16:43:06Z",
-   "what": "merged pull request #511 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T16:35:30Z",
-   "what": "opened pull request #511 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T16:29:40Z",
-   "what": "merged pull request #510 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T16:11:38Z",
-   "what": "opened pull request #510 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T16:11:04Z",
-   "what": "merged pull request #509 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T16:02:46Z",
-   "what": "opened pull request #509 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T16:02:12Z",
-   "what": "merged pull request #508 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:54:46Z",
-   "what": "opened pull request #508 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:53:54Z",
-   "what": "merged pull request #507 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:45:18Z",
-   "what": "opened pull request #507 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:43:52Z",
+   "at": "2026-12-22T20:58:15Z",
    "what": "pushed 1 commit to main in",
-   "repo": "undecuple/me"
-  },
-  {
-   "at": "2026-12-22T15:43:50Z",
-   "what": "merged pull request #20 in",
-   "repo": "undecuple/me"
-  },
-  {
-   "at": "2026-12-22T15:43:40Z",
-   "what": "opened pull request #20 in",
-   "repo": "undecuple/me"
-  },
-  {
-   "at": "2026-12-22T15:42:10Z",
-   "what": "merged pull request #506 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:33:24Z",
-   "what": "opened pull request #506 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:31:44Z",
-   "what": "merged pull request #505 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:05:53Z",
-   "what": "opened pull request #505 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:05:52Z",
-   "what": "created branch in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T15:04:59Z",
-   "what": "merged pull request #28 in",
-   "repo": "undecuple/spindle"
-  },
-  {
-   "at": "2026-12-22T14:59:42Z",
-   "what": "merged pull request #504 in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-22T14:53:20Z",
-   "what": "opened pull request #28 in",
-   "repo": "undecuple/spindle"
-  },
-  {
-   "at": "2026-12-21T23:20:05Z",
-   "what": "created branch in",
    "repo": "goldwalkerrr-khf/MirageNet"
   },
   {
-   "at": "2026-12-21T23:08:49Z",
-   "what": "created branch in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-21T22:52:14Z",
-   "what": "created branch in",
-   "repo": "goldwalkerrr-khf/MirageNet"
-  },
-  {
-   "at": "2026-12-21T03:27:43Z",
+   "at": "2026-12-22T20:11:58Z",
    "what": "pushed 1 commit to nightly in",
    "repo": "undecuple/open-net"
   }
  ],
  "contrib": [
   {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 398,
+   "title": "Rollback: safer restores, sound and file-loader sync, better pacing (stacked on #377)",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T17:46:58Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/398"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 397,
+   "title": "Ghost Training: Make my ghost builds a first ghost from recorded fights",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T17:46:54Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/397"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 396,
+   "title": "RecompLauncher setup: keep the arguments after a quoted drive root",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T17:46:50Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/396"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 124,
+   "title": "Toolkit patch 3901: HANG_WATCH prints where every guest thread is when the guest stops flipping (diagnostic, off by default)",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T17:46:48Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/124"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 231,
+   "title": "Native Linux (experimental, step 1): the patched toolkit builds on Linux and passes its Vulkan test scenes",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T17:46:45Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/231"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 356,
+   "title": "Document the first-fight shader wait (#343) and drop the 8062 references",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T17:46:42Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/356"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 367,
+   "title": "Mods: fill an added fighter's missing loading-screen tips from its donor",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T17:46:38Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/367"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 366,
+   "title": "Roster mods: name bubble and display name for added fighters",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T17:46:36Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/366"
+  },
+  {
+   "repo": "monscriser/HydroThunderPORT",
+   "number": 15,
+   "title": "Save the F5 frame rate limit; say which hydrothunder.toml the game reads",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T16:51:42Z",
+   "url": "https://github.com/monscriser/HydroThunderPORT/pull/15"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 395,
+   "title": "Online: room tag and the port's own room list, tag off by default (toolkit patch 7943, lobby part 3)",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T15:44:50Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/395"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 370,
+   "title": "Workflows: least-privilege tokens for contributors and prepare-release",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T15:24:57Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/370"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 355,
+   "title": "HD texture pack: one SHA256SUMS file instead of four .sha256 files",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T15:24:44Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/355"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 353,
+   "title": "Use the public open-net server by default and pin the open-net desktop app at v0.18.1 (formerly re-psn)",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T15:24:32Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/353"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 354,
+   "title": "Move the toolkit's matchmaking client up to open-net v0.18.1 (formerly re-psn)",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T15:24:11Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/354"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 376,
+   "title": "Rollback after-match choice and its two-player link flow, header only (after-match part 1)",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T15:03:20Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/376"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 379,
+   "title": "Online test tooling: trace and menu auto-pilot for the game's own Online Battle, behind the debug gate",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T15:03:07Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/379"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 378,
+   "title": "Native fight takeover for the rollback lobby, not wired yet (lobby part 2)",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T14:43:22Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/378"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 364,
+   "title": "Rollback lobby state and Online Battle room-kind log, off by default (lobby part 1)",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T14:41:58Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/364"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 377,
+   "title": "Rollback: agree effective settings before Start, keep admitted peers and bound receive work (stacked on #291)",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T14:26:24Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/377"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 291,
+   "title": "Rollback: accept packets only from admitted endpoints",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-23T14:26:22Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/291"
+  },
+  {
+   "repo": "sp00nznet/ps3recomp",
+   "number": 965,
+   "title": "network: vendor the open-net v0.18.1 client; np_psnr peer table, relay source and relay send fixes",
+   "pr": true,
+   "state": "open",
+   "updated": "2026-12-22T23:21:26Z",
+   "url": "https://github.com/sp00nznet/ps3recomp/pull/965"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 39,
+   "title": "In-game Mirage Link: bound the window text; ask before a can't-join session; close at match start",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T22:05:42Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/39"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 38,
+   "title": "Release workflow: pack the ZIP from the tested build",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T21:31:00Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/38"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 37,
+   "title": "Network: resend a lost refusal, accept a returning lobby member, cap the LAN list, check the port",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T21:08:23Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/37"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 36,
+   "title": "Install and uninstall: keep a shared BouncyCastle DLL, track config backups, handle linked folders",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T21:05:47Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/36"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 35,
+   "title": "check-repo: check every file name; release ZIP carries the licence and notices",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T21:03:09Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/35"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 34,
+   "title": "Arena matches: members keep their net slots through a pause in their packets",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T21:00:43Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/34"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 33,
+   "title": "Settings: keep changes when a write fails; test the delayed save on a test clock",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T20:58:16Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/33"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 32,
+   "title": "Tests: check what the test names say",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T20:55:58Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/32"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 31,
+   "title": "Docs: bring the guides in line with the code; harden the ISO reader",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T20:53:27Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/31"
+  },
+  {
    "repo": "goldwalkerrr-khf/MirageNet",
    "number": 29,
    "title": "Encrypt LAN and direct-IP play (protocol change)",
    "pr": true,
-   "state": "open",
-   "updated": "2026-12-22T14:50:10Z",
+   "state": "merged",
+   "updated": "2026-12-22T19:12:19Z",
    "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/29"
+  },
+  {
+   "repo": "goldwalkerrr-khf/MirageNet",
+   "number": 30,
+   "title": "Check arena match data from other players before use",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T18:10:22Z",
+   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/30"
   },
   {
    "repo": "goldwalkerrr-khf/MirageNet",
@@ -749,285 +1052,6 @@
    "state": "merged",
    "updated": "2026-12-21T22:41:38Z",
    "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/21"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 20,
-   "title": "Release process: changelog, version check, pinned actions, attested draft",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T22:25:03Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/20"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 19,
-   "title": "Log privacy and fuzz tests, seeded packet loss, test runner filter",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T22:14:24Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/19"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 18,
-   "title": "Add a code map with diagrams",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T22:09:26Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/18"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 17,
-   "title": "Add safe mode and turn research mode off by default",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T22:02:47Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/17"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 16,
-   "title": "Save name and character changes to MirageNet.ini",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T22:02:46Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/16"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 15,
-   "title": "Show which sessions can be joined before joining",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:55:57Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/15"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 14,
-   "title": "Close the guest session on a WELCOME with an out-of-range slot",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:55:55Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/14"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 13,
-   "title": "Filter rude words and links in text from other players",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:45:04Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/13"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 12,
-   "title": "CONTRIBUTORS: list the maintainer among the contributors",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:45:03Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/12"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 11,
-   "title": "Safe install and uninstall, a release ZIP for manual installs, scripts moved to scripts/",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:32:01Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/11"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 5,
-   "title": "Drop oversized guest state instead of stalling the host",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:23:57Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/5"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 7,
-   "title": "Check received buffers before they reach game memory",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:23:57Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/7"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 8,
-   "title": "Drop rejected UDP guests, limit password guesses and cap connections",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:23:57Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/8"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 6,
-   "title": "Cancel pending Steam lobby requests on leave and keep them across a refresh",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:23:57Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/6"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 9,
-   "title": "Add contributors, code of conduct, security policy and GitHub templates; plain MIT license",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:23:57Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/9"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 2,
-   "title": "install: always build before copying the DLL",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:18:33Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/2"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 3,
-   "title": "Keep Steam IDs, names and chat out of the logs",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:18:33Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/3"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 4,
-   "title": "Use the session password for LAN / direct IP only",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:18:33Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/4"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 1,
-   "title": "Refuse peers running a different MirageNet build",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T21:18:32Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/1"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 375,
-   "title": "Audio: AUDIO_REC records what the port hands to the WASAPI device (toolkit patch 3013, off by default)",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T14:57:33Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/375"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 374,
-   "title": "Training menu: keep the Yes / No lock and the layer's pictures alive through exit()",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T14:53:52Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/374"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 373,
-   "title": "RecompLauncher support: recomplauncher.json in the portable zip, a setup step and a data folder",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T14:53:10Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/373"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 372,
-   "title": "Skip opening logos: an opt-in setting that leaves the company logos out of the start",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T14:33:25Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/372"
-  },
-  {
-   "repo": "Tsamiuy/jsp-vs-ex",
-   "number": 368,
-   "title": "Remastered menus: the restyled Training menu becomes an option, off by default",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T13:59:56Z",
-   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/368"
-  },
-  {
-   "repo": "rikuwru/recomphaven",
-   "number": 90,
-   "title": "[Submission]: Project Pyrrhus / Killzone 2",
-   "pr": false,
-   "state": "open",
-   "updated": "2026-12-21T03:05:28Z",
-   "url": "https://github.com/rikuwru/recomphaven/issues/90"
-  },
-  {
-   "repo": "rikuwru/recomphaven",
-   "number": 89,
-   "title": "[Submission]: Project Helghast / Killzone 3",
-   "pr": false,
-   "state": "open",
-   "updated": "2026-12-21T03:05:27Z",
-   "url": "https://github.com/rikuwru/recomphaven/issues/89"
-  },
-  {
-   "repo": "sp00nznet/ps3recomp",
-   "number": 214,
-   "title": "Proposal: 40 general runtime/lifter/RSX fixes from a Killzone 3 port (one PR each, your pick)",
-   "pr": false,
-   "state": "closed",
-   "updated": "2026-12-21T03:05:25Z",
-   "url": "https://github.com/sp00nznet/ps3recomp/issues/214"
-  },
-  {
-   "repo": "sp00nznet/ps3recomp",
-   "number": 913,
-   "title": "np_psnr: report a relayed send the host refused",
-   "pr": true,
-   "state": "closed",
-   "updated": "2026-12-21T02:50:59Z",
-   "url": "https://github.com/sp00nznet/ps3recomp/pull/913"
-  },
-  {
-   "repo": "sp00nznet/ps3recomp",
-   "number": 912,
-   "title": "np_psnr: fail a relayed send too large for one UDP datagram",
-   "pr": true,
-   "state": "closed",
-   "updated": "2026-12-21T02:50:56Z",
-   "url": "https://github.com/sp00nznet/ps3recomp/pull/912"
-  },
-  {
-   "repo": "sp00nznet/ps3recomp",
-   "number": 909,
-   "title": "psnr: update the vendored client to re-psn v0.14.0",
-   "pr": true,
-   "state": "closed",
-   "updated": "2026-12-21T02:50:53Z",
-   "url": "https://github.com/sp00nznet/ps3recomp/pull/909"
-  },
-  {
-   "repo": "sp00nznet/ps3recomp",
-   "number": 908,
-   "title": "docs: point ONLINE.md at re-psn and describe its relay",
-   "pr": true,
-   "state": "closed",
-   "updated": "2026-12-21T02:50:51Z",
-   "url": "https://github.com/sp00nznet/ps3recomp/pull/908"
   }
  ],
  "giscus": {
