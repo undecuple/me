@@ -227,7 +227,7 @@ def shell():
     head = re.sub(r"<title>[^<]*</title>\n<meta name=\"description\" content=\"[^\"]*\">", "<title>@@TITLE@@</title>\n<meta name=\"description\" content=\"@@DESC@@\">", t[:a], count=1)
     if "@@TITLE@@" not in head:
         raise ValueError("docs.html head has changed shape")
-    quick = '<ul>\n    <li><a href="./">home</a></li>\n    <li><a href="docs.html">project docs</a></li>\n    <li><a href="wiki/index.html">wiki</a></li>\n  </ul>'
+    quick = '<ul>\n    <li><a href="./">home</a></li>\n    <li><a href="docs.html">project docs</a></li>\n    <li><a href="wiki/index.html">wiki: install guides and docs</a></li>\n  </ul>'
     head, n = re.subn(r"<ul>\s*<li><a href=\"\./\">home</a></li>.*?</ul>", lambda m: quick, head, count=1, flags=re.S)
     if n != 1:
         raise ValueError("docs.html quick links have changed shape")

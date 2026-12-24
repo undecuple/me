@@ -134,7 +134,7 @@
    "repo": "undecuple/project-helghast",
    "branch": "main",
    "docs": "docs",
-   "summary": "Unofficial PC port of Killzone 3. A frozen build; the work continues as a native Godot port.",
+   "summary": "Unofficial PC port of Killzone 3. The current build is frozen; the work continues as a native Godot port, in progress and not ready to play.",
    "files": [
     {
      "file": "HOW-IT-WORKS.md",
@@ -224,7 +224,7 @@
    "repo": "undecuple/project-pyrrhus",
    "branch": "main",
    "docs": "docs",
-   "summary": "Unofficial PC port of Killzone 2. A frozen build; the work continues as a native Godot port.",
+   "summary": "Unofficial PC port of Killzone 2. The current build is frozen; the work continues as a native Godot port, in progress and not ready to play.",
    "files": [
     {
      "file": "HOW-IT-WORKS.md",
@@ -306,7 +306,7 @@
    "repo": "undecuple/qwarks-awakening",
    "branch": "main",
    "docs": "docs",
-   "summary": "Unofficial PC ports of ten Ratchet & Clank games. A frozen build; the work continues as a native Godot port.",
+   "summary": "Unofficial PC ports of Ratchet & Clank games. The current build is frozen; the work continues as a native Godot port, an early start and not playable yet.",
    "files": [
     {
      "file": "BUILDING.md",

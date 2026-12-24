@@ -33,7 +33,7 @@
   <span class="k">repos</span><span id="i-repos">-</span>
   <span class="k">stars</span><span id="i-stars">-</span>
   <span class="k">last push</span><span id="i-last">-</span>
-  <span class="k">community</span><span><a href="https://discord.gg/W8fMT78Q7k" rel="noopener">discord server</a> (unofficial fan work)</span>
+  <span class="k">community</span><span><a href="https://discord.gg/W8fMT78Q7k" rel="noopener">discord server</a></span>
   <span class="k">support</span><span><a class="btn" href="https://ko-fi.com/P5P615QPPM" rel="noopener" title="This button makes my dreams come true.">support me on ko-fi</a></span>
 </nav>
 </div>
@@ -44,11 +44,22 @@
     <li><a href="#con">contributions</a></li>
     <li><a href="#act">recent activity</a></li>
     <li><a href="#com">comments</a></li>
-    <li><a href="wiki/index.html">wiki</a></li>
+    <li><a href="wiki/index.html">wiki: install guides and docs</a></li>
     <li><a href="docs.html">project docs</a></li>
   </ul>
 </nav>
 </div>
+
+<section aria-labelledby="start">
+<h2 id="start"><i></i>START HERE</h2>
+<p class="intro">Unofficial fan projects that bring console games to the PC and let you mod them, built from your own copy of each game. The native Godot ports are still in progress, and the current Killzone builds are frozen. New here? These are the main ones: the project, its wiki (install guides and docs) and its latest release.</p>
+<ul class="starts">
+<li><b>Loom</b> <span class="d">builds a native Godot port from your own disc dump.</span> <a href="https://github.com/undecuple/loom">repo</a> &middot; <a href="wiki/index.html#p=loom">wiki</a> &middot; <a href="https://github.com/undecuple/loom/releases/latest">latest release</a></li>
+<li><b>Spindle</b> <span class="d">turns your own game files into Blender scenes and Godot-ready models.</span> <a href="https://github.com/undecuple/spindle">repo</a> &middot; <a href="wiki/index.html#p=spindle">wiki</a> &middot; <a href="https://github.com/undecuple/spindle/releases/latest">latest release</a></li>
+<li><b>Project Helghast</b> <span class="d">Killzone 3 on PC.</span> <a href="https://github.com/undecuple/project-helghast">repo</a> &middot; <a href="wiki/index.html#p=helghast">wiki</a> &middot; <a href="https://github.com/undecuple/project-helghast/releases">releases</a></li>
+<li><b>Project Pyrrhus</b> <span class="d">Killzone 2 on PC.</span> <a href="https://github.com/undecuple/project-pyrrhus">repo</a> &middot; <a href="wiki/index.html#p=pyrrhus">wiki</a> &middot; <a href="https://github.com/undecuple/project-pyrrhus/releases/latest">latest release</a></li>
+</ul>
+</section>
 
 <section aria-labelledby="proj">
 <h2 id="proj"><i></i>PROJECTS</h2>
@@ -61,7 +72,7 @@
   <button data-sort="ci" aria-pressed="false">ci</button>
   <button data-sort="prs" aria-pressed="false">prs</button>
   <button data-sort="release" aria-pressed="false">release</button>
-  <label><input type="checkbox" id="forks" checked> show forks</label>
+  <label><input type="checkbox" id="forks"> show forks and meta repos</label>
 </p>
 <div class="tablewrap" tabindex="0" role="region" aria-label="Projects">
 <p class="sr" id="sortmsg" role="status"></p>
@@ -96,6 +107,7 @@
 
 <footer>
 <pre id="stamp">-</pre>
+<p>Unofficial fan projects, not affiliated with Sony or other rights holders; no disc files or game assets are distributed.</p>
 <p>Data: public repositories only, read from the GitHub API by a workflow in this repository that is scheduled every hour. GitHub often delays or skips scheduled runs, so go by the generated time above.
 On load the page also reads repository numbers and recent activity live from the GitHub API (api.github.com) in your browser; if that fails it shows the generated data. Those are the only hosts it contacts on load.
 Comments load the giscus widget from giscus.app (which talks to GitHub) only after you click "Show comments", and only when comments are enabled. Text is prepared with AI agent assistance and approved by a person before it is posted.
