@@ -1,8 +1,12 @@
 "use strict";
 (function () {
-  var data = null, sortKey = "pushed", sortSaid = false, showForks = true, conPage = 0;
+  var data = null, sortKey = "pushed", sortSaid = false, showForks = false, conPage = 0;
   var CON_PER_PAGE = 10;
+  var META = { "undecuple": 1, "me": 1 };
+  var WIKI = { "loom": "loom", "spindle": "spindle", "project-helghast": "helghast", "project-pyrrhus": "pyrrhus", "qwarks-awakening": "qwarks-awakening" };
   var rowsEl = document.getElementById("rows");
+  var forksBox = document.getElementById("forks");
+  if (forksBox) showForks = forksBox.checked;
   var evEl = document.getElementById("events");
   var conEl = document.getElementById("contrib");
 
@@ -50,7 +54,7 @@
   }
   function render() {
     if (!data) return;
-    var list = data.repos.filter(function (r) { return showForks || !r.fork; }).sort(cmp);
+    var list = data.repos.filter(function (r) { return showForks || !(r.fork || META[r.name]); }).sort(cmp);
     rowsEl.textContent = "";
     list.forEach(function (r) {
       var tr = el("tr");
@@ -58,6 +62,7 @@
       c1.appendChild(link(r.name, r.url));
       if (r.fork) c1.appendChild(el("span", "fork", " (fork)"));
       if (r.description) c1.appendChild(el("span", "d", r.description));
+      if (WIKI[r.name]) { c1.appendChild(document.createTextNode(" ")); var wa = el("a", "wl", "docs"); wa.href = "wiki/index.html#p=" + WIKI[r.name]; c1.appendChild(wa); }
       tr.appendChild(c1);
       var label = { ok: "pass", fail: "fail", wait: "running", none: "-", unknown: "?" }[r.ci.state];
       var c2 = el("td", r.ci.state, label);

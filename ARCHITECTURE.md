@@ -125,7 +125,7 @@ flowchart LR
 ## Rules the code keeps
 
 - Text goes in with DOM methods, including `textContent` and `createTextNode`.
-- Data-driven links are restricted to GitHub. Fixed links include the re:psn project site, Ko-fi and Discord. The site fetches `status.json` and scenario JSON locally and uses the GitHub API and the optional giscus widget.
+- Data-driven links are restricted to GitHub. Fixed links include the open-net project site, Ko-fi and Discord. The site fetches `status.json` and scenario JSON locally and uses the GitHub API and the optional giscus widget.
 - No cookies, no browser storage, no external fonts.
 - Actions are pinned by commit. `build` is read-only for contents and keeps no token; `deploy` and `snapshot` hold their own write scopes.
 - A scheduled or manual run that has more than 3 failed API calls fails on purpose, so the previous deployment stays.
