@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:37:25Z",
+ "generated": "2026-12-26T20:11:12Z",
  "user": "undecuple",
  "repos": [
   {
@@ -10,7 +10,7 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-25T19:55:16Z",
+   "pushed_at": "2026-12-26T19:55:31Z",
    "branch": "main",
    "ci": {
     "state": "none",
@@ -34,7 +34,7 @@
    "description": "Status page for the undecuple projects",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-24T18:54:20Z",
+   "pushed_at": "2026-12-25T20:38:03Z",
    "branch": "main",
    "ci": {
     "state": "wait",
@@ -254,8 +254,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 26,
-    "summary": "26 success"
+    "total": 28,
+    "summary": "28 success"
    },
    "release": {
     "tag": "v0.1.13",
@@ -350,8 +350,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 99,
-    "summary": "93 skipped, 6 success"
+    "total": 100,
+    "summary": "100 skipped"
    },
    "release": {
     "tag": null,
@@ -669,6 +669,24 @@
  ],
  "contrib": [
   {
+   "repo": "rikuwru/recomphaven",
+   "number": 90,
+   "title": "[Submission]: Project Pyrrhus / Killzone 2",
+   "pr": false,
+   "state": "closed",
+   "updated": "2026-12-26T08:20:23Z",
+   "url": "https://github.com/rikuwru/recomphaven/issues/90"
+  },
+  {
+   "repo": "rikuwru/recomphaven",
+   "number": 89,
+   "title": "[Submission]: Project Helghast / Killzone 3",
+   "pr": false,
+   "state": "closed",
+   "updated": "2026-12-26T08:20:23Z",
+   "url": "https://github.com/rikuwru/recomphaven/issues/89"
+  },
+  {
    "repo": "sp00nznet/ps3recomp",
    "number": 972,
    "title": "Source of the SPU frest/frsqest fraction tables in runtime/spu/spu_helpers.h",
@@ -676,6 +694,15 @@
    "state": "open",
    "updated": "2026-12-24T04:45:45Z",
    "url": "https://github.com/sp00nznet/ps3recomp/issues/972"
+  },
+  {
+   "repo": "Rad3810/PuppeteerRecomp",
+   "number": 8,
+   "title": "Event flag stall: notes on the NULL taskset path and a v0.20.0 SPURS regression",
+   "pr": false,
+   "state": "open",
+   "updated": "2026-12-24T02:06:18Z",
+   "url": "https://github.com/Rad3810/PuppeteerRecomp/issues/8"
   },
   {
    "repo": "Tsamiuy/jsp-vs-ex",
@@ -775,6 +802,33 @@
    "state": "open",
    "updated": "2026-12-23T16:51:42Z",
    "url": "https://github.com/monscriser/HydroThunderPORT/pull/15"
+  },
+  {
+   "repo": "Rad3810/PuppeteerRecomp",
+   "number": 10,
+   "title": "Reserve the Windows guest arena on a 4 GB boundary",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T16:34:56Z",
+   "url": "https://github.com/Rad3810/PuppeteerRecomp/pull/10"
+  },
+  {
+   "repo": "Rad3810/PuppeteerRecomp",
+   "number": 7,
+   "title": "Bring main.cpp up to the PS3Recomp 0.20.0 project template",
+   "pr": false,
+   "state": "closed",
+   "updated": "2026-12-23T16:18:39Z",
+   "url": "https://github.com/Rad3810/PuppeteerRecomp/issues/7"
+  },
+  {
+   "repo": "Rad3810/PuppeteerRecomp",
+   "number": 9,
+   "title": "Bring main.cpp up to the PS3Recomp 0.20.0 project template",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-23T16:18:37Z",
+   "url": "https://github.com/Rad3810/PuppeteerRecomp/pull/9"
   },
   {
    "repo": "Tsamiuy/jsp-vs-ex",
@@ -885,6 +939,33 @@
    "url": "https://github.com/sp00nznet/ps3recomp/pull/965"
   },
   {
+   "repo": "Rad3810/PuppeteerRecomp",
+   "number": 4,
+   "title": "Call puppeteer_spu_register_all only when a table defines it",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T23:03:56Z",
+   "url": "https://github.com/Rad3810/PuppeteerRecomp/pull/4"
+  },
+  {
+   "repo": "Rad3810/PuppeteerRecomp",
+   "number": 5,
+   "title": "Add a CI build against the SDK's synthetic smoke title",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T23:03:54Z",
+   "url": "https://github.com/Rad3810/PuppeteerRecomp/pull/5"
+  },
+  {
+   "repo": "Rad3810/PuppeteerRecomp",
+   "number": 6,
+   "title": "Add a contributors list",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-22T22:55:28Z",
+   "url": "https://github.com/Rad3810/PuppeteerRecomp/pull/6"
+  },
+  {
    "repo": "goldwalkerrr-khf/MirageNet",
    "number": 39,
    "title": "In-game Mirage Link: bound the window text; ask before a can't-join session; close at match start",
@@ -946,87 +1027,6 @@
    "state": "merged",
    "updated": "2026-12-22T20:58:16Z",
    "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/33"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 32,
-   "title": "Tests: check what the test names say",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-22T20:55:58Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/32"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 31,
-   "title": "Docs: bring the guides in line with the code; harden the ISO reader",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-22T20:53:27Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/31"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 29,
-   "title": "Encrypt LAN and direct-IP play (protocol change)",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-22T19:12:19Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/29"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 30,
-   "title": "Check arena match data from other players before use",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-22T18:10:22Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/30"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 28,
-   "title": "CI: run the repository check test and the game check test",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T23:31:45Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/28"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 27,
-   "title": "Player guides, .editorconfig, and the repository check on Linux",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T23:22:46Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/27"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 26,
-   "title": "Let UDP ACKs cover the whole receive window (protocol change)",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T23:18:39Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/26"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 25,
-   "title": "Skip round-trip samples taken after a long local pause",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T23:15:43Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/25"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 24,
-   "title": "Keep reliable UDP sends inside the receiver's window; make test hooks internal",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T23:12:56Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/24"
   }
  ],
  "giscus": {
