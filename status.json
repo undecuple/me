@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:11:12Z",
+ "generated": "2026-12-27T18:56:23Z",
  "user": "undecuple",
  "repos": [
   {
@@ -10,7 +10,7 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-26T19:55:31Z",
+   "pushed_at": "2026-12-27T18:55:19Z",
    "branch": "main",
    "ci": {
     "state": "none",
@@ -34,12 +34,12 @@
    "description": "Status page for the undecuple projects",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-25T20:38:03Z",
+   "pushed_at": "2026-12-26T20:12:08Z",
    "branch": "main",
    "ci": {
     "state": "wait",
     "total": 100,
-    "summary": "1 in_progress, 29 skipped, 70 success"
+    "summary": "1 in_progress, 28 skipped, 71 success"
    },
    "release": {
     "tag": null,
@@ -56,8 +56,8 @@
    "url": "https://github.com/undecuple/project-pyrrhus",
    "fork": false,
    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 230,
-   "forks": 9,
+   "stars": 229,
+   "forks": 10,
    "pushed_at": "2026-12-24T07:07:40Z",
    "branch": "main",
    "ci": {
@@ -86,8 +86,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 41,
-    "summary": "41 success"
+    "total": 44,
+    "summary": "2 skipped, 42 success"
    },
    "release": {
     "tag": "v0.18.1",
@@ -104,7 +104,7 @@
    "url": "https://github.com/undecuple/OnlineShao",
    "fork": true,
    "description": "Work in progress: online play for OpenShao (Mortal Kombat: Shaolin Monks) using re-psn. Fork of OAleex/OpenShao.",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed_at": "2026-12-24T04:47:40Z",
    "branch": "main",
@@ -152,7 +152,7 @@
    "url": "https://github.com/undecuple/qwarks-awakening",
    "fork": false,
    "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
-   "stars": 42,
+   "stars": 43,
    "forks": 0,
    "pushed_at": "2026-12-23T21:23:54Z",
    "branch": "main",
@@ -254,8 +254,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 28,
-    "summary": "28 success"
+    "total": 30,
+    "summary": "30 success"
    },
    "release": {
     "tag": "v0.1.13",
@@ -669,6 +669,15 @@
  ],
  "contrib": [
   {
+   "repo": "Rad3810/PuppeteerRecomp",
+   "number": 8,
+   "title": "Event flag stall: notes on the NULL taskset path and a v0.20.0 SPURS regression",
+   "pr": false,
+   "state": "open",
+   "updated": "2026-12-27T01:41:17Z",
+   "url": "https://github.com/Rad3810/PuppeteerRecomp/issues/8"
+  },
+  {
    "repo": "rikuwru/recomphaven",
    "number": 90,
    "title": "[Submission]: Project Pyrrhus / Killzone 2",
@@ -694,15 +703,6 @@
    "state": "open",
    "updated": "2026-12-24T04:45:45Z",
    "url": "https://github.com/sp00nznet/ps3recomp/issues/972"
-  },
-  {
-   "repo": "Rad3810/PuppeteerRecomp",
-   "number": 8,
-   "title": "Event flag stall: notes on the NULL taskset path and a v0.20.0 SPURS regression",
-   "pr": false,
-   "state": "open",
-   "updated": "2026-12-24T02:06:18Z",
-   "url": "https://github.com/Rad3810/PuppeteerRecomp/issues/8"
   },
   {
    "repo": "Tsamiuy/jsp-vs-ex",
