@@ -1,7 +1,103 @@
 {
- "generated": "2026-12-28T22:38:03Z",
+ "generated": "2026-12-29T21:17:44Z",
  "user": "undecuple",
  "repos": [
+  {
+   "name": "undecuple",
+   "full_name": "undecuple/undecuple",
+   "url": "https://github.com/undecuple/undecuple",
+   "fork": false,
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-29T19:55:12Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 1,
+    "summary": "1 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "open-net",
+   "full_name": "undecuple/open-net",
+   "url": "https://github.com/undecuple/open-net",
+   "fork": false,
+   "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
+   "stars": 10,
+   "forks": 0,
+   "pushed_at": "2026-12-29T05:30:50Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 46,
+    "summary": "2 skipped, 44 success"
+   },
+   "release": {
+    "tag": "v0.18.1",
+    "date": "2026-12-22T13:37:27Z",
+    "pre": true,
+    "url": "https://github.com/undecuple/open-net/releases/tag/v0.18.1"
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "insaniquarium-remastered",
+   "full_name": "undecuple/insaniquarium-remastered",
+   "url": "https://github.com/undecuple/insaniquarium-remastered",
+   "fork": false,
+   "description": "Mods for Insaniquarium! Deluxe on Steam: online co-op, extra modes, achievements, mutators and more.",
+   "stars": 8,
+   "forks": 1,
+   "pushed_at": "2026-12-28T22:44:38Z",
+   "branch": "main",
+   "ci": {
+    "state": "ok",
+    "total": 10,
+    "summary": "10 success"
+   },
+   "release": {
+    "tag": "v0.4.3",
+    "date": "2026-11-18T00:05:04Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/insaniquarium-remastered/releases/tag/v0.4.3"
+   },
+   "open_prs": 3,
+   "open_issues": 1
+  },
+  {
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
+   "fork": false,
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-28T22:38:41Z",
+   "branch": "main",
+   "ci": {
+    "state": "wait",
+    "total": 100,
+    "summary": "1 in_progress, 30 skipped, 69 success"
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
   {
    "name": "gitfurl",
    "full_name": "undecuple/gitfurl",
@@ -27,30 +123,6 @@
    "open_issues": 0
   },
   {
-   "name": "open-net",
-   "full_name": "undecuple/open-net",
-   "url": "https://github.com/undecuple/open-net",
-   "fork": false,
-   "description": "open-net: self-hosted rooms, matchmaking and leaderboards for statically recompiled games (PS3 ports today), with NAT traversal and an optional relay. Fork of sp00nznet/psnr; not the upstream project.",
-   "stars": 9,
-   "forks": 0,
-   "pushed_at": "2026-12-28T22:21:09Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 44,
-    "summary": "2 skipped, 42 success"
-   },
-   "release": {
-    "tag": "v0.18.1",
-    "date": "2026-12-22T13:37:27Z",
-    "pre": true,
-    "url": "https://github.com/undecuple/open-net/releases/tag/v0.18.1"
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
    "name": "agentVIEW",
    "full_name": "undecuple/agentVIEW",
    "url": "https://github.com/undecuple/agentVIEW",
@@ -62,8 +134,8 @@
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 3,
-    "summary": "3 success"
+    "total": 4,
+    "summary": "4 success"
    },
    "release": {
     "tag": "v0.2.0",
@@ -73,30 +145,6 @@
    },
    "open_prs": 0,
    "open_issues": 0
-  },
-  {
-   "name": "insaniquarium-remastered",
-   "full_name": "undecuple/insaniquarium-remastered",
-   "url": "https://github.com/undecuple/insaniquarium-remastered",
-   "fork": false,
-   "description": "Mods for Insaniquarium! Deluxe on Steam: online co-op, extra modes, achievements, mutators and more.",
-   "stars": 8,
-   "forks": 1,
-   "pushed_at": "2026-12-28T22:00:26Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 7,
-    "summary": "7 success"
-   },
-   "release": {
-    "tag": "v0.4.3",
-    "date": "2026-11-18T00:05:04Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/insaniquarium-remastered/releases/tag/v0.4.3"
-   },
-   "open_prs": 3,
-   "open_issues": 1
   },
   {
    "name": "OnlineShao",
@@ -118,30 +166,6 @@
     "date": "2026-12-17T13:50:25Z",
     "pre": false,
     "url": "https://github.com/undecuple/OnlineShao/releases/tag/v0.6.0-online.4"
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
-   "name": "undecuple",
-   "full_name": "undecuple/undecuple",
-   "url": "https://github.com/undecuple/undecuple",
-   "fork": false,
-   "description": "",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-28T21:57:04Z",
-   "branch": "main",
-   "ci": {
-    "state": "none",
-    "total": 0,
-    "summary": ""
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
    },
    "open_prs": 0,
    "open_issues": 0
@@ -176,14 +200,14 @@
    "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 225,
+   "stars": 224,
    "forks": 7,
    "pushed_at": "2026-12-28T20:04:05Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 35,
-    "summary": "35 success"
+    "total": 37,
+    "summary": "37 success"
    },
    "release": {
     "tag": "v0.1.13",
@@ -193,30 +217,6 @@
    },
    "open_prs": 1,
    "open_issues": 1
-  },
-  {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
-   "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-27T18:57:18Z",
-   "branch": "main",
-   "ci": {
-    "state": "fail",
-    "total": 100,
-    "summary": "1 failure, 1 in_progress, 31 skipped, 67 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
   },
   {
    "name": "project-pyrrhus",
@@ -351,7 +351,7 @@
    "ci": {
     "state": "ok",
     "total": 100,
-    "summary": "100 skipped"
+    "summary": "99 skipped, 1 success"
    },
    "release": {
     "tag": null,
@@ -557,8 +557,53 @@
  ],
  "events": [
   {
+   "at": "2026-12-29T18:36:06Z",
+   "what": "merged pull request #409 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-29T17:15:29Z",
+   "what": "opened pull request #409 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-29T05:30:50Z",
+   "what": "pushed 1 commit to nightly in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-29T05:18:11Z",
+   "what": "merged pull request #539 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-29T05:08:52Z",
+   "what": "pushed 1 commit to client/room-survives-server-loss in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-29T04:59:44Z",
+   "what": "opened pull request #539 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-29T04:59:43Z",
+   "what": "created branch in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-29T04:06:38Z",
+   "what": "opened issue #408 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
    "at": "2026-12-28T22:21:06Z",
    "what": "merged pull request #537 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-28T22:12:44Z",
+   "what": "pushed 1 commit to docs/readme-scores-kept in",
    "repo": "undecuple/open-net"
   },
   {
@@ -572,6 +617,11 @@
    "repo": "Tsamiuy/jsp-vs-ex"
   },
   {
+   "at": "2026-12-28T22:09:39Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/gitfurl"
+  },
+  {
    "at": "2026-12-28T22:09:13Z",
    "what": "merged pull request #72 in",
    "repo": "undecuple/agentVIEW"
@@ -579,6 +629,11 @@
   {
    "at": "2026-12-28T22:04:04Z",
    "what": "opened pull request #538 in",
+   "repo": "undecuple/open-net"
+  },
+  {
+   "at": "2026-12-28T22:04:03Z",
+   "what": "created branch in",
    "repo": "undecuple/open-net"
   },
   {
@@ -617,6 +672,11 @@
    "repo": "undecuple/open-net"
   },
   {
+   "at": "2026-12-28T21:57:13Z",
+   "what": "created branch in",
+   "repo": "undecuple/open-net"
+  },
+  {
    "at": "2026-12-28T21:57:05Z",
    "what": "merged pull request #13 in",
    "repo": "undecuple/undecuple"
@@ -625,64 +685,27 @@
    "at": "2026-12-28T21:56:55Z",
    "what": "opened pull request #13 in",
    "repo": "undecuple/undecuple"
-  },
-  {
-   "at": "2026-12-28T20:46:43Z",
-   "what": "published release v0.2.2 in",
-   "repo": "undecuple/loom"
-  },
-  {
-   "at": "2026-12-28T20:46:41Z",
-   "what": "merged pull request #1 in",
-   "repo": "undecuple/loom"
-  },
-  {
-   "at": "2026-12-28T20:46:37Z",
-   "what": "opened pull request #1 in",
-   "repo": "undecuple/loom"
-  },
-  {
-   "at": "2026-12-28T20:04:04Z",
-   "what": "created branch in",
-   "repo": "undecuple/project-helghast"
-  },
-  {
-   "at": "2026-12-24T04:51:06Z",
-   "what": "pushed 1 commit to nightly in",
-   "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-23T17:46:53Z",
-   "what": "created branch in",
-   "repo": "Tsamiuy/jsp-vs-ex"
-  },
-  {
-   "at": "2026-12-23T17:46:38Z",
-   "what": "pushed 1 commit to roster-auto-tips in",
-   "repo": "Tsamiuy/jsp-vs-ex"
-  },
-  {
-   "at": "2026-12-23T15:08:41Z",
-   "what": "pushed 1 commit to hdpack-one-sha256sums in",
-   "repo": "Tsamiuy/jsp-vs-ex"
-  },
-  {
-   "at": "2026-12-23T15:08:38Z",
-   "what": "pushed 1 commit to repsn-016-public-server in",
-   "repo": "Tsamiuy/jsp-vs-ex"
-  },
-  {
-   "at": "2026-12-23T14:43:21Z",
-   "what": "pushed 1 commit to main in",
-   "repo": "Tsamiuy/jsp-vs-ex"
-  },
-  {
-   "at": "2026-12-23T14:26:13Z",
-   "what": "pushed 1 commit to online-n2a in",
-   "repo": "Tsamiuy/jsp-vs-ex"
   }
  ],
  "contrib": [
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 409,
+   "title": "Godot: check the patch in CI, and a time for each picture",
+   "pr": true,
+   "state": "merged",
+   "updated": "2026-12-29T18:36:09Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/pull/409"
+  },
+  {
+   "repo": "Tsamiuy/jsp-vs-ex",
+   "number": 408,
+   "title": "Godot branch: plan, who does what, and a few questions",
+   "pr": false,
+   "state": "open",
+   "updated": "2026-12-29T15:15:46Z",
+   "url": "https://github.com/Tsamiuy/jsp-vs-ex/issues/408"
+  },
   {
    "repo": "Tsamiuy/jsp-vs-ex",
    "number": 407,
@@ -1024,24 +1047,6 @@
    "state": "merged",
    "updated": "2026-12-22T18:10:22Z",
    "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/30"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 28,
-   "title": "CI: run the repository check test and the game check test",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T23:31:45Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/28"
-  },
-  {
-   "repo": "goldwalkerrr-khf/MirageNet",
-   "number": 27,
-   "title": "Player guides, .editorconfig, and the repository check on Linux",
-   "pr": true,
-   "state": "merged",
-   "updated": "2026-12-21T23:22:46Z",
-   "url": "https://github.com/goldwalkerrr-khf/MirageNet/pull/27"
   }
  ],
  "giscus": {
