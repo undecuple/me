@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:17:44Z",
+ "generated": "2026-12-30T18:31:17Z",
  "user": "undecuple",
  "repos": [
   {
@@ -10,12 +10,84 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-29T19:55:12Z",
+   "pushed_at": "2026-12-30T17:55:28Z",
+   "branch": "main",
+   "ci": {
+    "state": "none",
+    "total": 0,
+    "summary": ""
+   },
+   "release": {
+    "tag": null,
+    "date": null,
+    "pre": false,
+    "url": null
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "loom",
+   "full_name": "undecuple/loom",
+   "url": "https://github.com/undecuple/loom",
+   "fork": false,
+   "description": "Loom: build a native Godot port of a PS3 game from your own disc dump.",
+   "stars": 3,
+   "forks": 0,
+   "pushed_at": "2026-12-30T15:22:47Z",
+   "branch": "main",
+   "ci": {
+    "state": "none",
+    "total": 0,
+    "summary": ""
+   },
+   "release": {
+    "tag": "v0.3.0",
+    "date": "2026-12-30T15:22:48Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/loom/releases/tag/v0.3.0"
+   },
+   "open_prs": 0,
+   "open_issues": 0
+  },
+  {
+   "name": "project-pyrrhus",
+   "full_name": "undecuple/project-pyrrhus",
+   "url": "https://github.com/undecuple/project-pyrrhus",
+   "fork": false,
+   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+   "stars": 229,
+   "forks": 10,
+   "pushed_at": "2026-12-30T07:14:04Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 1,
-    "summary": "1 success"
+    "total": 18,
+    "summary": "18 success"
+   },
+   "release": {
+    "tag": "v0.1.17",
+    "date": "2026-12-15T05:26:27Z",
+    "pre": false,
+    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.17"
+   },
+   "open_prs": 1,
+   "open_issues": 3
+  },
+  {
+   "name": "me",
+   "full_name": "undecuple/me",
+   "url": "https://github.com/undecuple/me",
+   "fork": false,
+   "description": "Status page for the undecuple projects",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-29T21:18:24Z",
+   "branch": "main",
+   "ci": {
+    "state": "wait",
+    "total": 100,
+    "summary": "1 in_progress, 29 skipped, 70 success"
    },
    "release": {
     "tag": null,
@@ -73,30 +145,6 @@
    },
    "open_prs": 3,
    "open_issues": 1
-  },
-  {
-   "name": "me",
-   "full_name": "undecuple/me",
-   "url": "https://github.com/undecuple/me",
-   "fork": false,
-   "description": "Status page for the undecuple projects",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-12-28T22:38:41Z",
-   "branch": "main",
-   "ci": {
-    "state": "wait",
-    "total": 100,
-    "summary": "1 in_progress, 30 skipped, 69 success"
-   },
-   "release": {
-    "tag": null,
-    "date": null,
-    "pre": false,
-    "url": null
-   },
-   "open_prs": 0,
-   "open_issues": 0
   },
   {
    "name": "gitfurl",
@@ -171,43 +219,19 @@
    "open_issues": 0
   },
   {
-   "name": "loom",
-   "full_name": "undecuple/loom",
-   "url": "https://github.com/undecuple/loom",
-   "fork": false,
-   "description": "Loom: build a native Godot port of a PS3 game from your own disc dump.",
-   "stars": 3,
-   "forks": 0,
-   "pushed_at": "2026-12-28T20:46:42Z",
-   "branch": "main",
-   "ci": {
-    "state": "none",
-    "total": 0,
-    "summary": ""
-   },
-   "release": {
-    "tag": "v0.2.2",
-    "date": "2026-12-28T20:46:43Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/loom/releases/tag/v0.2.2"
-   },
-   "open_prs": 0,
-   "open_issues": 0
-  },
-  {
    "name": "project-helghast",
    "full_name": "undecuple/project-helghast",
    "url": "https://github.com/undecuple/project-helghast",
    "fork": false,
    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 224,
+   "stars": 226,
    "forks": 7,
    "pushed_at": "2026-12-28T20:04:05Z",
    "branch": "main",
    "ci": {
     "state": "ok",
-    "total": 37,
-    "summary": "37 success"
+    "total": 41,
+    "summary": "41 success"
    },
    "release": {
     "tag": "v0.1.13",
@@ -217,30 +241,6 @@
    },
    "open_prs": 1,
    "open_issues": 1
-  },
-  {
-   "name": "project-pyrrhus",
-   "full_name": "undecuple/project-pyrrhus",
-   "url": "https://github.com/undecuple/project-pyrrhus",
-   "fork": false,
-   "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-   "stars": 229,
-   "forks": 10,
-   "pushed_at": "2026-12-24T07:07:40Z",
-   "branch": "main",
-   "ci": {
-    "state": "ok",
-    "total": 16,
-    "summary": "16 success"
-   },
-   "release": {
-    "tag": "v0.1.17",
-    "date": "2026-12-15T05:26:27Z",
-    "pre": false,
-    "url": "https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.17"
-   },
-   "open_prs": 1,
-   "open_issues": 3
   },
   {
    "name": "qwarks-awakening",
@@ -557,6 +557,21 @@
  ],
  "events": [
   {
+   "at": "2026-12-30T15:22:48Z",
+   "what": "published release v0.3.0 in",
+   "repo": "undecuple/loom"
+  },
+  {
+   "at": "2026-12-30T15:22:46Z",
+   "what": "merged pull request #2 in",
+   "repo": "undecuple/loom"
+  },
+  {
+   "at": "2026-12-30T15:22:25Z",
+   "what": "opened pull request #2 in",
+   "repo": "undecuple/loom"
+  },
+  {
    "at": "2026-12-29T18:36:06Z",
    "what": "merged pull request #409 in",
    "repo": "Tsamiuy/jsp-vs-ex"
@@ -564,6 +579,11 @@
   {
    "at": "2026-12-29T17:15:29Z",
    "what": "opened pull request #409 in",
+   "repo": "Tsamiuy/jsp-vs-ex"
+  },
+  {
+   "at": "2026-12-29T17:15:28Z",
+   "what": "created branch in",
    "repo": "Tsamiuy/jsp-vs-ex"
   },
   {
@@ -597,6 +617,11 @@
    "repo": "Tsamiuy/jsp-vs-ex"
   },
   {
+   "at": "2026-12-28T22:21:08Z",
+   "what": "pushed 1 commit to nightly in",
+   "repo": "undecuple/open-net"
+  },
+  {
    "at": "2026-12-28T22:21:06Z",
    "what": "merged pull request #537 in",
    "repo": "undecuple/open-net"
@@ -627,6 +652,11 @@
    "repo": "undecuple/agentVIEW"
   },
   {
+   "at": "2026-12-28T22:09:12Z",
+   "what": "pushed 1 commit to main in",
+   "repo": "undecuple/agentVIEW"
+  },
+  {
    "at": "2026-12-28T22:04:04Z",
    "what": "opened pull request #538 in",
    "repo": "undecuple/open-net"
@@ -652,39 +682,9 @@
    "repo": "undecuple/gitfurl"
   },
   {
-   "at": "2026-12-28T21:59:58Z",
-   "what": "opened pull request #72 in",
-   "repo": "undecuple/agentVIEW"
-  },
-  {
-   "at": "2026-12-28T21:59:44Z",
-   "what": "opened pull request #6 in",
-   "repo": "undecuple/OnlineShao"
-  },
-  {
-   "at": "2026-12-28T21:57:17Z",
-   "what": "opened pull request #407 in",
-   "repo": "Tsamiuy/jsp-vs-ex"
-  },
-  {
-   "at": "2026-12-28T21:57:14Z",
-   "what": "opened pull request #537 in",
-   "repo": "undecuple/open-net"
-  },
-  {
    "at": "2026-12-28T21:57:13Z",
    "what": "created branch in",
    "repo": "undecuple/open-net"
-  },
-  {
-   "at": "2026-12-28T21:57:05Z",
-   "what": "merged pull request #13 in",
-   "repo": "undecuple/undecuple"
-  },
-  {
-   "at": "2026-12-28T21:56:55Z",
-   "what": "opened pull request #13 in",
-   "repo": "undecuple/undecuple"
   }
  ],
  "contrib": [
